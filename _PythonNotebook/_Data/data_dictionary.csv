@@ -1,0 +1,189 @@
+layer,column,dtype,role,non_null,description
+signature_2016,HouseholdId,Int64,id,144348,
+signature_2016,n_orders,int64,input,144348,Orders before the cutoff
+signature_2016,revenue,float64,input,144348,Revenue before the cutoff ($)
+signature_2016,units,float64,input,144348,Units before the cutoff
+signature_2016,first_order_date,datetime64[ns],input,144348,First order date
+signature_2016,last_order_date,datetime64[ns],input,144348,Last order date before the cutoff
+signature_2016,max_order_value,float64,input,144348,Largest order ($)
+signature_2016,n_orders_gt200,int64,input,144348,Orders over $200
+signature_2016,n_states,int64,input,144348,
+signature_2016,aov,float64,input,144348,Revenue / orders
+signature_2016,recency_days,int64,input,144348,Days from last order to cutoff
+signature_2016,tenure_days,int64,input,144348,Days from first order to cutoff
+signature_2016,orders_per_year,float64,input,144348,Orders per year of tenure
+signature_2016,pt_ae,int64,input,144348,Orders by payment type
+signature_2016,pt_db,int64,input,144348,Orders by payment type
+signature_2016,pt_mc,int64,input,144348,Orders by payment type
+signature_2016,pt_other,int64,input,144348,Orders by payment type
+signature_2016,pt_vi,int64,input,144348,Orders by payment type
+signature_2016,ca_ad,int64,input,144348,Orders by campaign channel
+signature_2016,ca_insert_email,int64,input,144348,Orders by campaign channel
+signature_2016,ca_mail,int64,input,144348,Orders by campaign channel
+signature_2016,ca_other,int64,input,144348,Orders by campaign channel
+signature_2016,ca_partner,int64,input,144348,Orders by campaign channel
+signature_2016,ca_web,int64,input,144348,Orders by campaign channel
+signature_2016,yr_1,int64,input,144348,Orders by relative year before cutoff
+signature_2016,yr_2,int64,input,144348,Orders by relative year before cutoff
+signature_2016,yr_3,int64,input,144348,Orders by relative year before cutoff
+signature_2016,yr_4,int64,input,144348,Orders by relative year before cutoff
+signature_2016,yr_5,int64,input,144348,Orders by relative year before cutoff
+signature_2016,yr_6,int64,input,144348,Orders by relative year before cutoff
+signature_2016,yr_7_plus,int64,input,144348,Orders by relative year before cutoff
+signature_2016,line_apparel,float64,input,144348,Order lines by product group
+signature_2016,line_artwork,float64,input,144348,Order lines by product group
+signature_2016,line_book,float64,input,144348,Order lines by product group
+signature_2016,line_calendar,float64,input,144348,Order lines by product group
+signature_2016,line_freebie,float64,input,144348,Order lines by product group
+signature_2016,line_game,float64,input,144348,Order lines by product group
+signature_2016,line_occasion,float64,input,144348,Order lines by product group
+signature_2016,line_other,float64,input,144348,Order lines by product group
+signature_2016,orders_with_apparel,float64,input,144348,Orders containing the product group
+signature_2016,orders_with_artwork,float64,input,144348,Orders containing the product group
+signature_2016,orders_with_book,float64,input,144348,Orders containing the product group
+signature_2016,orders_with_calendar,float64,input,144348,Orders containing the product group
+signature_2016,orders_with_freebie,float64,input,144348,Orders containing the product group
+signature_2016,orders_with_game,float64,input,144348,Orders containing the product group
+signature_2016,orders_with_occasion,float64,input,144348,Orders containing the product group
+signature_2016,orders_with_other,float64,input,144348,Orders containing the product group
+signature_2016,n_groups,float64,input,144348,Distinct product groups bought
+signature_2016,n_products,float64,input,144348,Distinct products bought
+signature_2016,max_products_per_order,float64,input,144122,Most distinct products on one order
+signature_2016,mean_ship_delay,float64,input,144122,Mean days order to shipment (shipped before cutoff)
+signature_2016,max_ship_delay,float64,input,144122,Longest ship delay
+signature_2016,n_orders_ship_gt7,float64,input,144348,Orders with a line shipped > 7 days
+signature_2016,dw_fri,int64,input,144348,Orders by weekday
+signature_2016,dw_mon,int64,input,144348,Orders by weekday
+signature_2016,dw_sat,int64,input,144348,Orders by weekday
+signature_2016,dw_sun,int64,input,144348,Orders by weekday
+signature_2016,dw_thu,int64,input,144348,Orders by weekday
+signature_2016,dw_tue,int64,input,144348,Orders by weekday
+signature_2016,dw_wed,int64,input,144348,Orders by weekday
+signature_2016,pos_orders,float64,input,144348,Orders with value > 0 and units > 0
+signature_2016,pos_units,float64,input,144348,
+signature_2016,pos_dollars,float64,input,144348,
+signature_2016,weekend_orders,float64,input,144348,Weekend orders (value > 0)
+signature_2016,weekend_units,float64,input,144348,
+signature_2016,weekend_dollars,float64,input,144348,
+signature_2016,holiday_window_orders,float64,input,144348,Orders within 7 days of a national holiday
+signature_2016,discounted_orders,float64,input,144348,Orders on discounted campaigns
+signature_2016,FirstOrderValue,float64,input,144348,
+signature_2016,FirstChannel,object,input,144348,
+signature_2016,FirstChannelGroup,object,input,144348,
+signature_2016,FirstPaymentMethod,object,input,144348,
+signature_2016,FirstSpendBand,object,input,144348,
+signature_2016,FirstSpendBandSort,int64,input,144348,
+signature_2016,FirstState,object,input,144106,
+signature_2016,FirstZipKey,object,input,144269,
+signature_2016,StartSeason,object,input,144348,
+signature_2016,HasFirstDayTie,object,input,144348,
+signature_2016,FirstDayOrders,Int64,input,144348,
+signature_2016,members_at_cutoff,int64,input,144348,
+signature_2016,males_at_cutoff,int64,input,144348,
+signature_2016,females_at_cutoff,int64,input,144348,
+signature_2016,cutoff,datetime64[ms],cutoff,144348,
+signature_2016,is_naive,bool,flag,144348,
+signature_2016,target_orders,Int64,target,144348,
+signature_2016,target_revenue,float64,target,144348,Revenue in the target window ($)
+signature_2016,target_buy,int64,target,144348,1 if the household ordered in the 365 days from the cutoff
+signature_2016,target_window_days,int64,target,144348,
+signature_2016,MedianHHInc,float64,input,141306,
+signature_2016,pctBachelorsormore,float64,input,140968,
+signature_2016,pctPoor,float64,input,140881,
+signature_2016,pctNumHHPubAssist,float64,input,140844,
+signature_2016,pctOwnerOcc,float64,input,140844,
+signature_2016,TotPop,Int64,input,141306,
+signature_2016,Latitude,float64,input,141306,
+signature_2016,Longitude,float64,input,141306,
+signature_2016,miles_from_centroid,float64,input,141306,Miles from the household centroid (first ZIP)
+signature_2016,direction_degrees,float64,input,141306,Bearing from the centroid (degrees)
+signature_2016,wk_order_share,float64,input,140586,Weekend order share (raw)
+signature_2016,wk_unit_share,float64,input,140586,
+signature_2016,wk_dollar_share,float64,input,140586,
+signature_2016,weekend_score,float64,input,140586,Compound weekend odds score (pattern 11)
+signature_2016,wk_order_share_shrunk,float64,input,144348,Weekend order share shrunk to the prior (k = 5)
+orders,OrderId,Int64,attribute,192983,
+orders,CustomerId,Int64,attribute,192983,
+orders,CampaignId,Int64,attribute,192983,
+orders,OrderDate,datetime64[ns],attribute,192983,
+orders,City,object,attribute,192966,
+orders,State,object,attribute,191864,
+orders,ZipCode,object,attribute,192839,
+orders,PaymentType,object,attribute,192983,
+orders,TotalPrice,float64,attribute,192983,
+orders,NumOrderLines,Int64,attribute,192983,
+orders,NumUnits,Int64,attribute,192983,
+orders,HouseholdId,Int64,id,192983,
+orders,ZipKey,object,attribute,190434,
+orders,IsValidZip,object,attribute,192983,
+orders,IsWeekend,object,attribute,192983,
+orders,SpendBandSort,int64,attribute,192983,
+orders,SpendBand,object,attribute,192983,
+orders,PaymentMethod,object,attribute,192983,
+orders,HouseholdOrderSeq,Int64,attribute,189559,
+orders,IsFirstHouseholdOrder,object,attribute,192983,
+orders,RepeatWithin12M,object,attribute,156258,
+orders,Gender,object,attribute,192983,
+orders,Channel,object,attribute,192983,
+orders,ChannelGroup,object,attribute,192983,
+orders,Discount,Int64,attribute,192983,
+orders,FreeShippingFlag,object,attribute,192983,
+orders,DOW,object,attribute,192983,
+orders,IsHolidayWindow,object,attribute,192983,
+orders,Season,object,attribute,192983,
+orders,MedianHHInc,float64,attribute,186470,
+orders,pctBachelorsormore,float64,attribute,186004,
+orders,pctPoor,float64,attribute,185897,
+orders,pctNumHHPubAssist,float64,attribute,185847,
+orders,Latitude,float64,attribute,186470,
+orders,Longitude,float64,attribute,186470,
+orders,TotPop,Int64,attribute,186470,
+order_lines,OrderId,Int64,attribute,286017,
+order_lines,ProductId,Int64,attribute,286017,
+order_lines,ShipDate,datetime64[ns],attribute,286017,
+order_lines,UnitPrice,float64,attribute,286017,
+order_lines,NumUnits,Int64,attribute,286017,
+order_lines,TotalPrice,float64,attribute,286017,
+order_lines,ShipDelayDays,Int64,attribute,286017,
+order_lines,ShipDelayBandSort,int64,attribute,286017,
+order_lines,ShipDelayBand,object,attribute,286017,
+order_lines,GroupName,object,attribute,286017,
+order_lines,HouseholdId,Int64,id,286017,
+order_lines,OrderDate,datetime64[ns],attribute,286017,
+households,HouseholdId,int64,id,156259,
+households,FirstOrderDate,datetime64[ns],attribute,156258,
+households,FirstOrderId,Int64,attribute,156258,
+households,FirstDayOrders,Int64,attribute,156258,
+households,FirstState,object,attribute,155914,
+households,FirstOrderValue,float64,attribute,156258,
+households,FirstChannel,object,attribute,156258,
+households,Members,Int64,attribute,156258,
+households,Males,Int64,attribute,156258,
+households,Females,Int64,attribute,156258,
+households,IsKnownHousehold,object,attribute,156259,
+households,HouseholdSizeSort,int64,attribute,156259,
+households,HouseholdSize,object,attribute,156259,
+households,FirstChannelGroupSort,int64,attribute,156259,
+households,FirstChannelGroup,object,attribute,156259,
+households,FirstSpendBandSort,int64,attribute,156259,
+households,FirstSpendBand,object,attribute,156259,
+households,FirstPaymentMethod,object,attribute,156259,
+households,FirstOrderYear,Int64,attribute,156258,
+households,StartSeasonSort,int64,attribute,156259,
+households,StartSeason,object,attribute,156259,
+households,HasFirstDayTie,object,attribute,156259,
+households,FirstZipKey,object,attribute,156162,
+subscribers,RatePlan,object,attribute,5068035,
+subscribers,MonthlyFee,float64,attribute,5068035,
+subscribers,Market,object,attribute,5068035,
+subscribers,Channel,object,attribute,5068035,
+subscribers,StartDate,datetime64[ns],attribute,5067854,
+subscribers,StopDate,datetime64[ns],attribute,2677076,
+subscribers,StopType,object,attribute,2677076,
+subscribers,Tenure,Int64,attribute,5067891,
+subscribers,IsActive,Int64,attribute,5068035,
+subscribers,StopTypeName,object,attribute,5068035,
+subscribers,InSurvivalScope,object,attribute,5068035,
+subscribers,TenureBandSort,int64,attribute,5068035,
+subscribers,TenureBand,object,attribute,5068035,
+subscribers,RatePlanSort,int64,attribute,5068035,

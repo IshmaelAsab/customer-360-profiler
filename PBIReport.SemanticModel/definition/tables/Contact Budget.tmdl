@@ -1,0 +1,35 @@
+/// What-if selector: share of scored households to contact (1% to 50%). Used by the propensity contact-budget measures.
+table 'Contact Budget'
+	lineageTag: 826670eb-3122-4ee3-8e95-7e4b5e00d44e
+
+	column 'Budget Share'
+		dataType: double
+		isHidden
+		lineageTag: 6566e3cb-8c52-4586-b83f-d8982b699ff3
+		summarizeBy: none
+		sourceColumn: Budget Share
+
+	/// Share of scored households contacted, ranked by expected value.
+	column Budget
+		dataType: string
+		lineageTag: d8a7d332-f930-421a-aee0-92d7e84e0beb
+		sourceColumn: Budget
+		sortByColumn: 'Budget Sort'
+
+	column 'Budget Sort'
+		dataType: int64
+		isHidden
+		lineageTag: 1a33c51b-2801-4fc7-ab2c-99d7bb8ba708
+		summarizeBy: none
+		sourceColumn: Budget Sort
+
+	partition 'Contact Budget' = m
+		mode: import
+		source =
+				let
+				    T = Table.FromList(List.Transform({1..50}, each _ / 100), Splitter.SplitByNothing(), type table [Budget Share = number]),
+				    Label = Table.AddColumn(T, "Budget", each Text.From(Number.Round([Budget Share] * 100)) & "%", type text),
+				    Sort = Table.AddColumn(Label, "Budget Sort", each Number.Round([Budget Share] * 100), Int64.Type)
+				in
+				    Sort
+

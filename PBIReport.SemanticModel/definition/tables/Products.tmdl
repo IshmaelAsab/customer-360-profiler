@@ -1,0 +1,48 @@
+/// One row per product (4,040). Grain: ProductId. Product names are blank in the source and are not loaded.
+table Products
+	lineageTag: eab18a3f-3be7-4da0-826a-dc1f52e5e18f
+
+	column ProductId
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 220686fe-bcba-449a-a98d-5df8f8ce18c0
+		summarizeBy: none
+		sourceColumn: ProductId
+
+	/// Two-letter product group code.
+	column GroupCode
+		dataType: string
+		lineageTag: 5bcb9c9a-4dac-4015-b190-1563e6271be8
+		sourceColumn: GroupCode
+
+	/// Product group (ARTWORK, BOOK, GAME, APPAREL, OCCASION, CALENDAR, FREEBIE, OTHER, UNKNOWN).
+	column GroupName
+		dataType: string
+		lineageTag: 3454efa9-cdd7-4370-90b6-03edaf0303b0
+		sourceColumn: GroupName
+
+	/// Yes when the product was in stock at extract time.
+	column IsInStock
+		dataType: string
+		lineageTag: 2223f66d-fc08-4cda-87c5-09d52c733609
+		sourceColumn: IsInStock
+
+	/// List price of the product.
+	column FullPrice
+		dataType: decimal
+		formatString: \$#,0.00
+		lineageTag: dbbe5bd2-90da-4945-b52c-3f86cd5d425c
+		summarizeBy: none
+		sourceColumn: FullPrice
+
+	partition Products = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("Products", {"ProductId", "GroupCode", "GroupName", "IsInStock", "FullPrice"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"ProductId", Int64.Type}, {"GroupCode", type text}, {"GroupName", type text}, {"IsInStock", type text}, {"FullPrice", Currency.Type}}, "en-US"),
+				    Clean = Table.TransformColumns(Typed, {{"GroupName", each if _ = null or _ = "#N/A" then "UNKNOWN" else _, type text}, {"IsInStock", each if _ = "Y" then "Yes" else "No", type text}})
+				in
+				    Clean
+

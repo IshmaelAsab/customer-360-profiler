@@ -1,0 +1,866 @@
+[
+ {
+  "Table": "_Measures",
+  "Name": "Customers",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"#,0\"",
+  "Description": "Distinct customers with orders in context, excluding the Unknown customer (0). Each customer has exactly one order.",
+  "Expression": "CALCULATE ( DISTINCTCOUNT ( Orders[CustomerId] ), Orders[CustomerId] <> 0 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "First Order Date",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"yyyy-mm-dd\"",
+  "Description": "Earliest order date in context.",
+  "Expression": "MIN ( Orders[OrderDate] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Households",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"#,0\"",
+  "Description": "Distinct households with orders in context, excluding the Unknown household (0). The household is the customer unit of the solution.",
+  "Expression": "CALCULATE ( DISTINCTCOUNT ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Last Data Date",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"yyyy-mm-dd\"",
+  "Description": "Latest order date in the whole data set, ignoring all filters (2016-09-20). Guards time intelligence against empty future dates.",
+  "Expression": "CALCULATE ( MAX ( Orders[OrderDate] ), REMOVEFILTERS () )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Last Order Date",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"yyyy-mm-dd\"",
+  "Description": "Latest order date in context.",
+  "Expression": "MAX ( Orders[OrderDate] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Line Revenue",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"\\$#,0\"",
+  "Description": "Revenue from order lines; use with product filters (Products filter order lines, not order headers).",
+  "Expression": "SUM ( OrderLines[TotalPrice] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Order Lines",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"#,0\"",
+  "Description": "Number of order lines.",
+  "Expression": "COUNTROWS ( OrderLines )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Orders",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"#,0\"",
+  "Description": "Number of orders.",
+  "Expression": "COUNTROWS ( Orders )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Revenue",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"\\$#,0\"",
+  "Description": "Order revenue: sum of Orders[TotalPrice]. Equals line revenue when no product filter is applied.",
+  "Expression": "SUM ( Orders[TotalPrice] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Selected Cutoff",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"yyyy-mm-dd\"",
+  "Description": "Signature cutoff date chosen in 'Cutoff Date' (default 2016-01-01). Inputs use facts dated strictly before it.",
+  "Expression": "SELECTEDVALUE ( 'Cutoff Date'[Cutoff Date], DATE ( 2016, 1, 1 ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Units",
+  "DisplayFolder": "00 Base",
+  "FormatString": "\"#,0\"",
+  "Description": "Units ordered (Orders[NumUnits]).",
+  "Expression": "SUM ( Orders[NumUnits] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Headline Acquisition",
+  "DisplayFolder": "01 Narrative",
+  "FormatString": null,
+  "Description": "Acquisition headline: new households, first-order value and 12-month repeat rate.",
+  "Expression": "FORMAT ( [New Households], \"#,0\" ) & \" new households, first order \" & FORMAT ( [First-Order AOV], \"$#,0.00\" )\n    & \" on average; \" & FORMAT ( [Repeat Within 12M Rate], \"0.0%\" ) & \" ordered again within 12 months.\""
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Headline Executive",
+  "DisplayFolder": "01 Narrative",
+  "FormatString": null,
+  "Description": "Executive headline for the current filter: revenue, households, repeat rate and growth.",
+  "Expression": "VAR _g = [Revenue YoY %]\nRETURN\n    FORMAT ( [Revenue], \"$#,0\" ) & \" from \" & FORMAT ( [Households], \"#,0\" ) & \" households; \"\n        & FORMAT ( [Repeat Household Rate], \"0.0%\" ) & \" ordered more than once\"\n        & IF ( NOT ISBLANK ( _g ), \"; revenue \" & IF ( _g >= 0, \"up \", \"down \" ) & FORMAT ( ABS ( _g ), \"0.0%\" ) & \" like-for-like.\", \".\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Headline Subscribers",
+  "DisplayFolder": "01 Narrative",
+  "FormatString": null,
+  "Description": "Subscriber headline: active base, 365-day retention and voluntary stop share.",
+  "Expression": "FORMAT ( [Active Subscribers], \"#,0\" ) & \" active subscribers; \" & FORMAT ( [Retention 365 Days], \"0.0%\" )\n    & \" of new starts survive their first year; \" & FORMAT ( [Voluntary Stop Share], \"0%\" ) & \" of stops are voluntary.\""
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Order Value",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Revenue per order (AOV).",
+  "Expression": "DIVIDE ( [Revenue], [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Unit Price",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Revenue per unit.",
+  "Expression": "DIVIDE ( [Revenue], [Units] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Orders PY",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"#,0\"",
+  "Description": "Orders in the same period one year earlier, like-for-like (see Revenue PY).",
+  "Expression": "VAR _last = [Last Data Date]\nVAR _dates = FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] <= _last )\nRETURN\n    IF ( MIN ( 'Calendar'[Date] ) <= _last, CALCULATE ( [Orders], SAMEPERIODLASTYEAR ( _dates ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Orders YoY %",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"+0.0%;-0.0%;0.0%\"",
+  "Description": "Like-for-like order growth versus the prior year.",
+  "Expression": "VAR _py = [Orders PY]\nRETURN DIVIDE ( [Orders] - _py, _py )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Revenue PY",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"\\$#,0\"",
+  "Description": "Revenue in the same period one year earlier, like-for-like: only dates up to [Last Data Date] are shifted, so the partial year 2016 compares with 2015 to 20 September.",
+  "Expression": "VAR _last = [Last Data Date]\nVAR _dates = FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] <= _last )\nRETURN\n    IF ( MIN ( 'Calendar'[Date] ) <= _last, CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( _dates ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Revenue Rolling 12M",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"\\$#,0\"",
+  "Description": "Revenue in the 12 months ending at the last date in context (capped at [Last Data Date]).",
+  "Expression": "VAR _last = [Last Data Date]\nVAR _end = MIN ( MAX ( 'Calendar'[Date] ), _last )\nRETURN\n    IF ( MIN ( 'Calendar'[Date] ) <= _last, CALCULATE ( [Revenue], DATESINPERIOD ( 'Calendar'[Date], _end, -12, MONTH ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Revenue YoY %",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"+0.0%;-0.0%;0.0%\"",
+  "Description": "Like-for-like revenue growth versus the prior year.",
+  "Expression": "VAR _py = [Revenue PY]\nRETURN DIVIDE ( [Revenue] - _py, _py )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Revenue YTD",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"\\$#,0\"",
+  "Description": "Calendar year-to-date revenue; blank for dates after [Last Data Date].",
+  "Expression": "IF ( MIN ( 'Calendar'[Date] ) <= [Last Data Date], TOTALYTD ( [Revenue], 'Calendar'[Date] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Units per Order",
+  "DisplayFolder": "02 Performance",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Average units per order.",
+  "Expression": "DIVIDE ( [Units], [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Active Households 12M",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"#,0\"",
+  "Description": "Households that ordered in the 12 months before the selected cutoff (cutoff excluded).",
+  "Expression": "VAR _cut = [Selected Cutoff]\nRETURN CALCULATE ( [Households], DATESBETWEEN ( 'Calendar'[Date], EDATE ( _cut, -12 ), _cut - 1 ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Recency Days",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"#,0\"",
+  "Description": "Average days from each household's last order before the cutoff to the cutoff date (recency in RFM).",
+  "Expression": "VAR _cut = [Selected Cutoff]\nVAR _households =\n    CALCULATETABLE (\n        ADDCOLUMNS ( VALUES ( Orders[HouseholdId] ), \"@last\", CALCULATE ( MAX ( Orders[OrderDate] ) ) ),\n        DATESBETWEEN ( 'Calendar'[Date], BLANK (), _cut - 1 ),\n        Orders[HouseholdId] <> 0\n    )\nRETURN AVERAGEX ( _households, INT ( _cut - [@last] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Customers per Household",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Customer records per household with orders in context.",
+  "Expression": "DIVIDE ( [Customers], [Households] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Female Share",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of customers recorded as female.",
+  "Expression": "DIVIDE ( CALCULATE ( [Customers], Customers[Gender] = \"Female\" ), [Customers] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Male Share",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of customers recorded as male.",
+  "Expression": "DIVIDE ( CALCULATE ( [Customers], Customers[Gender] = \"Male\" ), [Customers] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Multi-member Household Share",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of households in context with two or more customer records.",
+  "Expression": "DIVIDE ( CALCULATE ( [Households], Households[Members] >= 2 ), [Households] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "New Households",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"#,0\"",
+  "Description": "Households whose first order falls in the current context (acquired in the period).",
+  "Expression": "CALCULATE ( [Households], Orders[IsFirstHouseholdOrder] = \"Yes\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Orders per Household",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Orders of known households divided by households.",
+  "Expression": "DIVIDE ( CALCULATE ( [Orders], Orders[HouseholdId] <> 0 ), [Households] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Repeat Household Rate",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of households in context with two or more orders in context (lifetime 14.1%).",
+  "Expression": "DIVIDE ( [Repeat Households], [Households] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Repeat Households",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"#,0\"",
+  "Description": "Households with two or more orders within the current context.",
+  "Expression": "COUNTROWS (\n    FILTER (\n        VALUES ( Orders[HouseholdId] ),\n        Orders[HouseholdId] <> 0 && CALCULATE ( COUNTROWS ( Orders ) ) >= 2\n    )\n)"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Repeat Within 12M Rate",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"0.0%\"",
+  "Description": "Leakage-free acquisition outcome: of households whose first order is in context and has 365 days of follow-up data, the share that placed a second order within 365 days. Slice by Households first-order attributes (channel, spend band, payment, season).",
+  "Expression": "VAR _yes = CALCULATE ( [Households], Orders[RepeatWithin12M] = \"Yes\" )\nVAR _observable = CALCULATE ( [Households], Orders[RepeatWithin12M] IN { \"Yes\", \"No\" } )\nRETURN DIVIDE ( _yes, _observable )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Returning Households",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"#,0\"",
+  "Description": "Households ordering in the context whose first order was earlier (active households minus new households).",
+  "Expression": "[Households] - [New Households]"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Revenue per Household",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Revenue of known households divided by households.",
+  "Expression": "DIVIDE ( CALCULATE ( [Revenue], Orders[HouseholdId] <> 0 ), [Households] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Unknown Gender Share",
+  "DisplayFolder": "03 Customers",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of customers with no gender recorded.",
+  "Expression": "DIVIDE ( CALCULATE ( [Customers], Customers[Gender] = \"Unknown\" ), [Customers] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Channel Revenue Share",
+  "DisplayFolder": "04 Acquisition",
+  "FormatString": "\"0.0%\"",
+  "Description": "Revenue share of the campaign channel in context among all selected channels.",
+  "Expression": "DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALLSELECTED ( Campaigns ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Discounted Order Share",
+  "DisplayFolder": "04 Acquisition",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of orders placed on a campaign with a discount.",
+  "Expression": "DIVIDE ( CALCULATE ( [Orders], Campaigns[HasDiscount] = \"Yes\" ), [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "First-Order AOV",
+  "DisplayFolder": "04 Acquisition",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Average value of households' first orders.",
+  "Expression": "DIVIDE ( [First-Order Revenue], [New Households] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "First-Order Revenue",
+  "DisplayFolder": "04 Acquisition",
+  "FormatString": "\"\\$#,0\"",
+  "Description": "Revenue of households' first orders in context.",
+  "Expression": "CALCULATE ( [Revenue], Orders[IsFirstHouseholdOrder] = \"Yes\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Free-Shipping Order Share",
+  "DisplayFolder": "04 Acquisition",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of orders placed on a free-shipping campaign.",
+  "Expression": "DIVIDE ( CALCULATE ( [Orders], Campaigns[FreeShippingFlag] = \"Yes\" ), [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Households with First-Day Ties",
+  "DisplayFolder": "04 Acquisition",
+  "FormatString": "\"#,0\"",
+  "Description": "Households that placed more than one order on their first order date (reference pattern 4 tie-break cases).",
+  "Expression": "CALCULATE ( [Households], Households[HasFirstDayTie] = \"Yes\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Payment Mix %",
+  "DisplayFolder": "04 Acquisition",
+  "FormatString": "\"0.0%\"",
+  "Description": "Order share of the payment method in context among all selected payment methods.",
+  "Expression": "DIVIDE ( [Orders], CALCULATE ( [Orders], ALLSELECTED ( Orders[PaymentMethod] ), ALLSELECTED ( Orders[PaymentType] ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Ship Delay Days",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"#,0.0\"",
+  "Description": "Average days from order to shipment across order lines.",
+  "Expression": "AVERAGE ( OrderLines[ShipDelayDays] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Distinct Products per Order",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Average number of distinct products per order (order-product pairs / orders with lines).",
+  "Expression": "DIVIDE ( COUNTROWS ( SUMMARIZE ( OrderLines, OrderLines[OrderId], OrderLines[ProductId] ) ), DISTINCTCOUNT ( OrderLines[OrderId] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Lines per Order",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Order lines per order.",
+  "Expression": "DIVIDE ( [Order Lines], [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Max Ship Delay Days",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"#,0\"",
+  "Description": "Longest ship delay in context.",
+  "Expression": "MAX ( OrderLines[ShipDelayDays] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Multi-group Household Share",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of households in context that bought from two or more product groups in context.",
+  "Expression": "VAR _multi =\n    COUNTROWS (\n        FILTER (\n            VALUES ( Orders[HouseholdId] ),\n            Orders[HouseholdId] <> 0\n                && CALCULATE ( COUNTROWS ( SUMMARIZE ( OrderLines, Products[GroupName] ) ) ) >= 2\n        )\n    )\nRETURN DIVIDE ( _multi, [Households] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Orders Containing Products",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"#,0\"",
+  "Description": "Orders containing at least one line of the products in context (order-presence form of the product pivot).",
+  "Expression": "DISTINCTCOUNT ( OrderLines[OrderId] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Orders over $200",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"#,0\"",
+  "Description": "Orders with value above $200 (reference pattern 6 numgt200).",
+  "Expression": "CALCULATE ( [Orders], Orders[TotalPrice] > 200 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Product Group Revenue Share",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"0.0%\"",
+  "Description": "Line revenue share of the product group in context among all selected products.",
+  "Expression": "DIVIDE ( [Line Revenue], CALCULATE ( [Line Revenue], ALLSELECTED ( Products ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Ship Delay over 7 Days Order Share",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of orders with at least one line shipped more than 7 days after ordering.",
+  "Expression": "DIVIDE ( CALCULATE ( DISTINCTCOUNT ( OrderLines[OrderId] ), OrderLines[ShipDelayDays] > 7 ), DISTINCTCOUNT ( OrderLines[OrderId] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Zero-Value Order Share",
+  "DisplayFolder": "05 Basket",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of orders with zero value (e.g. free items).",
+  "Expression": "DIVIDE ( CALCULATE ( [Orders], Orders[TotalPrice] <= 0 ), [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Holiday-Window Order Share",
+  "DisplayFolder": "06 Timing",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of orders placed within 7 days of a national holiday.",
+  "Expression": "DIVIDE ( CALCULATE ( [Orders], 'Calendar'[IsHolidayWindow] = \"Yes\" ), [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Seasonality Index",
+  "DisplayFolder": "06 Timing",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Revenue of the month of year in context divided by the average month-of-year revenue across the selected months (1.00 = average month).",
+  "Expression": "DIVIDE ( [Revenue], AVERAGEX ( ALLSELECTED ( 'Calendar'[MonthAbbr], 'Calendar'[Month] ), [Revenue] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Weekend Order Share",
+  "DisplayFolder": "06 Timing",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of orders placed on Saturday or Sunday, among orders with value > 0 and units > 0 (reference pattern 11).",
+  "Expression": "DIVIDE (\n    CALCULATE ( [Orders], Orders[IsWeekend] = \"Yes\", Orders[TotalPrice] > 0, Orders[NumUnits] > 0 ),\n    CALCULATE ( [Orders], Orders[TotalPrice] > 0, Orders[NumUnits] > 0 )\n)"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Weekend Revenue Share",
+  "DisplayFolder": "06 Timing",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of revenue from weekend orders (orders with value > 0 and units > 0).",
+  "Expression": "DIVIDE (\n    CALCULATE ( [Revenue], Orders[IsWeekend] = \"Yes\", Orders[TotalPrice] > 0, Orders[NumUnits] > 0 ),\n    CALCULATE ( [Revenue], Orders[TotalPrice] > 0, Orders[NumUnits] > 0 )\n)"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Weekend Shopper Score",
+  "DisplayFolder": "06 Timing",
+  "FormatString": "\"#,0.000\"",
+  "Description": "Reference compound odds score: product of odds of the weekend order, unit and revenue shares; 1 when any share is 100%. Household-level and prior-shrunk versions come from the Python notebooks.",
+  "Expression": "VAR _o = [Weekend Order Share]\nVAR _u = [Weekend Unit Share]\nVAR _d = [Weekend Revenue Share]\nRETURN\n    IF (\n        NOT ISBLANK ( _o ),\n        IF ( _o = 1 || _u = 1 || _d = 1, 1, DIVIDE ( _o, 1 - _o ) * DIVIDE ( _u, 1 - _u ) * DIVIDE ( _d, 1 - _d ) )\n    )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Weekend Unit Share",
+  "DisplayFolder": "06 Timing",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of units ordered at weekends (orders with value > 0 and units > 0).",
+  "Expression": "DIVIDE (\n    CALCULATE ( [Units], Orders[IsWeekend] = \"Yes\", Orders[TotalPrice] > 0, Orders[NumUnits] > 0 ),\n    CALCULATE ( [Units], Orders[TotalPrice] > 0, Orders[NumUnits] > 0 )\n)"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Active ZIPs",
+  "DisplayFolder": "07 Geography",
+  "FormatString": "\"#,0\"",
+  "Description": "Distinct valid ZIP codes with orders in context.",
+  "Expression": "DISTINCTCOUNTNOBLANK ( Orders[ZipKey] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Neighbourhood Bachelors Share",
+  "DisplayFolder": "07 Geography",
+  "FormatString": "\"0.0%\"",
+  "Description": "Average census share of adults with a bachelor's degree or more, over household-ZIP pairs in context.",
+  "Expression": "AVERAGEX ( FILTER ( SUMMARIZE ( Orders, Orders[HouseholdId], ZipCensus[zcta5], ZipCensus[pctBachelorsormore] ), Orders[HouseholdId] <> 0 && NOT ISBLANK ( ZipCensus[pctBachelorsormore] ) ), ZipCensus[pctBachelorsormore] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Neighbourhood Income",
+  "DisplayFolder": "07 Geography",
+  "FormatString": "\"\\$#,0\"",
+  "Description": "Average census median household income over household-ZIP pairs in context.",
+  "Expression": "AVERAGEX ( FILTER ( SUMMARIZE ( Orders, Orders[HouseholdId], ZipCensus[zcta5], ZipCensus[MedianHHInc] ), Orders[HouseholdId] <> 0 && NOT ISBLANK ( ZipCensus[MedianHHInc] ) ), ZipCensus[MedianHHInc] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Census Match Rate",
+  "DisplayFolder": "07 Geography",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of valid-ZIP orders whose ZIP is found in the census lookup.",
+  "Expression": "DIVIDE (\n    COUNTROWS ( FILTER ( Orders, NOT ISBLANK ( RELATED ( ZipCensus[zcta5] ) ) ) ),\n    CALCULATE ( [Orders], Orders[IsValidZip] = \"Yes\" )\n)"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Households per 10k Population",
+  "DisplayFolder": "07 Geography",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Household penetration: households in context per 10,000 residents of the census ZIPs where they ordered.",
+  "Expression": "VAR _pop = SUMX ( SUMMARIZE ( Orders, ZipCensus[zcta5], ZipCensus[TotPop] ), ZipCensus[TotPop] )\nRETURN DIVIDE ( CALCULATE ( [Households], NOT ISBLANK ( Orders[ZipKey] ) ), _pop ) * 10000"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "States Active",
+  "DisplayFolder": "07 Geography",
+  "FormatString": "\"#,0\"",
+  "Description": "Distinct ship-to states with orders in context.",
+  "Expression": "DISTINCTCOUNTNOBLANK ( Orders[State] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Valid ZIP Rate",
+  "DisplayFolder": "07 Geography",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of orders with a five-digit ZIP (reference pattern 3 validation).",
+  "Expression": "DIVIDE ( CALCULATE ( [Orders], Orders[IsValidZip] = \"Yes\" ), [Orders] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Declining ZIPs",
+  "DisplayFolder": "08 Trend",
+  "FormatString": "\"#,0\"",
+  "Description": "Valid ZIP codes in context with at least one most-recent year of falling households (Years of Declining Sales >= 1).",
+  "Expression": "COUNTROWS ( FILTER ( VALUES ( Orders[ZipKey] ), NOT ISBLANK ( Orders[ZipKey] ) && [Years of Declining Sales] >= 1 ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Year 1 Index",
+  "DisplayFolder": "08 Trend",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Year 1 households divided by the average of Years 1 to 7+ (reference pattern 12 year1_index; 1 when there is no history).",
+  "Expression": "VAR _pts = ADDCOLUMNS ( ALL ( 'Relative Year' ), \"@y\", COALESCE ( [ZIP Households (Relative Year)], 0 ) )\nVAR _y1 = SUMX ( FILTER ( _pts, 'Relative Year'[Years Before Cutoff] = 1 ), [@y] )\nVAR _total = SUMX ( _pts, [@y] )\nRETURN IF ( _total = 0, 1, DIVIDE ( _y1, _total / 7 ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Year 1/2 Growth",
+  "DisplayFolder": "08 Trend",
+  "FormatString": "\"#,0.00\"",
+  "Description": "Households in Year 1 divided by households in Year 2 (reference pattern 12 year1_2_growth).",
+  "Expression": "VAR _y1 = CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 1 )\nVAR _y2 = CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 2 )\nRETURN DIVIDE ( _y1, _y2 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Years of Declining Sales",
+  "DisplayFolder": "08 Trend",
+  "FormatString": "\"#,0\"",
+  "Description": "Consecutive most-recent years in which households fell (Year 1 < Year 2, Year 2 < Year 3, ...), 0 to 6 (reference pattern 12).",
+  "Expression": "VAR _y1 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 1 ), 0 )\nVAR _y2 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 2 ), 0 )\nVAR _y3 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 3 ), 0 )\nVAR _y4 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 4 ), 0 )\nVAR _y5 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 5 ), 0 )\nVAR _y6 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 6 ), 0 )\nVAR _y7 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 7 ), 0 )\nRETURN\n    SWITCH (\n        TRUE (),\n        _y1 >= _y2, 0,\n        _y2 >= _y3, 1,\n        _y3 >= _y4, 2,\n        _y4 >= _y5, 3,\n        _y5 >= _y6, 4,\n        _y6 >= _y7, 5,\n        6\n    )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "ZIP Households (Relative Year)",
+  "DisplayFolder": "08 Trend",
+  "FormatString": "\"#,0\"",
+  "Description": "Distinct households ordering with a valid ZIP in the relative year in context ('Relative Year' axis): Year n = calendar year (cutoff year - n); Year 7+ = seven or more years before. Orders on/after the cutoff are excluded (reference patterns 9 and 12).",
+  "Expression": "VAR _cut = [Selected Cutoff]\nVAR _cy = YEAR ( _cut )\nVAR _n = SELECTEDVALUE ( 'Relative Year'[Years Before Cutoff] )\nVAR _from = IF ( _n >= 7, DATE ( 1900, 1, 1 ), DATE ( _cy - _n, 1, 1 ) )\nVAR _to = MIN ( DATE ( _cy - _n, 12, 31 ), _cut - 1 )\nRETURN\n    IF (\n        NOT ISBLANK ( _n ),\n        CALCULATE (\n            [Households],\n            REMOVEFILTERS ( 'Calendar' ),\n            DATESBETWEEN ( 'Calendar'[Date], _from, _to ),\n            Orders[IsValidZip] = \"Yes\"\n        )\n    )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "ZIP Slope",
+  "DisplayFolder": "08 Trend",
+  "FormatString": "\"#,0.000\"",
+  "Description": "Least-squares slope of yearly households over the seven relative-year buckets (x = 1 for Year 7+ ... 7 for Year 1). Positive = growing. Equals the reference pivot formula for the 2016-01-01 cutoff.",
+  "Expression": "VAR _pts = ADDCOLUMNS ( ALL ( 'Relative Year' ), \"@y\", COALESCE ( [ZIP Households (Relative Year)], 0 ) )\nVAR _n = COUNTROWS ( _pts )\nVAR _sx = SUMX ( _pts, 'Relative Year'[Trend X] )\nVAR _sy = SUMX ( _pts, [@y] )\nVAR _sxx = SUMX ( _pts, 'Relative Year'[Trend X] * 'Relative Year'[Trend X] )\nVAR _sxy = SUMX ( _pts, 'Relative Year'[Trend X] * [@y] )\nRETURN IF ( _sy > 0, DIVIDE ( _n * _sxy - _sx * _sy, _n * _sxx - _sx * _sx ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Active Subscribers",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"#,0\"",
+  "Description": "Subscribers still active at the extract date.",
+  "Expression": "CALCULATE ( [Subscribers], Subscribers[IsActive] = 1 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Monthly Fee",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Average monthly fee of subscribers in context.",
+  "Expression": "AVERAGE ( Subscribers[MonthlyFee] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Average Tenure Days",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"#,0\"",
+  "Description": "Average observed tenure in days (excludes negative tenures). Biased low for active subscribers; use survival measures for retention.",
+  "Expression": "CALCULATE ( AVERAGE ( Subscribers[Tenure] ), Subscribers[Tenure] >= 0 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Early Stop Rate 90 Days",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0%\"",
+  "Description": "Of in-scope subscribers with 90 days observable (stopped, or tenure >= 90), the share who stopped before day 90. A simple early-life churn rate.",
+  "Expression": "VAR _early = CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = \"Yes\", Subscribers[IsActive] = 0, Subscribers[Tenure] < 90 )\nVAR _observable =\n    CALCULATE (\n        [Subscribers],\n        Subscribers[InSurvivalScope] = \"Yes\",\n        FILTER ( ALL ( Subscribers[IsActive], Subscribers[Tenure] ), Subscribers[IsActive] = 0 || Subscribers[Tenure] >= 90 )\n    )\nRETURN DIVIDE ( _early, _observable )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Hazard",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0000%\"",
+  "Description": "Daily stop hazard at the tenure day in context: stops at t / subscribers at risk at t (reference pattern 1).",
+  "Expression": "DIVIDE ( [Stops at Tenure], [Subscribers at Risk] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Involuntary Stop Share",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of stops that were involuntary (e.g. non-payment).",
+  "Expression": "DIVIDE ( CALCULATE ( [Subscribers], Subscribers[StopTypeName] = \"Involuntary\" ), [Stopped Subscribers] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Migration Stop Share",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of stops that were migrations to another product.",
+  "Expression": "DIVIDE ( CALCULATE ( [Subscribers], Subscribers[StopTypeName] = \"Migration\" ), [Stopped Subscribers] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Retention 365 Days",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0%\"",
+  "Description": "Kaplan-Meier survival to day 365 for in-scope subscribers in context.",
+  "Expression": "CALCULATE ( [Survival], 'Tenure Days'[Tenure Day] = 365 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Stop Rate",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0%\"",
+  "Description": "Stopped subscribers as a share of subscribers (not time-adjusted; see survival measures).",
+  "Expression": "DIVIDE ( [Stopped Subscribers], [Subscribers] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Stopped Subscribers",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"#,0\"",
+  "Description": "Subscribers who have stopped (any stop type).",
+  "Expression": "CALCULATE ( [Subscribers], Subscribers[IsActive] = 0 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Stops at Tenure",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"#,0\"",
+  "Description": "In-scope subscribers who stopped exactly at the tenure day in context.",
+  "Expression": "VAR _t = SELECTEDVALUE ( 'Tenure Days'[Tenure Day] )\nRETURN IF ( NOT ISBLANK ( _t ), CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = \"Yes\", Subscribers[Tenure] = _t, Subscribers[IsActive] = 0 ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Subscribers",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"#,0\"",
+  "Description": "Number of subscribers.",
+  "Expression": "COUNTROWS ( Subscribers )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Subscribers at Risk",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"#,0\"",
+  "Description": "In-scope subscribers (left-truncation rule) still observed at the tenure day in context ('Tenure Days' axis): tenure >= t.",
+  "Expression": "VAR _t = SELECTEDVALUE ( 'Tenure Days'[Tenure Day] )\nRETURN IF ( NOT ISBLANK ( _t ), CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = \"Yes\", Subscribers[Tenure] >= _t ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Survival",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0%\"",
+  "Description": "Kaplan-Meier survival to tenure day t in context ('Tenure Days' axis): product over k < t of (1 - hazard(k)) for in-scope subscribers (reference pattern 1: survival at the start of day t). Plot against 'Tenure Days'[Tenure Day] for curves; slice by market, channel, rate plan or start cohort.",
+  "Expression": "VAR _t = SELECTEDVALUE ( 'Tenure Days'[Tenure Day] )\nVAR _byTenure =\n    CALCULATETABLE (\n        ADDCOLUMNS (\n            VALUES ( Subscribers[Tenure] ),\n            \"@n\", CALCULATE ( COUNTROWS ( Subscribers ) ),\n            \"@s\", CALCULATE ( COUNTROWS ( Subscribers ), Subscribers[IsActive] = 0 )\n        ),\n        Subscribers[InSurvivalScope] = \"Yes\"\n    )\nVAR _total = SUMX ( _byTenure, [@n] )\nVAR _steps =\n    ADDCOLUMNS (\n        FILTER ( _byTenure, Subscribers[Tenure] < _t && [@s] > 0 ),\n        \"@atRisk\", VAR _k = Subscribers[Tenure] RETURN _total - SUMX ( FILTER ( _byTenure, Subscribers[Tenure] < _k ), [@n] )\n    )\nRETURN\n    IF (\n        NOT ISBLANK ( _t ) && _total > 0,\n        IF ( ISEMPTY ( _steps ), 1, PRODUCTX ( _steps, 1 - DIVIDE ( [@s], [@atRisk] ) ) )\n    )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Voluntary Stop Share",
+  "DisplayFolder": "09 Survival",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of stops that were voluntary (customer choice).",
+  "Expression": "DIVIDE ( CALCULATE ( [Subscribers], Subscribers[StopTypeName] = \"Voluntary\" ), [Stopped Subscribers] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Households Before Cutoff",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Households with at least one order before the selected cutoff (the signature driving population).",
+  "Expression": "CALCULATE ( [Households], DATESBETWEEN ( 'Calendar'[Date], BLANK (), [Selected Cutoff] - 1 ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Invalid Tenure Subscribers",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Subscribers with negative tenure (excluded from survival).",
+  "Expression": "CALCULATE ( [Subscribers], Subscribers[Tenure] < 0 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Invalid ZIP Orders",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Orders whose ZipCode is not exactly five digits.",
+  "Expression": "CALCULATE ( [Orders], Orders[IsValidZip] = \"No\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Leakage Gap Households",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Households seen before the cutoff that also ordered on/after it: their lifetime (naive) summaries would include future information (reference patterns 3 and 6).",
+  "Expression": "VAR _cut = [Selected Cutoff]\nVAR _before = CALCULATETABLE ( VALUES ( Orders[HouseholdId] ), DATESBETWEEN ( 'Calendar'[Date], BLANK (), _cut - 1 ), Orders[HouseholdId] <> 0 )\nVAR _after = CALCULATETABLE ( VALUES ( Orders[HouseholdId] ), DATESBETWEEN ( 'Calendar'[Date], _cut, BLANK () ), Orders[HouseholdId] <> 0 )\nRETURN COUNTROWS ( INTERSECT ( _before, _after ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Leakage Gap Share",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"0.0%\"",
+  "Description": "Leakage gap households as a share of households before the cutoff.",
+  "Expression": "DIVIDE ( [Leakage Gap Households], [Households Before Cutoff] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Negative Ship Delay Lines",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Order lines shipped before the order date (data-quality exception).",
+  "Expression": "CALCULATE ( [Order Lines], OrderLines[ShipDelayDays] < 0 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Order-Line Reconciliation Difference",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Order revenue minus line revenue for the orders in context; should be $0.00 (do not use with product filters).",
+  "Expression": "[Revenue] - [Line Revenue]"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Orders Before Cutoff",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Orders dated before the selected cutoff: the population a leakage-safe signature may use.",
+  "Expression": "CALCULATE ( [Orders], DATESBETWEEN ( 'Calendar'[Date], BLANK (), [Selected Cutoff] - 1 ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Subscribers Outside Survival Scope",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Subscribers excluded by the left-truncation rule (started before stops were recorded) or with invalid tenure.",
+  "Expression": "CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = \"No\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Unknown-Customer Orders",
+  "DisplayFolder": "10 Governance",
+  "FormatString": "\"#,0\"",
+  "Description": "Orders whose CustomerId (0) has no customer record; included in revenue, excluded from household analytics.",
+  "Expression": "CALCULATE ( [Orders], Orders[CustomerId] = 0 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "AOV 95% CI Lower",
+  "DisplayFolder": "11 Statistics",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Lower bound of the normal-approximation 95% confidence interval for average order value; BLANK when fewer than two orders.",
+  "Expression": "VAR _sd = [Order Value Std Dev]\nRETURN IF ( NOT ISBLANK ( _sd ), [Average Order Value] - 1.96 * DIVIDE ( _sd, SQRT ( [Orders] ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "AOV 95% CI Upper",
+  "DisplayFolder": "11 Statistics",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Upper bound of the normal-approximation 95% confidence interval for average order value; BLANK when fewer than two orders.",
+  "Expression": "VAR _sd = [Order Value Std Dev]\nRETURN IF ( NOT ISBLANK ( _sd ), [Average Order Value] + 1.96 * DIVIDE ( _sd, SQRT ( [Orders] ) ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Median Household Revenue",
+  "DisplayFolder": "11 Statistics",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Median revenue per known household in context.",
+  "Expression": "MEDIANX ( FILTER ( VALUES ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 ), CALCULATE ( [Revenue] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Median Order Value",
+  "DisplayFolder": "11 Statistics",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Median order value in context.",
+  "Expression": "MEDIAN ( Orders[TotalPrice] )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Order Value Std Dev",
+  "DisplayFolder": "11 Statistics",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "Sample standard deviation of order value; BLANK when fewer than two orders are in context (STDEV.S is undefined for one value).",
+  "Expression": "VAR _n = COUNTROWS ( Orders )\nRETURN IF ( _n >= 2, STDEV.S ( Orders[TotalPrice] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "P90 Household Revenue",
+  "DisplayFolder": "11 Statistics",
+  "FormatString": "\"\\$#,0.00\"",
+  "Description": "90th percentile of revenue per known household in context (inclusive method).",
+  "Expression": "PERCENTILEX.INC ( FILTER ( VALUES ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 ), CALCULATE ( [Revenue] ), 0.9 )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Top 20% Household Revenue Share",
+  "DisplayFolder": "11 Statistics",
+  "FormatString": "\"0.0%\"",
+  "Description": "Share of known-household revenue from the top 20% of households by revenue (Pareto concentration; ties at the boundary are included by TOPN).",
+  "Expression": "VAR _hh = ADDCOLUMNS ( FILTER ( VALUES ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 ), \"@r\", CALCULATE ( [Revenue] ) )\nVAR _k = ROUNDUP ( COUNTROWS ( _hh ) * 0.2, 0 )\nVAR _top = TOPN ( _k, _hh, [@r], DESC )\nRETURN DIVIDE ( SUMX ( _top, [@r] ), SUMX ( _hh, [@r] ) )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Colour Decline",
+  "DisplayFolder": "12 Helpers",
+  "FormatString": null,
+  "Description": "Conditional-format colour for ZIP watchlists: red for 3+ years of decline, amber for 1-2, teal otherwise.",
+  "Expression": "VAR _d = [Years of Declining Sales]\nRETURN SWITCH ( TRUE (), _d >= 3, \"#E60000\", _d >= 1, \"#EB9700\", \"#007C92\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Colour Growth",
+  "DisplayFolder": "12 Helpers",
+  "FormatString": null,
+  "Description": "Conditional-format colour: teal for growth, red for decline, grey when blank.",
+  "Expression": "VAR _g = [Revenue YoY %]\nRETURN SWITCH ( TRUE (), ISBLANK ( _g ), \"#4A4D4E\", _g < 0, \"#E60000\", \"#007C92\" )"
+ },
+ {
+  "Table": "_Measures",
+  "Name": "Data As-Of Label",
+  "DisplayFolder": "12 Helpers",
+  "FormatString": null,
+  "Description": "Footer text: last order date in the data and the selected cutoff.",
+  "Expression": "\"Orders to \" & FORMAT ( [Last Data Date], \"d mmm yyyy\" ) & \"  |  Signature cutoff \" & FORMAT ( [Selected Cutoff], \"d mmm yyyy\" )"
+ }
+]

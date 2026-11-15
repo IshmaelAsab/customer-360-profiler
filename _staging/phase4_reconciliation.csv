@@ -1,0 +1,146 @@
+check,python,power_bi,abs_diff,match
+Scored households,144348.0,144348.0,0.0,True
+Expected buyers,4865.881188284242,4865.881188284243,9.094947017729282e-13,True
+Expected value,454622.4930031189,454622.4930031193,4.0745362639427185e-10,True
+Average propensity,0.033709377256936304,0.03370937725693631,6.938893903907228e-18,True
+Top-decile households,14435.0,14435.0,0.0,True
+Average shrunk weekend share,0.2159172806716519,0.21591728067165203,1.3877787807814457e-16,True
+Average miles from centroid,748.381330116479,748.3813301164802,1.1368683772161603e-12,True
+Hypotheses supported,10.0,10.0,0.0,True
+Hypotheses partly supported,4.0,4.0,0.0,True
+Hypotheses rejected,0.0,0.0,0.0,True
+Segment households: 2011 buyers,20802.0,20802.0,0.0,True
+Segment expected value: 2011 buyers,38110.067340612324,38110.06734061231,1.4551915228366852e-11,True
+Segment households via 1:1 relationship (Households measure): 2011 buyers,20802.0,20802.0,0.0,True
+Segment share: 2011 buyers,0.14411006733726828,0.14411006733726828,0.0,True
+"Segment households: 2014 buyers, freebies",31862.0,31862.0,0.0,True
+"Segment expected value: 2014 buyers, freebies",99041.11179924457,99041.1117992448,2.3283064365386963e-10,True
+"Segment households via 1:1 relationship (Households measure): 2014 buyers, freebies",31862.0,31862.0,0.0,True
+"Segment share: 2014 buyers, freebies",0.22073045695125668,0.22073045695125668,0.0,True
+Segment households: Zero-value other payment,3568.0,3568.0,0.0,True
+Segment expected value: Zero-value other payment,1299.55167454225,1299.5516745422492,9.094947017729282e-13,True
+Segment households via 1:1 relationship (Households measure): Zero-value other payment,3568.0,3568.0,0.0,True
+Segment share: Zero-value other payment,0.02471804250838252,0.02471804250838252,0.0,True
+Segment households: 2012 buyers,17872.0,17872.0,0.0,True
+Segment expected value: 2012 buyers,57694.56212276771,57694.5621227677,1.4551915228366852e-11,True
+Segment households via 1:1 relationship (Households measure): 2012 buyers,17872.0,17872.0,0.0,True
+Segment share: 2012 buyers,0.1238118990218084,0.1238118990218084,0.0,True
+"Segment households: 2010 buyers, ad channel",15504.0,15504.0,0.0,True
+"Segment expected value: 2010 buyers, ad channel",25158.41175242213,25158.411752422056,7.275957614183426e-11,True
+"Segment households via 1:1 relationship (Households measure): 2010 buyers, ad channel",15504.0,15504.0,0.0,True
+"Segment share: 2010 buyers, ad channel",0.10740709950951867,0.10740709950951867,0.0,True
+"Segment households: 2009 or earlier buyers, ad channel",7023.0,7023.0,0.0,True
+"Segment expected value: 2009 or earlier buyers, ad channel",12019.278884742154,12019.278884742163,9.094947017729282e-12,True
+"Segment households via 1:1 relationship (Households measure): 2009 or earlier buyers, ad channel",7023.0,7023.0,0.0,True
+"Segment share: 2009 or earlier buyers, ad channel",0.04865325463463297,0.04865325463463297,0.0,True
+"Segment households: 2013 buyers, web channel",23120.0,23120.0,0.0,True
+"Segment expected value: 2013 buyers, web channel",54307.23461958175,54307.234619581846,9.458744898438454e-11,True
+"Segment households via 1:1 relationship (Households measure): 2013 buyers, web channel",23120.0,23120.0,0.0,True
+"Segment share: 2013 buyers, web channel",0.1601684817247208,0.1601684817247208,0.0,True
+"Segment households: 2015 buyers, freebies",24597.0,24597.0,0.0,True
+"Segment expected value: 2015 buyers, freebies",166992.27480920602,166992.274809206,2.9103830456733704e-11,True
+"Segment households via 1:1 relationship (Households measure): 2015 buyers, freebies",24597.0,24597.0,0.0,True
+"Segment share: 2015 buyers, freebies",0.17040069831241167,0.17040069831241167,0.0,True
+Blank segment = households first seen on/after the cutoff (Households measure),11910.0,11910.0,0.0,True
+Value tier households: Low,86609.0,86609.0,0.0,True
+Value tier expected value share: Low,0.2044476801496988,0.20444768014969913,3.3306690738754696e-16,True
+Value tier households: High,14434.0,14434.0,0.0,True
+Value tier expected value share: High,0.4687541975826182,0.468754197582616,2.220446049250313e-15,True
+Value tier households: Medium,43305.0,43305.0,0.0,True
+Value tier expected value share: Medium,0.32679812226768296,0.32679812226768495,1.9984014443252818e-15,True
+"Expected buyers, decile 9",201.16080998755032,201.1608099875531,2.7853275241795927e-12,True
+"Expected buyers, decile 2",746.8868381765807,746.8868381765636,1.7053025658242404e-11,True
+"Expected buyers, decile 8",218.41795561533246,218.41795561533613,3.666400516522117e-12,True
+"Expected buyers, decile 6",274.09779584780296,274.0977958478105,7.560174708487466e-12,True
+"Expected buyers, decile 7",218.41795561533246,218.4179556153367,4.234834705130197e-12,True
+"Expected buyers, decile 1",2000.2005781967152,2000.2005781967198,4.547473508864641e-12,True
+"Expected buyers, decile 5",311.26109388978415,311.2610938897893,5.172751116333529e-12,True
+"Expected buyers, decile 10",147.39592422649008,147.3959242264902,1.1368683772161603e-13,True
+"Expected buyers, decile 4",336.18631732168717,336.18631732168143,5.7411853049416095e-12,True
+"Expected buyers, decile 3",411.85591940696685,411.85591940697884,1.1993961379630491e-11,True
+Contact households 5%,7218.0,7218.0,0.0,True
+"Contact expected value 5% (TOPN, ties incl.)",153328.96204080136,153328.9620408012,1.4551915228366852e-10,True
+"Contact expected buyers 5% (TOPN, ties incl.)",1293.892711082236,1293.892711082262,2.5920599000528455e-11,True
+Contact expected value 5% vs notebook 13 table (info),153318.2638624687,153328.9620408012,,True
+Contact households 10%,14435.0,14435.0,0.0,True
+"Contact expected value 10% (TOPN, ties incl.)",213112.8267310538,213112.8267310545,6.984919309616089e-10,True
+"Contact expected buyers 10% (TOPN, ties incl.)",1890.8887102941403,1890.8887102942435,1.0322764865122736e-10,True
+Contact expected value 10% vs notebook 13 table (info),213112.8267310538,213112.8267310545,,True
+Contact households 20%,28870.0,28870.0,0.0,True
+"Contact expected value 20% (TOPN, ties incl.)",283860.7775882231,283860.77758822276,3.4924596548080444e-10,True
+"Contact expected buyers 20% (TOPN, ties incl.)",2571.725617464461,2571.7256174644167,4.411049303598702e-11,True
+Contact expected value 20% vs notebook 13 table (info),283856.8773233148,283860.77758822276,,True
+Contact households 30%,43305.0,43305.0,0.0,True
+"Contact expected value 30% (TOPN, ties incl.)",330252.197070319,330252.19707031845,5.238689482212067e-10,True
+"Contact expected buyers 30% (TOPN, ties incl.)",3077.7332093678515,3077.733209367692,1.596163201611489e-10,True
+Contact expected value 30% vs notebook 13 table (info),330249.58432463405,330252.19707031845,,True
+Survival day 90: Python table vs DAX measure,0.8977577483366459,0.8977577483366459,0.0,True
+Survival day 90: Python Survival measure,0.8977577483366459,0.8977577483366459,0.0,True
+Survival day 180: Python table vs DAX measure,0.8180251892499047,0.8180251892499044,3.3306690738754696e-16,True
+Survival day 180: Python Survival measure,0.8180251892499047,0.8180251892499047,0.0,True
+Survival day 365: Python table vs DAX measure,0.7125717564569706,0.7125717564569695,1.1102230246251565e-15,True
+Survival day 365: Python Survival measure,0.7125717564569706,0.7125717564569706,0.0,True
+Survival day 730: Python table vs DAX measure,0.4105177699320762,0.41051776993207617,5.551115123125783e-17,True
+Survival day 730: Python Survival measure,0.4105177699320762,0.4105177699320762,0.0,True
+S(365) Gotham: Python vs DAX,0.6815866060552196,0.6815866060552207,1.1102230246251565e-15,True
+S(365) Metropolis: Python vs DAX,0.7095690982289217,0.7095690982289209,7.771561172376096e-16,True
+S(365) Smallville: Python vs DAX,0.8293968800743636,0.829396880074363,6.661338147750939e-16,True
+Result set total: households_by_year,174502.0,174502.0,0.0,True
+Result set total: new_households_by_year,156258.0,156258.0,0.0,True
+Result set total: repeat_by_first_channel,0.5168348842685058,0.5168348842685058,0.0,True
+Result set total: repeat_by_spend_band,0.6046765951019616,0.6046765951019616,0.0,True
+Result set total: followon_value_by_spend_band,81.98147117283878,81.98147117283878,0.0,True
+Result set total: repeat_by_first_offer,0.3273186516005957,0.3273186516005957,0.0,True
+Result set total: repeat_by_first_payment,0.518720734157103,0.518720734157103,0.0,True
+Result set total: value_at_stake_by_channel,176.69695009490906,176.69695009490906,0.0,True
+Result set total: rfm_grid_buy_rate,1.1235693092000218,1.1235693092000218,0.0,True
+Result set total: rfm_grid_target_revenue,145.81711180768298,145.81711180768298,0.0,True
+Result set total: pareto_curve,168.67586639149127,168.6758663914913,2.842170943040401e-14,True
+Result set total: pivot_buy_rate,0.4926979730102311,0.492697973010231,1.1102230246251565e-16,True
+Result set total: value_by_groups,356.5484032139274,356.5484032139274,0.0,True
+Result set total: buy_rate_by_groups,0.0917701722080011,0.0917701722080011,0.0,True
+Result set total: buy_rate_by_ship_delay,0.2506672475080829,0.25066724750808295,5.551115123125783e-17,True
+Result set total: dow_order_index,7.0,7.0,0.0,True
+Result set total: month_order_index,11.978366495169215,11.978366495169215,0.0,True
+Result set total: start_season_repeat_rate,0.3655951616553951,0.3655951616553951,0.0,True
+Result set total: prior_weight_brier,2.190762296765726,2.1907622967657256,4.440892098500626e-16,True
+Result set total: shrinkage_variance_reduction,4.417886500120151,4.417886500120151,0.0,True
+Result set total: income_band_index,9.641131594440814,9.641131594440814,0.0,True
+Result set total: zip_penetration_leakage,0.9999999999999999,0.9999999999999999,0.0,True
+Result set total: local_penetration_repeat,0.3561929467678957,0.3561929467678957,0.0,True
+Result set total: aov_by_census_quintile,656.4933259918294,656.4933259918294,0.0,True
+Result set total: distance_band_odds_ratio,9.683579944581718,9.683579944581718,0.0,True
+Result set total: bearing_share,0.9999999999999999,0.9999999999999999,0.0,True
+Result set total: relative_year_households,160333.0,160333.0,0.0,True
+Result set total: slope_gap_by_years_present,1.2342216108871247,1.2342216108871247,0.0,True
+Result set total: zips_by_years_declining,13047.0,13047.0,0.0,True
+Result set total: h7_forward_household_change,1.2084998193888312,1.2084998193888312,0.0,True
+Result set total: watchlist_revenue_at_risk,1708411.5,1708411.5,0.0,True
+Result set total: rmst_365_by_group,4206.358453788138,4206.358453788138,0.0,True
+Result set total: survival_365_by_group,9.929787152743252,9.929787152743252,0.0,True
+Result set total: median_survival_days,5587.0,5587.0,0.0,True
+Result set total: window_daily_hazard,0.0585948641212546,0.0585948641212546,0.0,True
+Result set total: left_trunc_vs_delayed_S365,5.821310439534949,5.821310439534949,0.0,True
+Result set total: pbi_reconciliation_abs_diff,3.7192471324942744e-15,3.7192471324942744e-15,0.0,True
+Result set total: cox_hazard_ratio,75.7862090900588,75.78620909005879,1.4210854715202004e-14,True
+Result set total: retention_value_at_stake,14827614.398952663,14827614.398952661,1.862645149230957e-09,True
+Result set total: cumulative_incidence_by_cause,1.7533600732219266,1.7533600732219268,2.220446049250313e-16,True
+Result set total: ph_test_chi2,1115.8699599261602,1115.8699599261602,0.0,True
+Result set total: 11_silhouette_by_k,0.6857359046981067,0.6857359046981067,0.0,True
+Result set total: 11_segment_revenue_per_hh,557.0230919079787,557.0230919079787,0.0,True
+Result set total: 11_segment_buy_rate_2016,0.10718747161342079,0.10718747161342079,0.0,True
+Result set total: 11_segment_household_share,0.9999999999999996,0.9999999999999996,0.0,True
+Result set total: 11_segment_revenue_share,0.9999999999999996,0.9999999999999996,0.0,True
+Result set total: 12_leakage_share_by_feature,0.2803849031507179,0.2803849031507179,0.0,True
+Result set total: 12_auc_naive_vs_cutoff,2.711853697842247,2.711853697842247,0.0,True
+Result set total: 12_auc_inflation,0.2879058864367475,0.2879058864367475,0.0,True
+Result set total: 12_city_token_qa,54096.0,54096.0,0.0,True
+Result set total: 12_city_group_buy_rate,0.0432274842005599,0.0432274842005599,0.0,True
+Result set total: 13_test_metrics,9.061876780224143,9.061876780224143,0.0,True
+Result set total: 13_decile_lift,19.999674075874108,19.999674075874108,0.0,True
+Result set total: 13_cumulative_gains,14.991170477699796,14.991170477699795,1.7763568394002505e-15,True
+Result set total: 13_calibration,0.727290706681669,0.7272907066816688,1.1102230246251565e-16,True
+Result set total: 13_driver_importance,0.13098953238458347,0.1309895323845835,2.7755575615628914e-17,True
+Result set total: 13_contact_budget_value,980537.5522414714,980537.5522414714,0.0,True
+Result set total: 13_contact_budget_breakeven,53.46621226453193,53.46621226453193,0.0,True
+Result set total: 13_value_tier,454622.4930031189,454622.4930031189,0.0,True

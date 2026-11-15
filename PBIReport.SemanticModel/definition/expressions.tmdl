@@ -1,0 +1,54 @@
+/// Folder holding the offline source extracts (UTF-8, tab-separated .tsv with header). Change this one value to move the data.
+expression DataFolder = "C:\Users\hp\Projects\customer-360-profiler\_Data\raw" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: dccc3557-ea2a-4ea4-9ba3-a53ebe59a015
+	queryGroup: Parameters
+
+/// Reads one offline extract <DataFolder>\<name>.tsv (UTF-8, tab-separated, header row), promotes headers, optionally keeps only the listed columns, and turns missing values into null in every column: empty fields (SQL NULL) and the NUL character that bcp writes for SQL empty strings. All columns are text; each table query applies its own types with the en-US culture.
+expression ReadTsv =
+		(name as text, optional columns as nullable list) as table =>
+		    let
+		        Source = Csv.Document(File.Contents(DataFolder & "\" & name & ".tsv"), [Delimiter = "#(tab)", Encoding = 65001, QuoteStyle = QuoteStyle.None]),
+		        Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+		        Selected = if columns = null then Promoted else Table.SelectColumns(Promoted, columns),
+		        Nul = Character.FromNumber(0),
+		        Nulls = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (c) => {c, (v) => if v = "" or v = Nul then null else v}))
+		    in
+		        Nulls
+	lineageTag: b7870f66-ef37-4c93-a8ad-f3ecba2ea9e1
+	queryGroup: Parameters
+
+/// Order value band sort key: 1 $0, 2 under $25, 3 $25-49, 4 $50-99, 5 $100-199, 6 $200+. Labels in SpendBandLabels.
+expression SpendBandSort =
+		(amount as nullable number) as number =>
+		    if amount = null or amount <= 0 then 1
+		    else if amount < 25 then 2
+		    else if amount < 50 then 3
+		    else if amount < 100 then 4
+		    else if amount < 200 then 5
+		    else 6
+	lineageTag: 20fa2b2e-c01a-4c37-b05d-c1e0be365ad9
+	queryGroup: Parameters
+
+/// Labels for SpendBandSort 1..6.
+expression SpendBandLabels = {"$0", "Under $25", "$25-49", "$50-99", "$100-199", "$200+"}
+	lineageTag: ae267834-280f-43a5-9395-90209962a31c
+	queryGroup: Parameters
+
+/// Folder holding the Python analytics exports (customer_analytics.csv, c360_results.csv, c360_test_results.csv, subscriber_survival.csv). Change this one value to move them.
+expression AnalyticsFolder = "C:\Users\hp\Projects\customer-360-profiler\_PythonNotebook\outputs" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 1b30460c-931b-449d-8e68-df383e6fc3cb
+	queryGroup: Parameters
+
+/// Reads one Python export <AnalyticsFolder>\<name>.csv (UTF-8, comma, quoted, header), optionally keeps the listed columns, and turns empty fields into null. Columns are text; each table query types them with the en-US culture.
+expression ReadCsv =
+		(name as text, optional columns as nullable list) as table =>
+		    let
+		        Source = Csv.Document(File.Contents(AnalyticsFolder & "\" & name & ".csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		        Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+		        Selected = if columns = null then Promoted else Table.SelectColumns(Promoted, columns),
+		        Nulls = Table.TransformColumns(Selected, List.Transform(Table.ColumnNames(Selected), (c) => {c, (v) => if v = "" then null else v}))
+		    in
+		        Nulls
+	lineageTag: 67bd3fd6-a8ed-4f2b-a55c-8fd473d6ed60
+	queryGroup: Parameters
+

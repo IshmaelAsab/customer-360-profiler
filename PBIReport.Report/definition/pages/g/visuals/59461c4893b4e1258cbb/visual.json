@@ -1,0 +1,376 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "59461c4893b4e1258cbb",
+  "position": {
+    "x": 436,
+    "y": 178,
+    "z": 1011,
+    "height": 506,
+    "width": 412,
+    "tabOrder": 1011
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Terms (continued)",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#E60000",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Penetration: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "households per 10,000 residents of the census ZIPs where they ordered.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ZIP slope: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "least-squares trend of yearly households over seven relative years before the cutoff; negative = shrinking.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Years of declining sales: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "consecutive most-recent years in which a ZIP's households fell; 3+ places a ZIP on the watchlist.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Kaplan-Meier survival: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "share of subscribers still active at each tenure day, allowing for those still active (censored).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Left truncation: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "subscribers who started before data capture enter the risk set only from when they were observed.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hazard: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "probability of stopping on a given tenure day among those still active.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "RMST-365: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "restricted mean survival time: average days active during the first year.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Hazard ratio: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "relative stopping risk of a group versus its reference in the Cox model (above 1 = riskier).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Propensity score: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "modelled probability that a household orders in the next 365 days (trained on 2014, tested on 2015).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lift / cumulative gains: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "how much better the top deciles are than random contact; gains show buyers captured by depth.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Expected value: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "propensity x expected order value: an upper bound on next-year revenue from a household.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Verdicts: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "Supported, Partly supported or Rejected under a decision rule written before each test.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,109 @@
+measure,DisplayFolder,cells,passed,grains,max_abs_diff,pass_rate
+Customers,00 Base,1289,1289,28,0.0,1.0
+First Order Date,00 Base,1289,1289,28,,1.0
+Households,00 Base,1289,1289,28,0.0,1.0
+Last Data Date,00 Base,1289,1289,28,,1.0
+Last Order Date,00 Base,1289,1289,28,,1.0
+Line Revenue,00 Base,1289,1289,28,0.0,1.0
+Order Lines,00 Base,1289,1289,28,0.0,1.0
+Orders,00 Base,1289,1289,28,0.0,1.0
+Revenue,00 Base,1289,1289,28,0.0,1.0
+Selected Cutoff,00 Base,1338,1338,29,,1.0
+Units,00 Base,1289,1289,28,0.0,1.0
+Headline Acquisition,01 Narrative,109,109,10,,1.0
+Headline Executive,01 Narrative,109,109,10,,1.0
+Headline Subscribers,01 Narrative,498,498,20,,1.0
+Average Order Value,02 Performance,1047,1047,26,0.0,1.0
+Average Unit Price,02 Performance,1047,1047,26,0.0,1.0
+Orders PY,02 Performance,1047,1047,26,0.0,1.0
+Orders YoY %,02 Performance,1047,1047,26,0.0,1.0
+Revenue PY,02 Performance,1047,1047,26,0.0,1.0
+Revenue Rolling 12M,02 Performance,1047,1047,26,0.0,1.0
+Revenue YTD,02 Performance,1047,1047,26,0.0,1.0
+Revenue YoY %,02 Performance,1047,1047,26,8.881784197001252e-16,1.0
+Units per Order,02 Performance,1047,1047,26,0.0,1.0
+Active Households 12M,03 Customers,1289,1289,28,0.0,1.0
+Average Recency Days,03 Customers,1289,1289,28,0.0,1.0
+Customers per Household,03 Customers,1289,1289,28,0.0,1.0
+Female Share,03 Customers,1289,1289,28,0.0,1.0
+Male Share,03 Customers,1289,1289,28,0.0,1.0
+Multi-member Household Share,03 Customers,1289,1289,28,0.0,1.0
+New Households,03 Customers,1289,1289,28,0.0,1.0
+Orders per Household,03 Customers,1289,1289,28,0.0,1.0
+Repeat Household Rate,03 Customers,1289,1289,28,0.0,1.0
+Repeat Households,03 Customers,1289,1289,28,0.0,1.0
+Repeat Within 12M Rate,03 Customers,1289,1289,28,0.0,1.0
+Returning Households,03 Customers,1289,1289,28,0.0,1.0
+Revenue per Household,03 Customers,1289,1289,28,0.0,1.0
+Unknown Gender Share,03 Customers,1289,1289,28,0.0,1.0
+Channel Revenue Share,04 Acquisition,959,959,25,1.1102230246251565e-16,1.0
+Discounted Order Share,04 Acquisition,959,959,25,0.0,1.0
+First-Order AOV,04 Acquisition,959,959,25,0.0,1.0
+First-Order Revenue,04 Acquisition,959,959,25,0.0,1.0
+Free-Shipping Order Share,04 Acquisition,959,959,25,0.0,1.0
+Households with First-Day Ties,04 Acquisition,959,959,25,0.0,1.0
+Payment Mix %,04 Acquisition,959,959,25,0.0,1.0
+Average Ship Delay Days,05 Basket,599,599,24,0.0,1.0
+Distinct Products per Order,05 Basket,599,599,24,0.0,1.0
+Lines per Order,05 Basket,599,599,24,0.0,1.0
+Max Ship Delay Days,05 Basket,599,599,24,0.0,1.0
+Multi-group Household Share,05 Basket,599,599,24,0.0,1.0
+Orders Containing Products,05 Basket,599,599,24,0.0,1.0
+Orders over $200,05 Basket,599,599,24,0.0,1.0
+Product Group Revenue Share,05 Basket,599,599,24,3.469446951953614e-18,1.0
+Ship Delay over 7 Days Order Share,05 Basket,599,599,24,0.0,1.0
+Zero-Value Order Share,05 Basket,599,599,24,0.0,1.0
+Holiday-Window Order Share,06 Timing,599,599,24,0.0,1.0
+Seasonality Index,06 Timing,599,599,24,1.7763568394002505e-15,1.0
+Weekend Order Share,06 Timing,599,599,24,0.0,1.0
+Weekend Revenue Share,06 Timing,599,599,24,1.1102230246251565e-16,1.0
+Weekend Shopper Score,06 Timing,599,599,24,1.2434497875801753e-14,1.0
+Weekend Unit Share,06 Timing,599,599,24,0.0,1.0
+Active ZIPs,07 Geography,841,841,26,0.0,1.0
+Average Neighbourhood Bachelors Share,07 Geography,841,841,26,0.0,1.0
+Average Neighbourhood Income,07 Geography,841,841,26,0.0,1.0
+Census Match Rate,07 Geography,841,841,26,0.0,1.0
+Households per 10k Population,07 Geography,841,841,26,1.1102230246251565e-16,1.0
+States Active,07 Geography,841,841,26,0.0,1.0
+Valid ZIP Rate,07 Geography,841,841,26,0.0,1.0
+Declining ZIPs,08 Trend,322,322,14,0.0,1.0
+Year 1 Index,08 Trend,322,322,14,0.0,1.0
+Year 1/2 Growth,08 Trend,322,322,14,0.0,1.0
+Years of Declining Sales,08 Trend,322,322,14,0.0,1.0
+ZIP Households (Relative Year),08 Trend,322,322,14,0.0,1.0
+ZIP Slope,08 Trend,322,322,14,0.0,1.0
+Active Subscribers,09 Survival,498,498,20,0.0,1.0
+Average Monthly Fee,09 Survival,498,498,20,0.0,1.0
+Average Tenure Days,09 Survival,498,498,20,0.0,1.0
+Early Stop Rate 90 Days,09 Survival,498,498,20,1.3877787807814457e-17,1.0
+Hazard,09 Survival,498,498,20,0.0,1.0
+Involuntary Stop Share,09 Survival,498,498,20,0.0,1.0
+Migration Stop Share,09 Survival,498,498,20,0.0,1.0
+Retention 365 Days,09 Survival,498,498,20,1.7763568394002505e-15,1.0
+Stop Rate,09 Survival,498,498,20,0.0,1.0
+Stopped Subscribers,09 Survival,498,498,20,0.0,1.0
+Stops at Tenure,09 Survival,498,498,20,0.0,1.0
+Subscribers,09 Survival,498,498,20,0.0,1.0
+Subscribers at Risk,09 Survival,498,498,20,0.0,1.0
+Survival,09 Survival,498,498,20,2.9976021664879227e-15,1.0
+Voluntary Stop Share,09 Survival,498,498,20,0.0,1.0
+Households Before Cutoff,10 Governance,290,290,24,0.0,1.0
+Invalid Tenure Subscribers,10 Governance,679,679,34,0.0,1.0
+Invalid ZIP Orders,10 Governance,290,290,24,0.0,1.0
+Leakage Gap Households,10 Governance,290,290,24,0.0,1.0
+Leakage Gap Share,10 Governance,290,290,24,0.0,1.0
+Negative Ship Delay Lines,10 Governance,290,290,24,0.0,1.0
+Order-Line Reconciliation Difference,10 Governance,290,290,24,0.0,1.0
+Orders Before Cutoff,10 Governance,290,290,24,0.0,1.0
+Subscribers Outside Survival Scope,10 Governance,679,679,34,0.0,1.0
+Unknown-Customer Orders,10 Governance,290,290,24,0.0,1.0
+AOV 95% CI Lower,11 Statistics,599,599,24,0.0,1.0
+AOV 95% CI Upper,11 Statistics,599,599,24,0.0,1.0
+Median Household Revenue,11 Statistics,599,599,24,0.0,1.0
+Median Order Value,11 Statistics,599,599,24,0.0,1.0
+Order Value Std Dev,11 Statistics,599,599,24,0.0,1.0
+P90 Household Revenue,11 Statistics,599,599,24,0.0,1.0
+Top 20% Household Revenue Share,11 Statistics,599,599,24,2.220446049250313e-16,1.0
+Colour Decline,12 Helpers,259,259,11,,1.0
+Colour Growth,12 Helpers,259,259,11,,1.0
+Data As-Of Label,12 Helpers,259,259,11,,1.0

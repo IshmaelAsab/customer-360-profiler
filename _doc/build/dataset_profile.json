@@ -1,0 +1,179 @@
+{
+ "Orders": {
+  "rows": 192983,
+  "cols": 11,
+  "grain": "One row per order",
+  "key": "OrderId",
+  "range": "04 Oct 2009 to 20 Sep 2016",
+  "facts": [
+   "Revenue $13,708,896; average order $71.04; median $25.95",
+   "Payment mix: Visa 40%, American Express 25%, MasterCard 25%, Debit card 7%, Other card 4%",
+   "Order channel: PARTNER 44%, WEB 28%, AD 21%, INSERT/EMAIL 4%, OTHER 3%",
+   "Weekend orders 21.3%; zero-value orders 4.7%",
+   "Busiest year 2014 (44,181 orders)"
+  ],
+  "quality": [
+   "3,424 orders (1.8%) have no customer record (Unknown household)",
+   "Valid five-digit ZIP on 98.7% of orders",
+   "Every customer ID has exactly one order, so repeat behaviour is visible only at household level"
+  ]
+ },
+ "OrderLines": {
+  "rows": 286017,
+  "cols": 8,
+  "grain": "One row per order line (product within an order)",
+  "key": "OrderId + ProductId",
+  "range": "Ship dates 22 Oct 2009 to 20 Sep 2016",
+  "facts": [
+   "1.48 lines per order; 435,384 units",
+   "Line revenue by group: ARTWORK 67%, BOOK 18%, OCCASION 7%, GAME 3%, CALENDAR 2%",
+   "Median ship delay 4 days; 27.0% of lines ship after 7 days"
+  ],
+  "quality": [
+   "44 lines ship before their order date (negative delay)",
+   "Order revenue equals the sum of line revenue exactly ($0.00 difference)"
+  ]
+ },
+ "Customers": {
+  "rows": 189559,
+  "cols": 4,
+  "grain": "One row per customer record (plus an Unknown member)",
+  "key": "CustomerId",
+  "range": "No dates",
+  "facts": [
+   "Gender: Male 51%, Female 41%, Unknown 9%",
+   "156,258 households; largest household has 746 records"
+  ],
+  "quality": [
+   "FirstName removed (personal data, not used)",
+   "Unknown member (CustomerId 0) keeps orders without a customer in revenue totals"
+  ]
+ },
+ "Households": {
+  "rows": 156258,
+  "cols": 23,
+  "grain": "One row per household (derived from Customers and Orders)",
+  "key": "HouseholdId",
+  "range": "First orders 04 Oct 2009 to 20 Sep 2016",
+  "facts": [
+   "Size: 1 member 86%, 2 members 10%, 3 members 2%, 4+ members 1%",
+   "First channel: PARTNER 43%, WEB 28%, AD 22%, INSERT/EMAIL 4%, OTHER 2%",
+   "First spend band: Under $25 46%, $25-49 28%, $100-199 9%, $50-99 9%, $200+ 6%, $0 3%",
+   "1,242 households placed two or more orders on their first day (tie-break by OrderId)"
+  ],
+  "quality": [
+   "Built in Power Query; first-order attributes use the reference tie-break (earliest date, then lowest OrderId)",
+   "Composition is lifetime; Python recomputes it as of each cutoff to avoid leakage"
+  ]
+ },
+ "Products": {
+  "rows": 4040,
+  "cols": 5,
+  "grain": "One row per product",
+  "key": "ProductId",
+  "range": "No dates",
+  "facts": [
+   "9 product groups: ARTWORK 82%, BOOK 6%, GAME 6%, APPAREL 2%, OCCASION 2%, OTHER 1% of products",
+   "Median full price $340.00; in stock 89.6%"
+  ],
+  "quality": [
+   "Product names are blank in the source; analysis uses groups and IDs",
+   "Group '#N/A' relabelled Unknown"
+  ]
+ },
+ "Campaigns": {
+  "rows": 239,
+  "cols": 7,
+  "grain": "One row per campaign",
+  "key": "CampaignId",
+  "range": "No dates",
+  "facts": [
+   "Channels grouped into 6: AD 33%, MAIL 19%, PARTNER 16%, INSERT/EMAIL 13%, WEB 9%, OTHER 8% of campaigns",
+   "28.0% of campaigns carry a discount; 18.4% free shipping"
+  ],
+  "quality": [
+   "Campaign names are blank in the source",
+   "FreeShppingFlag (source spelling) renamed FreeShippingFlag"
+  ]
+ },
+ "Calendar": {
+  "rows": 21550,
+  "cols": 19,
+  "grain": "One row per date (marked date table)",
+  "key": "Date",
+  "range": "01 Jan 1958 to 31 Dec 2016",
+  "facts": [
+   "531 national holidays; holiday window = 7 days either side",
+   "Year, month, weekday, season and year-month columns with sort orders built in Power Query"
+  ],
+  "quality": [
+   "Filtered to 1958-2016 to cover subscriber starts and orders",
+   "Auto date/time switched off; one governed date table"
+  ]
+ },
+ "ZipCensus": {
+  "rows": 32989,
+  "cols": 22,
+  "grain": "One row per ZIP code tabulation area (census)",
+  "key": "zcta5",
+  "range": "Census snapshot",
+  "facts": [
+   "Population 309M in 115M households",
+   "Median household income: median ZIP $46,866",
+   "Income bands: $40K-60K 43%, Under $40K 29%, $60K-80K 16%, $80K-100K 6%, $100K+ 4%, Unknown 3%"
+  ],
+  "quality": [
+   "Trimmed from 666 to 22 columns",
+   "97.9% of orders match a census ZIP"
+  ]
+ },
+ "Subscribers": {
+  "rows": 5068035,
+  "cols": 14,
+  "grain": "One row per subscription",
+  "key": "(none; row per subscriber)",
+  "range": "Starts 1958 to 28 Dec 2006; stops recorded from 2004",
+  "facts": [
+   "Markets: Gotham 50%, Metropolis 31%, Smallville 18%",
+   "Channels: Dealer 55%, Store 16%, Mail 15%, Chain 14%",
+   "Rate plans: Bottom 81%, Middle 12%, Top 6%; average fee $39.29",
+   "Active 47.2%; stop types Active 47%, Voluntary 37%, Involuntary 16%, Migration 0%"
+  ],
+  "quality": [
+   "Left truncation: stops are captured only from 2004 (Smallville from 27 Oct 2004); survival uses delayed entry",
+   "2,124,152 subscribers outside survival scope (invalid tenure or pre-truncation stops)"
+  ]
+ },
+ "Customer Analytics": {
+  "rows": 144348,
+  "cols": 43,
+  "grain": "One row per household seen before the 2016 cutoff (Python output)",
+  "key": "HouseholdId",
+  "range": "As of 1 Jan 2016",
+  "facts": [
+   "Segments: 8; value tiers Low 60%, Medium 30%, High 10%",
+   "Expected buyers 4,866; expected value $454,622",
+   "RFM scores, propensity decile, expected value, shrunk weekend share, distance and neighbourhood income per household"
+  ],
+  "quality": [
+   "Related 1:1 to Households with filtering both ways, so its slicers filter every order measure",
+   "Reconciled 141/141 with Power BI"
+  ]
+ },
+ "Python results": {
+  "rows": 16231,
+  "cols": null,
+  "grain": "C360 Results (one row per chart point), C360 Tests (one row per hypothesis), Subscriber Survival (group x tenure day)",
+  "key": "result_set + item + series",
+  "range": "Notebooks 01-14",
+  "facts": [
+   "59 result sets, 873 rows",
+   "14 hypothesis tests",
+   "15,344 life-table rows for 14 groups"
+  ],
+  "quality": [
+   "Disconnected; each visual filters its own result set",
+   "Sort orders unique per label (invisible suffixes where needed)"
+  ]
+ }
+}

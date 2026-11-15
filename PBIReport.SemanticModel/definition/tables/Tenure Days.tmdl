@@ -1,0 +1,43 @@
+/// Disconnected tenure axis 0-1,095 days for subscriber survival, hazard and at-risk measures.
+table 'Tenure Days'
+	lineageTag: 8aa0f345-1573-4d41-8836-18684554a4a9
+
+	/// Days since subscription start.
+	column 'Tenure Day'
+		dataType: int64
+		lineageTag: 7e5767c1-bfda-490e-83f0-15ad7ff84e56
+		summarizeBy: none
+		sourceColumn: Tenure Day
+
+	/// 30-day tenure month (0 = first 30 days).
+	column 'Tenure Month'
+		dataType: int64
+		lineageTag: ea44411d-2b45-4f33-a46c-49bfea2e5558
+		summarizeBy: none
+		sourceColumn: Tenure Month
+
+	column 'Tenure Window Sort'
+		dataType: int64
+		isHidden
+		lineageTag: e7cec399-caea-43a0-8d0d-b51987608aa5
+		summarizeBy: none
+		sourceColumn: Tenure Window Sort
+
+	/// Early-life tenure windows used in the reference hazard analysis.
+	column 'Tenure Window'
+		dataType: string
+		lineageTag: 29de2355-2870-436e-8f97-16900274a60f
+		sourceColumn: Tenure Window
+		sortByColumn: 'Tenure Window Sort'
+
+	partition 'Tenure Days' = m
+		mode: import
+		source =
+				let
+				    T = Table.FromList({0..1095}, Splitter.SplitByNothing(), type table [Tenure Day = Int64.Type]),
+				    Month = Table.AddColumn(T, "Tenure Month", each Number.IntegerDivide([Tenure Day], 30), Int64.Type),
+				    WindowSort = Table.AddColumn(Month, "Tenure Window Sort", each let t = [Tenure Day] in if t <= 30 then 1 else if t <= 90 then 2 else if t <= 180 then 3 else if t <= 365 then 4 else if t <= 730 then 5 else 6, Int64.Type),
+				    Window = Table.AddColumn(WindowSort, "Tenure Window", each {"0-30 days", "31-90 days", "91-180 days", "181-365 days", "1-2 years", "2+ years"}{[Tenure Window Sort] - 1}, type text)
+				in
+				    Window
+

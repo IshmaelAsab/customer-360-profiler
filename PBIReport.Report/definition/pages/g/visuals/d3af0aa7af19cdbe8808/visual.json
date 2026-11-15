@@ -1,0 +1,355 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "d3af0aa7af19cdbe8808",
+  "position": {
+    "x": 16,
+    "y": 178,
+    "z": 1010,
+    "height": 506,
+    "width": 412,
+    "tabOrder": 1010
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Terms",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#E60000",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Household: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "the managed customer unit: all customer records sharing a HouseholdId (each customer record has one order).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Cutoff date: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "the as-of date of a signature; inputs use only facts before it, targets come from the following 365 days (default 1 Jan 2016).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Customer signature: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "one row per household summarising behaviour before the cutoff, used for reporting and modelling.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Leakage: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "information from after the cutoff entering an input; naive lifetime summaries leak and inflate model accuracy.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Repeat household rate: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "share of households with two or more orders; the 12-month version counts a second order within 365 days of the first.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "First-order spend band: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "value band of the household's first order, a proxy for initial commitment.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "RFM: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "recency, frequency and monetary quintiles at the cutoff (R1/F1 = lowest).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Top-20% share: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "share of revenue from the highest-spending fifth of households (Pareto concentration).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Weekend shopper score: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "compound odds of weekend shares of orders, units and revenue.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Shrinkage: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "empirical-Bayes adjustment that pulls thin-history ratios towards the population rate.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Seasonality index: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "month revenue divided by the average month (1.00 = average).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

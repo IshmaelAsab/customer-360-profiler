@@ -1,0 +1,344 @@
+grain,key,measure,value,value_type
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,7.0,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),7077,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,758.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,4.949459828635291,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),17082,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,2335.714285714286,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,3.512055274827266,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),24326,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,4079.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,1.9469977816487265,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),18682,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,4349.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,1.9580813280144125,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),26085,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,4745.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,2.0936600398361453,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),39793,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,5678.392857142857,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,1.191370460229647,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),27288,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,3850.5,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 1""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,7.0,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,758.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,2559,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,4.949459828635291,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,1,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),7077,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,2335.714285714286,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,4418,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,3.512055274827266,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,1,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),17082,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,4079.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,5408,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,1.9469977816487265,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,1,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),24326,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,4349.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,5307,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,1.9580813280144125,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,1,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),18682,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,4745.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,6947,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,2.0936600398361453,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,1,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),26085,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,5678.392857142857,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,8031,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,1.191370460229647,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,1,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),39793,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,3850.5,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 2""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,7.0,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,758.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,4.949459828635291,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,2335.714285714286,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,3.512055274827266,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),7077,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,4079.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,1.9469977816487265,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),17082,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,4349.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,1.9580813280144125,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),24326,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,4745.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,2.0936600398361453,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),18682,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,5678.392857142857,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,1.191370460229647,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),26085,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,3850.5,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 3""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,7.0,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,758.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,4.949459828635291,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,2335.714285714286,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,3.512055274827266,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,4079.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,1.9469977816487265,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),7077,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,4349.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,1.9580813280144125,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),17082,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,4745.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,2.0936600398361453,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),24326,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,5678.392857142857,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,1.191370460229647,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),18682,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,3850.5,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 4""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,7.0,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,758.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,4.949459828635291,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,2335.714285714286,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,3.512055274827266,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,4079.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,1.9469977816487265,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,4349.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,1.9580813280144125,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),7077,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,4745.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,2.0936600398361453,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),17082,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,5678.392857142857,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,1.191370460229647,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),24326,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,3850.5,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 5""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,7.0,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,758.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,4.949459828635291,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,2335.714285714286,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,3.512055274827266,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,4079.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,1.9469977816487265,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,4349.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,1.9580813280144125,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,4745.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,2.0936600398361453,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),7077,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,5678.392857142857,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,1.191370460229647,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),17082,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,3850.5,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 6""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,7.0,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,758.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,4.949459828635291,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,2335.714285714286,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,3.512055274827266,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,4079.25,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,1.9469977816487265,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,4349.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,1.9580813280144125,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,4745.285714285715,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,2.0936600398361453,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,5678.392857142857,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,1.191370460229647,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),7077,int
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,3850.5,double
+cutoff_x_relative_year,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01"", ""Relative Year[Relative Year]"": ""Year 7+""}",Selected Cutoff,2016-01-01T00:00:00,datetime

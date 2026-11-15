@@ -1,0 +1,65 @@
+/// One row per marketing campaign (239). Grain: CampaignId. Campaign names are blank in the source and are not loaded.
+table Campaigns
+	lineageTag: d96949ca-07b0-4b0e-bc53-1e75e688d0e4
+
+	column CampaignId
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 9d2c4b75-5d0f-4464-92e6-7ae93fef4f97
+		summarizeBy: none
+		sourceColumn: CampaignId
+
+	/// Acquisition channel of the campaign (13 values, e.g. PARTNER, WEB, AD).
+	column Channel
+		dataType: string
+		lineageTag: 03b98495-38e5-41ad-b646-f5a983b0b61a
+		sourceColumn: Channel
+
+	/// Percentage discount offered by the campaign (0 = none).
+	column Discount
+		dataType: int64
+		lineageTag: 98a75b75-85b9-4b5a-a5d3-cd21ccd6b1df
+		summarizeBy: none
+		sourceColumn: Discount
+
+	/// Yes when the campaign offered free shipping.
+	column FreeShippingFlag
+		dataType: string
+		lineageTag: ec052528-2db7-4253-9910-1cf89c9c14be
+		sourceColumn: FreeShippingFlag
+
+	/// Yes when Discount > 0.
+	column HasDiscount
+		dataType: string
+		lineageTag: 078ef213-e683-4f7c-b8f4-e2b40ddd84ae
+		sourceColumn: HasDiscount
+
+	column ChannelGroupSort
+		dataType: int64
+		isHidden
+		lineageTag: 596c2511-6a27-47c1-8eb7-0362a3ec79ca
+		summarizeBy: none
+		sourceColumn: ChannelGroupSort
+
+	/// Reference pivot grouping of Channel: PARTNER, WEB, AD, MAIL, INSERT/EMAIL, OTHER.
+	column ChannelGroup
+		dataType: string
+		lineageTag: 89491b68-e2b2-4a9b-9791-67e600edda49
+		sourceColumn: ChannelGroup
+		sortByColumn: ChannelGroupSort
+
+	partition Campaigns = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("Campaigns", {"CampaignId", "Channel", "Discount", "FreeShppingFlag"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"CampaignId", Int64.Type}, {"Channel", type text}, {"Discount", Int64.Type}, {"FreeShppingFlag", type text}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"FreeShppingFlag", "FreeShippingFlag"}}),
+				    Flags = Table.TransformColumns(Renamed, {{"FreeShippingFlag", each if _ = "Y" then "Yes" else "No", type text}}),
+				    HasDiscount = Table.AddColumn(Flags, "HasDiscount", each if [Discount] > 0 then "Yes" else "No", type text),
+				    GroupSort = Table.AddColumn(HasDiscount, "ChannelGroupSort", each if [Channel] = "PARTNER" then 1 else if [Channel] = "WEB" then 2 else if [Channel] = "AD" then 3 else if [Channel] = "MAIL" then 4 else if List.Contains({"INSERT", "EMAIL"}, [Channel]) then 5 else 6, Int64.Type),
+				    GroupName = Table.AddColumn(GroupSort, "ChannelGroup", each {"PARTNER", "WEB", "AD", "MAIL", "INSERT/EMAIL", "OTHER"}{[ChannelGroupSort] - 1}, type text)
+				in
+				    GroupName
+

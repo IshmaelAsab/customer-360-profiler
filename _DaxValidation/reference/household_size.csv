@@ -1,0 +1,406 @@
+grain,key,measure,value,value_type
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Customers,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",First Order Date,2009-10-07T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Households,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Last Data Date,2016-09-20T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Last Order Date,2016-09-18T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Line Revenue,312256.68,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Order Lines,5164,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Orders,3424,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Revenue,312256.68,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Units,15278,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Average Order Value,91.1965,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Average Unit Price,20.4383,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Orders PY,2692,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Orders YoY %,0.27191679049034173,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Revenue PY,226190.73,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Revenue Rolling 12M,86065.95,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Revenue YoY %,0.38050166777391803,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Revenue YTD,60806.39,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Units per Order,4.462032710280374,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Active Households 12M,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Average Recency Days,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Customers per Household,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Female Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Male Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Multi-member Household Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",New Households,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Orders per Household,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Repeat Household Rate,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Repeat Households,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Repeat Within 12M Rate,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Returning Households,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Revenue per Household,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Unknown Gender Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Channel Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Discounted Order Share,0.2108644859813084,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",First-Order AOV,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",First-Order Revenue,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Free-Shipping Order Share,0.0073014018691588784,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Households with First-Day Ties,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Payment Mix %,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Average Ship Delay Days,7.251161890007746,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Distinct Products per Order,1.4772196261682242,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Lines per Order,1.5081775700934579,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Max Ship Delay Days,158,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Multi-group Household Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Orders Containing Products,3424,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Orders over $200,270,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Product Group Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Ship Delay over 7 Days Order Share,0.24123831775700935,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Zero-Value Order Share,0.05899532710280374,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Holiday-Window Order Share,0.38639018691588783,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Seasonality Index,12.0,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Weekend Order Share,0.22842954686530106,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Weekend Revenue Share,0.2263574313286108,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Weekend Shopper Score,0.02997595690928303,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Weekend Unit Share,0.25708691580829146,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Active ZIPs,679,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Average Neighbourhood Bachelors Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Average Neighbourhood Income,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Census Match Rate,0.9216683621566633,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Households per 10k Population,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",States Active,79,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Valid ZIP Rate,0.2870911214953271,double
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Households Before Cutoff,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Invalid Tenure Subscribers,1,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Invalid ZIP Orders,2441,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Leakage Gap Households,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Leakage Gap Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Negative Ship Delay Lines,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Order-Line Reconciliation Difference,0,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Orders Before Cutoff,2957,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Subscribers Outside Survival Scope,2124152,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Unknown-Customer Orders,3424,int
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",AOV 95% CI Lower,82.1936,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",AOV 95% CI Upper,100.1994,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Median Household Revenue,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Median Order Value,26.95,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Order Value Std Dev,268.7794,decimal
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",P90 Household Revenue,,blank
+household_size,"{""Households[HouseholdSize]"": ""Unknown""}",Top 20% Household Revenue Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Customers,134293,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",First Order Date,2009-10-04T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Households,134293,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Last Data Date,2016-09-20T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Last Order Date,2016-09-20T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Line Revenue,9176403.79,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Order Lines,193032,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Orders,134293,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Revenue,9176403.79,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Units,222945,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Average Order Value,68.3312,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Average Unit Price,41.1599,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Orders PY,114111,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Orders YoY %,0.1768628791264646,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Revenue PY,7215343.58,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Revenue Rolling 12M,1961060.21,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Revenue YoY %,0.2717902741923206,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Revenue YTD,1252957.35,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Units per Order,1.6601386520518568,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Active Households 12M,20926,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Average Recency Days,990.5778846232072,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Customers per Household,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Female Share,0.42000699962023336,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Male Share,0.49383065386877945,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Multi-member Household Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",New Households,134293,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Orders per Household,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Repeat Household Rate,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Repeat Households,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Repeat Within 12M Rate,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Returning Households,0,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Revenue per Household,68.3312,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Unknown Gender Share,0.08616234651098717,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Channel Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Discounted Order Share,0.3874364263215506,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",First-Order AOV,68.3312,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",First-Order Revenue,9176403.79,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Free-Shipping Order Share,0.014096043725287244,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Households with First-Day Ties,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Payment Mix %,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Average Ship Delay Days,7.977967383646235,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Distinct Products per Order,1.4045706030843008,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Lines per Order,1.4373943541361054,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Max Ship Delay Days,625,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Multi-group Household Share,0.16268904559433478,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Orders Containing Products,134293,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Orders over $200,8040,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Product Group Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Ship Delay over 7 Days Order Share,0.30303143127340965,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Zero-Value Order Share,0.027425107786705188,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Holiday-Window Order Share,0.3677109007915528,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Seasonality Index,12.00000000052308,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Weekend Order Share,0.2151060408850777,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Weekend Revenue Share,0.22121508561035108,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Weekend Shopper Score,0.020897007637916035,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Weekend Unit Share,0.21162928122913133,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Active ZIPs,13012,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Average Neighbourhood Bachelors Share,0.5176,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Average Neighbourhood Income,82813.9749,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Census Match Rate,0.9787709663718397,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Households per 10k Population,5.837410135253858,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",States Active,65,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Valid ZIP Rate,0.9993298235946773,double
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Households Before Cutoff,122919,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Invalid Tenure Subscribers,1,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Invalid ZIP Orders,90,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Leakage Gap Households,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Leakage Gap Share,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Negative Ship Delay Lines,29,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Order-Line Reconciliation Difference,0,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Orders Before Cutoff,122919,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Subscribers Outside Survival Scope,2124152,int
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Unknown-Customer Orders,,blank
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",AOV 95% CI Lower,67.4031,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",AOV 95% CI Upper,69.2593,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Median Household Revenue,25,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Median Order Value,25,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Order Value Std Dev,173.5053,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",P90 Household Revenue,175,decimal
+household_size,"{""Households[HouseholdSize]"": ""1 member""}",Top 20% Household Revenue Share,0.7336232672472666,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Customers,32078,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",First Order Date,2009-10-04T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Households,16039,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Last Data Date,2016-09-20T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Last Order Date,2016-09-19T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Line Revenue,2476990.2,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Order Lines,49156,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Orders,32078,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Revenue,2476990.2,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Units,58569,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Average Order Value,77.2177,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Average Unit Price,42.2918,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Orders PY,27631,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Orders YoY %,0.16094241974593754,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Revenue PY,1992046.16,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Revenue Rolling 12M,484944.04,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Revenue YoY %,0.24344016204925692,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Revenue YTD,269971.47,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Units per Order,1.825830787455577,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Active Households 12M,4023,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Average Recency Days,826.3211233211233,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Customers per Household,2.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Female Share,0.40024315730407134,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Male Share,0.5198266724858158,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Multi-member Household Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",New Households,16039,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Orders per Household,2.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Repeat Household Rate,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Repeat Households,16039,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Repeat Within 12M Rate,0.5932475884244373,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Returning Households,0,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Revenue per Household,154.4355,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Unknown Gender Share,0.07993017021011285,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Channel Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Discounted Order Share,0.48160733212793816,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",First-Order AOV,82.1418,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",First-Order Revenue,1317473.01,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Free-Shipping Order Share,0.02166593927302201,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Households with First-Day Ties,977,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Payment Mix %,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Average Ship Delay Days,7.674912523394906,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Distinct Products per Order,1.4882162229565434,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Lines per Order,1.5323897998628344,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Max Ship Delay Days,625,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Multi-group Household Share,0.5396845189849742,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Orders Containing Products,32078,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Orders over $200,2419,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Product Group Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Ship Delay over 7 Days Order Share,0.290198890205125,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Zero-Value Order Share,0.08554149261175883,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Holiday-Window Order Share,0.3823492736454891,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Seasonality Index,12.0,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Weekend Order Share,0.2210745210336129,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Weekend Revenue Share,0.23259838896415497,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Weekend Shopper Score,0.023697860653565845,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Weekend Unit Share,0.21597842774475456,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Active ZIPs,4793,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Average Neighbourhood Bachelors Share,0.5267,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Average Neighbourhood Income,85549.1515,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Census Match Rate,0.9809791082008107,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Households per 10k Population,1.4391209700518819,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",States Active,57,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Valid ZIP Rate,0.9997506078932602,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Households Before Cutoff,15561,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Invalid Tenure Subscribers,1,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Invalid ZIP Orders,8,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Leakage Gap Households,1251,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Leakage Gap Share,0.0803932909196067,double
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Negative Ship Delay Lines,11,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Order-Line Reconciliation Difference,0,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Orders Before Cutoff,29871,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Subscribers Outside Survival Scope,2124152,int
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Unknown-Customer Orders,,blank
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",AOV 95% CI Lower,75.0464,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",AOV 95% CI Upper,79.389,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Median Household Revenue,56.89,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Median Order Value,25.95,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Order Value Std Dev,198.4135,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",P90 Household Revenue,367.61,decimal
+household_size,"{""Households[HouseholdSize]"": ""2 members""}",Top 20% Household Revenue Share,0.6927418404804346,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Customers,11031,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",First Order Date,2009-10-04T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Households,3677,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Last Data Date,2016-09-20T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Last Order Date,2016-09-19T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Line Revenue,880477.48,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Order Lines,17384,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Orders,11031,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Revenue,880477.48,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Units,21604,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Average Order Value,79.8185,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Average Unit Price,40.7553,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Orders PY,9563,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Orders YoY %,0.15350831329080833,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Revenue PY,734449.61,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Revenue Rolling 12M,146027.87,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Revenue YoY %,0.19882626120531263,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Revenue YTD,79023.2,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Units per Order,1.9584806454537214,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Active Households 12M,1237,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Average Recency Days,694.7186552769358,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Customers per Household,3.0,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Female Share,0.35871634484634213,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Male Share,0.5567944882603572,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Multi-member Household Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",New Households,3677,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Orders per Household,3.0,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Repeat Household Rate,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Repeat Households,3677,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Repeat Within 12M Rate,0.6086711711711712,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Returning Households,0,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Revenue per Household,239.4554,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Unknown Gender Share,0.0844891668933007,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Channel Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Discounted Order Share,0.5363974254374037,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",First-Order AOV,83.068,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",First-Order Revenue,305441.12,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Free-Shipping Order Share,0.024023207324811894,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Households with First-Day Ties,185,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Payment Mix %,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Average Ship Delay Days,7.716923607915325,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Distinct Products per Order,1.5236152660683528,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Lines per Order,1.5759224005076602,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Max Ship Delay Days,254,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Multi-group Household Share,0.7092738645635028,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Orders Containing Products,11031,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Orders over $200,814,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Product Group Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Ship Delay over 7 Days Order Share,0.30704378569485996,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Zero-Value Order Share,0.08050040794125646,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Holiday-Window Order Share,0.3843713171969903,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Seasonality Index,12.000000005451588,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Weekend Order Share,0.2067435669920142,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Weekend Revenue Share,0.22446741056909258,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Weekend Shopper Score,0.021718425999600836,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Weekend Unit Share,0.22354820991661256,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Active ZIPs,2055,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Average Neighbourhood Bachelors Share,0.5267,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Average Neighbourhood Income,86143.5834,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Census Match Rate,0.981409268159971,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Households per 10k Population,0.7134691705935444,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",States Active,53,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Valid ZIP Rate,0.9996373855498142,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Households Before Cutoff,3629,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Invalid Tenure Subscribers,1,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Invalid ZIP Orders,4,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Leakage Gap Households,472,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Leakage Gap Share,0.13006337834114082,double
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Negative Ship Delay Lines,4,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Order-Line Reconciliation Difference,0,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Orders Before Cutoff,10330,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Subscribers Outside Survival Scope,2124152,int
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Unknown-Customer Orders,,blank
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",AOV 95% CI Lower,75.6688,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",AOV 95% CI Upper,83.9682,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Median Household Revenue,92.86,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Median Order Value,26.95,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Order Value Std Dev,222.3711,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",P90 Household Revenue,545.34,decimal
+household_size,"{""Households[HouseholdSize]"": ""3 members""}",Top 20% Household Revenue Share,0.6715506568095302,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Customers,12157,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",First Order Date,2009-10-04T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Households,2249,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Last Data Date,2016-09-20T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Last Order Date,2016-09-19T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Line Revenue,862768.15,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Order Lines,21281,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Orders,12157,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Revenue,862768.15,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Units,116988,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Average Order Value,70.9688,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Average Unit Price,7.3748,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Orders PY,10480,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Orders YoY %,0.16001908396946565,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Revenue PY,705538.3,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Revenue Rolling 12M,157229.85,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Revenue YoY %,0.22285090688910864,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Revenue YTD,91397.48,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Units per Order,9.623097803734474,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Active Households 12M,1116,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Average Recency Days,498.44662795891026,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Customers per Household,5.405513561582926,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Female Share,0.3022127169531957,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Male Share,0.6042609196347783,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Multi-member Household Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",New Households,2249,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Orders per Household,5.405513561582926,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Repeat Household Rate,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Repeat Households,2249,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Repeat Within 12M Rate,0.6844243792325057,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Returning Households,0,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Revenue per Household,383.623,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Unknown Gender Share,0.093526363412026,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Channel Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Discounted Order Share,0.5326972114830961,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",First-Order AOV,80.3897,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",First-Order Revenue,180796.45,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Free-Shipping Order Share,0.020317512544213212,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Households with First-Day Ties,80,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Payment Mix %,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Average Ship Delay Days,7.6785395423147405,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Distinct Products per Order,1.6884922267006663,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Lines per Order,1.7505141070987909,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Max Ship Delay Days,211,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Multi-group Household Share,0.8168074699866608,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Orders Containing Products,12157,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Orders over $200,851,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Product Group Revenue Share,1.0,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Ship Delay over 7 Days Order Share,0.3053384881138439,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Zero-Value Order Share,0.13251624578432178,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Holiday-Window Order Share,0.39170848071070163,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Seasonality Index,12.000000005563487,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Weekend Order Share,0.21685947278589038,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Weekend Revenue Share,0.21475348852411855,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Weekend Shopper Score,0.018490261552079962,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Weekend Unit Share,0.19624326809404966,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Active ZIPs,1450,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Average Neighbourhood Bachelors Share,0.5271,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Average Neighbourhood Income,85282.8927,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Census Match Rate,0.9816476010204921,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Households per 10k Population,0.5979274578874744,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",States Active,49,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Valid ZIP Rate,0.9995064571851608,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Households Before Cutoff,2239,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Invalid Tenure Subscribers,1,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Invalid ZIP Orders,6,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Leakage Gap Households,454,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Leakage Gap Share,0.2027690933452434,double
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Negative Ship Delay Lines,,blank
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Order-Line Reconciliation Difference,0,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Orders Before Cutoff,11409,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Subscribers Outside Survival Scope,2124152,int
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Unknown-Customer Orders,,blank
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",AOV 95% CI Lower,67.7597,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",AOV 95% CI Upper,74.1779,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Median Household Revenue,171.5,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Median Order Value,26.95,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Order Value Std Dev,180.5284,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",P90 Household Revenue,869.63,decimal
+household_size,"{""Households[HouseholdSize]"": ""4+ members""}",Top 20% Household Revenue Share,0.6386419688765748,double

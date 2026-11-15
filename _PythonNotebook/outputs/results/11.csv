@@ -1,0 +1,39 @@
+result_set,item,item_sort,series,series_sort,x,value,lower,upper,n
+11_silhouette_by_k,3,3,,0,,0.08712348054593971,,,
+11_silhouette_by_k,4,4,,0,,0.09169516943705944,,,
+11_silhouette_by_k,5,5,,0,,0.11610950036910976,,,
+11_silhouette_by_k,6,6,,0,,0.10288828011574228,,,
+11_silhouette_by_k,7,7,,0,,0.13295867650754242,,,
+11_silhouette_by_k,8,8,,0,,0.15496079772271337,,,
+11_segment_revenue_per_hh,"2015 buyers, freebies",1,,0,,108.40942919868276,104.69316644306217,111.98870597024028,24597.0
+11_segment_revenue_per_hh,2012 buyers,2,,0,,94.51077103849597,91.30245739145032,97.83828677540286,17872.0
+11_segment_revenue_per_hh,"2014 buyers, freebies",3,,0,,85.13952200112988,82.6475345945013,87.69198007030317,31862.0
+11_segment_revenue_per_hh,"2013 buyers, web channel",4,,0,,84.83516738754325,82.4735468533737,87.38892252378893,23120.0
+11_segment_revenue_per_hh,"2010 buyers, ad channel",5,,0,,64.79686984004128,62.79726277089783,67.02172989228586,15504.0
+11_segment_revenue_per_hh,2011 buyers,6,,0,,60.62432314200557,58.82967726660898,62.47790005768676,20802.0
+11_segment_revenue_per_hh,"2009 or earlier buyers, ad channel",7,,0,,57.41184394133561,54.459780471308555,60.65450263420191,7023.0
+11_segment_revenue_per_hh,Zero-value other payment,8,,0,,1.2951653587443945,1.0716629063901346,1.5218270739910316,3568.0
+11_segment_buy_rate_2016,"2015 buyers, freebies",1,,0,,0.03077611090783429,,,24597.0
+11_segment_buy_rate_2016,2012 buyers,2,,0,,0.01605863921217547,,,17872.0
+11_segment_buy_rate_2016,"2014 buyers, freebies",3,,0,,0.01418617789215994,,,31862.0
+11_segment_buy_rate_2016,"2013 buyers, web channel",4,,0,,0.010683391003460208,,,23120.0
+11_segment_buy_rate_2016,"2010 buyers, ad channel",5,,0,,0.010255417956656347,,,15504.0
+11_segment_buy_rate_2016,2011 buyers,6,,0,,0.008364580328814536,,,20802.0
+11_segment_buy_rate_2016,"2009 or earlier buyers, ad channel",7,,0,,0.011818311262993023,,,7023.0
+11_segment_buy_rate_2016,Zero-value other payment,8,,0,,0.005044843049327354,,,3568.0
+11_segment_household_share,"2015 buyers, freebies",1,,0,,0.17040069831241167,,,24597.0
+11_segment_household_share,2012 buyers,2,,0,,0.1238118990218084,,,17872.0
+11_segment_household_share,"2014 buyers, freebies",3,,0,,0.22073045695125668,,,31862.0
+11_segment_household_share,"2013 buyers, web channel",4,,0,,0.1601684817247208,,,23120.0
+11_segment_household_share,"2010 buyers, ad channel",5,,0,,0.10740709950951867,,,15504.0
+11_segment_household_share,2011 buyers,6,,0,,0.14411006733726828,,,20802.0
+11_segment_household_share,"2009 or earlier buyers, ad channel",7,,0,,0.04865325463463297,,,7023.0
+11_segment_household_share,Zero-value other payment,8,,0,,0.02471804250838252,,,3568.0
+11_segment_revenue_share,"2015 buyers, freebies",1,,0,,0.22784590509664301,,,24597.0
+11_segment_revenue_share,2012 buyers,2,,0,,0.14432663658516567,,,17872.0
+11_segment_revenue_share,"2014 buyers, freebies",3,,0,,0.23179084019836296,,,31862.0
+11_segment_revenue_share,"2013 buyers, web channel",4,,0,,0.16759296316581443,,,23120.0
+11_segment_revenue_share,"2010 buyers, ad channel",5,,0,,0.08584002102820638,,,15504.0
+11_segment_revenue_share,2011 buyers,6,,0,,0.10775663570408009,,,20802.0
+11_segment_revenue_share,"2009 or earlier buyers, ad channel",7,,0,,0.03445213917332163,,,7023.0
+11_segment_revenue_share,Zero-value other payment,8,,0,,0.00039485904840578275,,,3568.0

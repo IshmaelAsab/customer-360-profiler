@@ -1,0 +1,97 @@
+result_set,item,item_sort,series,series_sort,x,value,lower,upper,n
+rmst_365_by_group,overall: All,0,,0,,302.5032645303488,302.36775897391277,302.63877008678486,2943883.0
+rmst_365_by_group,market: Gotham,1,,0,,297.08516639277786,296.8915275288421,297.2788052567136,1499396.0
+rmst_365_by_group,market: Metropolis,2,,0,,300.61976978833263,300.383914231536,300.8556253451293,995572.0
+rmst_365_by_group,market: Smallville,3,,0,,325.7166950442315,325.41668353368357,326.0167065547795,448915.0
+rmst_365_by_group,channel: Chain,1,,0,,283.74696436361626,283.3208406914784,284.1730880357541,351141.0
+rmst_365_by_group,channel: Dealer,2,,0,,310.05138541120436,309.8786210740483,310.22414974836045,1581688.0
+rmst_365_by_group,channel: Mail,3,,0,,270.5047743537862,270.1239797453428,270.8855689622296,517583.0
+rmst_365_by_group,channel: Store,4,,0,,326.0454679270608,325.7673572881637,326.323578565958,493471.0
+rmst_365_by_group,rate_plan: Bottom,1,,0,,306.1862361182025,306.04130401000066,306.3311682264043,2469339.0
+rmst_365_by_group,rate_plan: Middle,2,,0,,292.2291863901882,291.80895181571105,292.64942096466535,338072.0
+rmst_365_by_group,rate_plan: Top,3,,0,,262.7979759856475,262.0813154975487,263.5146364737463,136472.0
+rmst_365_by_group,cohort_2005: Jan 2005,1,,0,,313.49543574440156,312.8888412877813,314.1020302010218,124993.0
+rmst_365_by_group,cohort_2005: May 2005,2,,0,,299.37099969601354,298.6130476170459,300.1289517749812,95399.0
+rmst_365_by_group,cohort_2005: Aug 2005,3,,0,,316.0051320423252,315.4103461512839,316.59991793336656,122953.0
+survival_365_by_group,overall: All,0,,0,,0.7125717564569706,,,2943883.0
+survival_365_by_group,market: Gotham,1,,0,,0.6815866060552196,,,1499396.0
+survival_365_by_group,market: Metropolis,2,,0,,0.7095690982289217,,,995572.0
+survival_365_by_group,market: Smallville,3,,0,,0.8293968800743636,,,448915.0
+survival_365_by_group,channel: Chain,1,,0,,0.6450442673405319,,,351141.0
+survival_365_by_group,channel: Dealer,2,,0,,0.7275894562075393,,,1581688.0
+survival_365_by_group,channel: Mail,3,,0,,0.6171004222364659,,,517583.0
+survival_365_by_group,channel: Store,4,,0,,0.8186230340158938,,,493471.0
+survival_365_by_group,rate_plan: Bottom,1,,0,,0.7267513628789611,,,2469339.0
+survival_365_by_group,rate_plan: Middle,2,,0,,0.6752328951476999,,,338072.0
+survival_365_by_group,rate_plan: Top,3,,0,,0.5558698160579925,,,136472.0
+survival_365_by_group,cohort_2005: Jan 2005,1,,0,,0.7658028849615567,,,124993.0
+survival_365_by_group,cohort_2005: May 2005,2,,0,,0.7094413987567995,,,95399.0
+survival_365_by_group,cohort_2005: Aug 2005,3,,0,,0.7552072743243354,,,122953.0
+median_survival_days,overall: All,0,,0,,550.0,,,
+median_survival_days,market: Gotham,1,,0,,453.0,,,
+median_survival_days,market: Metropolis,2,,0,,609.0,,,
+median_survival_days,channel: Chain,1,,0,,520.0,,,
+median_survival_days,channel: Dealer,2,,0,,478.0,,,
+median_survival_days,channel: Mail,3,,0,,549.0,,,
+median_survival_days,channel: Store,4,,0,,894.0,,,
+median_survival_days,rate_plan: Bottom,1,,0,,554.0,,,
+median_survival_days,rate_plan: Middle,2,,0,,560.0,,,
+median_survival_days,rate_plan: Top,3,,0,,420.0,,,
+window_daily_hazard,overall: All,0,0-30,0,,0.0025248397024495066,,,218046.0
+window_daily_hazard,overall: All,0,31-90,31,,0.0005153596683999736,,,79856.0
+window_daily_hazard,overall: All,0,91-180,91,,0.0010372677800756023,,,217565.0
+window_daily_hazard,overall: All,0,181-365,181,,0.0008442233169843136,,,299783.0
+window_daily_hazard,market: Gotham,1,0-30,0,,0.0026409529525399465,,,116086.0
+window_daily_hazard,market: Gotham,1,31-90,31,,0.0005442046010319194,,,43103.0
+window_daily_hazard,market: Gotham,1,91-180,91,,0.0012047529926249687,,,128827.0
+window_daily_hazard,market: Gotham,1,181-365,181,,0.0010135630562942892,,,181706.0
+window_daily_hazard,market: Metropolis,2,0-30,0,,0.0025711693951043883,,,75107.0
+window_daily_hazard,market: Metropolis,2,31-90,31,,0.0005665462976641161,,,29500.0
+window_daily_hazard,market: Metropolis,2,91-180,91,,0.001069618634765002,,,75072.0
+window_daily_hazard,market: Metropolis,2,181-365,181,,0.0007968988490109131,,,94620.0
+window_daily_hazard,market: Smallville,3,0-30,0,,0.0020353961708053105,,,26853.0
+window_daily_hazard,market: Smallville,3,31-90,31,,0.00030631257726706254,,,7253.0
+window_daily_hazard,market: Smallville,3,91-180,91,,0.00041881580734546414,,,13666.0
+window_daily_hazard,market: Smallville,3,181-365,181,,0.00041088180082992975,,,23457.0
+window_daily_hazard,channel: Chain,1,0-30,0,,0.003307002333732794,,,33788.0
+window_daily_hazard,channel: Chain,1,31-90,31,,0.0007228829824004546,,,13109.0
+window_daily_hazard,channel: Chain,1,91-180,91,,0.001430676055372595,,,34689.0
+window_daily_hazard,channel: Chain,1,181-365,181,,0.0009555854064520942,,,38218.0
+window_daily_hazard,channel: Dealer,2,0-30,0,,0.001958588884935072,,,91885.0
+window_daily_hazard,channel: Dealer,2,31-90,31,,0.0004262595446512273,,,36511.0
+window_daily_hazard,channel: Dealer,2,91-180,91,,0.0009842318530482168,,,115388.0
+window_daily_hazard,channel: Dealer,2,181-365,181,,0.0009274869331140975,,,186681.0
+window_daily_hazard,channel: Mail,3,0-30,0,,0.004692798909455627,,,68775.0
+window_daily_hazard,channel: Mail,3,31-90,31,,0.0008819171244693312,,,22156.0
+window_daily_hazard,channel: Mail,3,91-180,91,,0.0014710366842960794,,,48167.0
+window_daily_hazard,channel: Mail,3,181-365,181,,0.0008746762106866556,,,45791.0
+window_daily_hazard,channel: Store,4,0-30,0,,0.0016191942933659212,,,23598.0
+window_daily_hazard,channel: Store,4,31-90,31,,0.00031028331516371073,,,8080.0
+window_daily_hazard,channel: Store,4,91-180,91,,0.0005439257254374646,,,19321.0
+window_daily_hazard,channel: Store,4,181-365,181,,0.0004732358629793406,,,29093.0
+window_daily_hazard,rate_plan: Bottom,1,0-30,0,,0.002406327604092792,,,174623.0
+window_daily_hazard,rate_plan: Bottom,1,31-90,31,,0.0004664772096340304,,,60870.0
+window_daily_hazard,rate_plan: Bottom,1,91-180,91,,0.0009610902296945788,,,170349.0
+window_daily_hazard,rate_plan: Bottom,1,181-365,181,,0.0008170844604575156,,,246344.0
+window_daily_hazard,rate_plan: Middle,2,0-30,0,,0.002856981306486263,,,28144.0
+window_daily_hazard,rate_plan: Middle,2,31-90,31,,0.0006612870345280064,,,11587.0
+window_daily_hazard,rate_plan: Middle,2,91-180,91,,0.001251715487478071,,,29365.0
+window_daily_hazard,rate_plan: Middle,2,181-365,181,,0.0008928701693875975,,,35128.0
+window_daily_hazard,rate_plan: Top,3,0-30,0,,0.003876816742448847,,,15279.0
+window_daily_hazard,rate_plan: Top,3,31-90,31,,0.0010659239150165184,,,7399.0
+window_daily_hazard,rate_plan: Top,3,91-180,91,,0.0019740647852874173,,,17851.0
+window_daily_hazard,rate_plan: Top,3,181-365,181,,0.0012836394539916098,,,18311.0
+left_trunc_vs_delayed_S365,All,0,S365_left_trunc,0,,0.7125717564569706,,,
+left_trunc_vs_delayed_S365,Gotham,1,S365_left_trunc,0,,0.6815866060552196,,,
+left_trunc_vs_delayed_S365,Metropolis,2,S365_left_trunc,0,,0.7095690982289217,,,
+left_trunc_vs_delayed_S365,Smallville,3,S365_left_trunc,0,,0.8293968800743636,,,
+left_trunc_vs_delayed_S365,All,0,S365_delayed,1,,0.6991796868749073,,,
+left_trunc_vs_delayed_S365,Gotham,1,S365_delayed,1,,0.6643958559476205,,,
+left_trunc_vs_delayed_S365,Metropolis,2,S365_delayed,1,,0.6963569615836432,,,
+left_trunc_vs_delayed_S365,Smallville,3,S365_delayed,1,,0.8282535943133026,,,
+pbi_reconciliation_abs_diff,S(90) All,0,,0,,0.0,,,
+pbi_reconciliation_abs_diff,S(365) All,1,,0,,1.1102230246251565e-15,,,
+pbi_reconciliation_abs_diff,S(730) All,2,,0,,5.551115123125783e-17,,,
+pbi_reconciliation_abs_diff,S(365) Gotham,3,,0,,1.1102230246251565e-15,,,
+pbi_reconciliation_abs_diff,S(365) Metropolis,4,,0,,7.771561172376096e-16,,,
+pbi_reconciliation_abs_diff,S(365) Smallville,5,,0,,6.661338147750939e-16,,,

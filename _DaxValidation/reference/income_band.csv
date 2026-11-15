@@ -1,0 +1,610 @@
+grain,key,measure,value,value_type
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Customers,44917,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",First Order Date,2009-10-04T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Households,36770,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Last Data Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Last Order Date,2016-09-19T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Line Revenue,2957188.22,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Order Lines,67867,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Orders,45159,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Revenue,2957188.22,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Units,173725,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Average Order Value,65.4839,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Average Unit Price,17.0222,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Orders PY,38372,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Orders YoY %,0.1768737621182112,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Revenue PY,2323077.26,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Revenue Rolling 12M,634110.96,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Revenue YoY %,0.2729616319347037,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Revenue YTD,394211.87,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Units per Order,3.846962953121194,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Active Households 12M,6584,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Average Recency Days,940.468473777254,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Customers per Household,1.2215664944248028,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Female Share,0.40855355433354856,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Male Share,0.5070240666117506,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Multi-member Household Share,0.13818330160456893,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",New Households,36670,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Orders per Household,1.2215664944248028,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Repeat Household Rate,0.13437584987761764,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Repeat Households,4941,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Repeat Within 12M Rate,0.09112245868882617,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Returning Households,100,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Revenue per Household,79.8643,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Unknown Gender Share,0.08442237905470089,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Channel Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Discounted Order Share,0.40062888903651545,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",First-Order AOV,66.0943,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",First-Order Revenue,2423679.81,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Free-Shipping Order Share,0.016718705020040303,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Households with First-Day Ties,267,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Payment Mix %,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Average Ship Delay Days,7.6154979592438155,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Distinct Products per Order,1.46566575876348,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Lines per Order,1.5028455014504307,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Max Ship Delay Days,625,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Multi-group Household Share,0.22077780799564864,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Orders Containing Products,45159,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Orders over $200,2590,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Product Group Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Ship Delay over 7 Days Order Share,0.29185765849553796,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Zero-Value Order Share,0.062003144445182574,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Holiday-Window Order Share,0.3752297437941496,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Seasonality Index,11.999999998376836,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Weekend Order Share,0.21284732878490994,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Weekend Revenue Share,0.21636143268553937,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Weekend Shopper Score,0.02084954241105195,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Weekend Unit Share,0.218303782670415,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Active ZIPs,2728,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Average Neighbourhood Bachelors Share,0.4838,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Average Neighbourhood Income,70093.8991,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Census Match Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Households per 10k Population,6.622985582100813,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",States Active,53,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Valid ZIP Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Households Before Cutoff,33940,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Invalid Tenure Subscribers,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Invalid ZIP Orders,,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Leakage Gap Households,477,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Leakage Gap Share,0.014054213317619328,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Negative Ship Delay Lines,10,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Order-Line Reconciliation Difference,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Orders Before Cutoff,41532,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Subscribers Outside Survival Scope,2124152,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Unknown-Customer Orders,242,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",AOV 95% CI Lower,63.882,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",AOV 95% CI Upper,67.0858,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Median Household Revenue,26.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Median Order Value,24.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Order Value Std Dev,173.6795,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",P90 Household Revenue,182.365,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Top 20% Household Revenue Share,0.7394658277939172,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Declining ZIPs,1273,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Year 1 Index,1.2302928378847335,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Year 1/2 Growth,0.6991610916427737,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",Years of Declining Sales,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",ZIP Households (Relative Year),,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$60K-80K""}",ZIP Slope,972.1785714285714,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Customers,34399,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",First Order Date,2009-10-04T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Households,28405,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Last Data Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Last Order Date,2016-09-19T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Line Revenue,2454228.1,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Order Lines,50767,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Orders,34549,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Revenue,2454228.1,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Units,58834,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Average Order Value,71.0362,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Average Unit Price,41.7145,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Orders PY,29634,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Orders YoY %,0.1658567861240467,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Revenue PY,1969488.15,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Revenue Rolling 12M,484739.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Revenue YoY %,0.2461248370547444,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Revenue YTD,300470.28,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Units per Order,1.7029147008596486,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Active Households 12M,4918,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Average Recency Days,962.777811492509,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Customers per Household,1.2110191867628939,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Female Share,0.4092851536381872,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Male Share,0.5098985435623129,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Multi-member Household Share,0.14469283576835065,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",New Households,28336,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Orders per Household,1.2110191867628939,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Repeat Household Rate,0.1411371237458194,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Repeat Households,4009,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Repeat Within 12M Rate,0.0953579986191772,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Returning Households,69,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Revenue per Household,85.8603,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Unknown Gender Share,0.08081630279949999,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Channel Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Discounted Order Share,0.43506324350921877,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",First-Order AOV,69.8707,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",First-Order Revenue,1979856.52,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Free-Shipping Order Share,0.015601030420562101,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Households with First-Day Ties,210,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Payment Mix %,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Average Ship Delay Days,8.034254535426557,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Distinct Products per Order,1.4313583605893079,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Lines per Order,1.4694202437118296,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Max Ship Delay Days,567,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Multi-group Household Share,0.2271783136771695,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Orders Containing Products,34549,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Orders over $200,2324,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Product Group Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Ship Delay over 7 Days Order Share,0.30675272800949377,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Zero-Value Order Share,0.04541376016671973,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Holiday-Window Order Share,0.37040145879764974,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Seasonality Index,12.000000001955808,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Weekend Order Share,0.2184354154032747,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Weekend Revenue Share,0.22598061687909124,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Weekend Shopper Score,0.02172063256485623,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Weekend Unit Share,0.21023033526177728,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Active ZIPs,1310,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Average Neighbourhood Bachelors Share,0.56,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Average Neighbourhood Income,89993.5419,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Census Match Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Households per 10k Population,10.640325060151268,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",States Active,49,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Valid ZIP Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Households Before Cutoff,26365,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Invalid Tenure Subscribers,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Invalid ZIP Orders,,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Leakage Gap Households,395,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Leakage Gap Share,0.014981983690498767,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Negative Ship Delay Lines,11,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Order-Line Reconciliation Difference,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Orders Before Cutoff,31928,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Subscribers Outside Survival Scope,2124152,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Unknown-Customer Orders,150,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",AOV 95% CI Lower,69.2816,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",AOV 95% CI Upper,72.7908,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Median Household Revenue,27,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Median Order Value,25.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Order Value Std Dev,166.3972,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",P90 Household Revenue,195,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Top 20% Household Revenue Share,0.7454463868083301,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Declining ZIPs,759,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Year 1 Index,1.1717494894486045,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Year 1/2 Growth,0.6607550718796185,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",Years of Declining Sales,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",ZIP Households (Relative Year),,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$80K-100K""}",ZIP Slope,683.2142857142857,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Customers,38085,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",First Order Date,2009-10-04T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Households,31998,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Last Data Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Last Order Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Line Revenue,2293522.99,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Order Lines,55962,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Orders,38249,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Revenue,2293522.99,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Units,65776,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Average Order Value,59.963,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Average Unit Price,34.8687,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Orders PY,32440,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Orders YoY %,0.17906905055487052,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Revenue PY,1827764.64,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Revenue Rolling 12M,465758.35,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Revenue YoY %,0.2548240292032348,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Revenue YTD,288868.99,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Units per Order,1.7196789458547936,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Active Households 12M,5584,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Average Recency Days,930.6169915485278,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Customers per Household,1.1902306394149635,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Female Share,0.4028882762242353,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Male Share,0.5142444531967967,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Multi-member Household Share,0.13213325832864553,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",New Households,31927,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Orders per Household,1.1902306394149635,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Repeat Household Rate,0.12872679542471405,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Repeat Households,4119,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Repeat Within 12M Rate,0.08833961022340854,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Returning Households,71,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Revenue per Household,70.8689,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Unknown Gender Share,0.0828672705789681,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Channel Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Discounted Order Share,0.3641925279092264,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",First-Order AOV,58.3371,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",First-Order Revenue,1862528.07,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Free-Shipping Order Share,0.015608251196109701,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Households with First-Day Ties,233,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Payment Mix %,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Average Ship Delay Days,7.613040992101784,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Distinct Products per Order,1.4296844361944103,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Lines per Order,1.4630970744333185,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Max Ship Delay Days,625,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Multi-group Household Share,0.21685730358147384,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Orders Containing Products,38249,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Orders over $200,1834,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Product Group Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Ship Delay over 7 Days Order Share,0.2864127166723313,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Zero-Value Order Share,0.03756960966299772,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Holiday-Window Order Share,0.37449345080917146,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Seasonality Index,12.00000000209285,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Weekend Order Share,0.21482125393893295,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Weekend Revenue Share,0.22017628434585693,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Weekend Shopper Score,0.0203163101938864,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Weekend Unit Share,0.2082367447595561,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Active ZIPs,4560,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Average Neighbourhood Bachelors Share,0.3587,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Average Neighbourhood Income,50582.475,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Census Match Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Households per 10k Population,3.4163030834596286,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",States Active,55,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Valid ZIP Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Households Before Cutoff,29344,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Invalid Tenure Subscribers,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Invalid ZIP Orders,,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Leakage Gap Households,401,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Leakage Gap Share,0.013665485278080697,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Negative Ship Delay Lines,12,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Order-Line Reconciliation Difference,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Orders Before Cutoff,34994,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Subscribers Outside Survival Scope,2124152,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Unknown-Customer Orders,164,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",AOV 95% CI Lower,58.4262,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",AOV 95% CI Upper,61.4998,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Median Household Revenue,26,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Median Order Value,24.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Order Value Std Dev,153.3553,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",P90 Household Revenue,175,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Top 20% Household Revenue Share,0.7231560390080454,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Declining ZIPs,1827,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Year 1 Index,1.2116928609070337,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Year 1/2 Growth,0.6796494644595911,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",Years of Declining Sales,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",ZIP Households (Relative Year),,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$40K-60K""}",ZIP Slope,888.0357142857143,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Customers,54986,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",First Order Date,2009-10-04T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Households,45014,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Last Data Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Last Order Date,2016-09-19T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Line Revenue,4486768.92,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Order Lines,81887,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Orders,55243,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Revenue,4486768.92,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Units,96704,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Average Order Value,81.2188,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Average Unit Price,46.3969,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Orders PY,47536,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Orders YoY %,0.16212975429148435,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Revenue PY,3587876.63,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Revenue Rolling 12M,898892.29,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Revenue YoY %,0.2505360085360572,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Revenue YTD,538395.58,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Units per Order,1.7505204279275202,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Active Households 12M,7628,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Average Recency Days,995.8597916467552,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Customers per Household,1.2215310792197982,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Female Share,0.4201796821008984,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Male Share,0.4946349979994908,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Multi-member Household Share,0.15586262051806105,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",New Households,44914,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Orders per Household,1.2215310792197982,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Repeat Household Rate,0.15284133825032212,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Repeat Households,6880,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Repeat Within 12M Rate,0.09763510062314844,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Returning Households,100,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Revenue per Household,99.0491,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Unknown Gender Share,0.08518531989961081,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Channel Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Discounted Order Share,0.4945603967923538,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",First-Order AOV,81.2934,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",First-Order Revenue,3651213.15,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Free-Shipping Order Share,0.017667396774251942,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Households with First-Day Ties,417,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Payment Mix %,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Average Ship Delay Days,8.178929500409101,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Distinct Products per Order,1.441232373332368,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Lines per Order,1.4823054504643123,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Max Ship Delay Days,625,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Multi-group Household Share,0.23072821788776826,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Orders Containing Products,55243,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Orders over $200,4379,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Product Group Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Ship Delay over 7 Days Order Share,0.31750629038973266,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Zero-Value Order Share,0.04652173126006915,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Holiday-Window Order Share,0.370472277030574,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Seasonality Index,12.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Weekend Order Share,0.21682835608376208,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Weekend Revenue Share,0.23003376781882495,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Weekend Shopper Score,0.022011859433296234,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Weekend Unit Share,0.21018551711776304,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Active ZIPs,990,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Average Neighbourhood Bachelors Share,0.6886,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Average Neighbourhood Income,125736.9574,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Census Match Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Households per 10k Population,28.00657215584033,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",States Active,45,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Valid ZIP Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Households Before Cutoff,41852,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Invalid Tenure Subscribers,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Invalid ZIP Orders,,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Leakage Gap Households,673,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Leakage Gap Share,0.016080474051419286,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Negative Ship Delay Lines,7,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Order-Line Reconciliation Difference,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Orders Before Cutoff,51116,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Subscribers Outside Survival Scope,2124152,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Unknown-Customer Orders,257,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",AOV 95% CI Lower,79.5461,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",AOV 95% CI Upper,82.8915,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Median Household Revenue,29.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Median Order Value,26.7,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Order Value Std Dev,200.5845,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",P90 Household Revenue,214.5,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Top 20% Household Revenue Share,0.7554548957909987,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Declining ZIPs,609,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Year 1 Index,1.1363510608865905,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Year 1/2 Growth,0.6787684641395266,double
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",Years of Declining Sales,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",ZIP Households (Relative Year),,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""$100K+""}",ZIP Slope,919.8214285714286,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Customers,12492,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",First Order Date,2009-10-04T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Households,10521,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Last Data Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Last Order Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Line Revenue,845673.84,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Order Lines,18332,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Orders,12578,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Revenue,845673.84,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Units,24507,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Average Order Value,67.2344,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Average Unit Price,34.5074,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Orders PY,10559,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Orders YoY %,0.19121128894781703,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Revenue PY,667108.38,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Revenue Rolling 12M,178565.46,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Revenue YoY %,0.2676708393319838,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Revenue YTD,106829.16,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Units per Order,1.9484019716966132,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Active Households 12M,1947,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Average Recency Days,918.3431219410601,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Customers per Household,1.1873396065012831,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Female Share,0.37103746397694526,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Male Share,0.5244956772334294,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Multi-member Household Share,0.1354433989164528,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",New Households,10481,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Orders per Household,1.1873396065012831,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Repeat Household Rate,0.12993061496055508,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Repeat Households,1367,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Repeat Within 12M Rate,0.09006980409817608,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Returning Households,40,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Revenue per Household,78.869,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Unknown Gender Share,0.10446685878962536,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Channel Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Discounted Order Share,0.3501351566226745,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",First-Order AOV,64.4872,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",First-Order Revenue,675890.79,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Free-Shipping Order Share,0.014469709015741771,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Households with First-Day Ties,83,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Payment Mix %,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Average Ship Delay Days,7.9633973379882175,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Distinct Products per Order,1.4243917951979648,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Lines per Order,1.4574654158053744,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Max Ship Delay Days,618,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Multi-group Household Share,0.20825016633399868,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Orders Containing Products,12578,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Orders over $200,707,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Product Group Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Ship Delay over 7 Days Order Share,0.285418985530291,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Zero-Value Order Share,0.03681030370488154,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Holiday-Window Order Share,0.37565590713944985,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Seasonality Index,12.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Weekend Order Share,0.21791167973586464,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Weekend Revenue Share,0.2143965692494402,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Weekend Shopper Score,0.02382352972294895,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Weekend Unit Share,0.238562091503268,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Active ZIPs,2043,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Average Neighbourhood Bachelors Share,0.2936,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Average Neighbourhood Income,32585.7355,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Census Match Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Households per 10k Population,2.4814989055318533,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",States Active,52,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Valid ZIP Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Households Before Cutoff,9603,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Invalid Tenure Subscribers,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Invalid ZIP Orders,,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Leakage Gap Households,136,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Leakage Gap Share,0.014162240966364677,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Negative Ship Delay Lines,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Order-Line Reconciliation Difference,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Orders Before Cutoff,11449,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Subscribers Outside Survival Scope,2124152,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Unknown-Customer Orders,86,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",AOV 95% CI Lower,63.9449,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",AOV 95% CI Upper,70.5239,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Median Household Revenue,26,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Median Order Value,24.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Order Value Std Dev,188.2239,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",P90 Household Revenue,175.5,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Top 20% Household Revenue Share,0.74919457344404,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Declining ZIPs,740,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Year 1 Index,1.2954091816367266,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Year 1/2 Growth,0.737779461917393,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",Years of Declining Sales,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",ZIP Households (Relative Year),,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""Under $40K""}",ZIP Slope,304.64285714285717,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Customers,685,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",First Order Date,2009-10-15T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Households,571,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Last Data Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Last Order Date,2016-09-02T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Line Revenue,103569.82,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Order Lines,1153,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Orders,692,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Revenue,103569.82,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Units,3781,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Average Order Value,149.6674,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Average Unit Price,27.3922,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Orders PY,601,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Orders YoY %,0.15141430948419302,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Revenue PY,79581.84,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Revenue Rolling 12M,23987.98,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Revenue YoY %,0.30142530004332646,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Revenue YTD,20328.65,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Units per Order,5.463872832369942,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Active Households 12M,75,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Average Recency Days,1074.1057692307693,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Customers per Household,1.1996497373029773,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Female Share,0.32116788321167883,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Male Share,0.5722627737226277,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Multi-member Household Share,0.1138353765323993,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",New Households,564,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Orders per Household,1.1996497373029773,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Repeat Household Rate,0.09982486865148861,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Repeat Households,57,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Repeat Within 12M Rate,0.07597535934291581,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Returning Households,7,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Revenue per Household,172.8001,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Unknown Gender Share,0.10656934306569343,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Channel Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Discounted Order Share,0.2976878612716763,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",First-Order AOV,154.3859,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",First-Order Revenue,87073.64,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Free-Shipping Order Share,0.02023121387283237,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Households with First-Day Ties,5,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Payment Mix %,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Average Ship Delay Days,7.793581960104076,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Distinct Products per Order,1.6011560693641618,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Lines per Order,1.666184971098266,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Max Ship Delay Days,85,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Multi-group Household Share,0.1733800350262697,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Orders Containing Products,692,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Orders over $200,89,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Product Group Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Ship Delay over 7 Days Order Share,0.31358381502890176,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Zero-Value Order Share,0.08815028901734104,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Holiday-Window Order Share,0.3554913294797688,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Seasonality Index,12.000000046345548,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Weekend Order Share,0.18541996830427893,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Weekend Revenue Share,0.14015569400429584,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Weekend Shopper Score,0.006459728052379183,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Weekend Unit Share,0.1482843137254902,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Active ZIPs,176,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Average Neighbourhood Bachelors Share,0.4184,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Average Neighbourhood Income,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Census Match Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Households per 10k Population,34.76534911473174,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",States Active,41,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Valid ZIP Rate,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Households Before Cutoff,520,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Invalid Tenure Subscribers,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Invalid ZIP Orders,,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Leakage Gap Households,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Leakage Gap Share,0.0019230769230769232,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Negative Ship Delay Lines,,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Order-Line Reconciliation Difference,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Orders Before Cutoff,635,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Subscribers Outside Survival Scope,2124152,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Unknown-Customer Orders,7,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",AOV 95% CI Lower,116.4952,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",AOV 95% CI Upper,182.8396,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Median Household Revenue,32,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Median Order Value,27.55,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Order Value Std Dev,445.2174,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",P90 Household Revenue,351,decimal
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Top 20% Household Revenue Share,0.8320044609814625,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Declining ZIPs,60,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Year 1 Index,0.9308510638297872,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Year 1/2 Growth,0.6147540983606558,double
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",Years of Declining Sales,1,int
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",ZIP Households (Relative Year),,blank
+income_band,"{""ZipCensus[IncomeBand]"": ""Unknown""}",ZIP Slope,8.178571428571429,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Customers,3995,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",First Order Date,2009-10-04T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": null}",Households,3426,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Last Data Date,2016-09-20T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": null}",Last Order Date,2016-09-18T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": null}",Line Revenue,567944.41,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Order Lines,10049,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Orders,6513,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Revenue,567944.41,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Selected Cutoff,2016-01-01T00:00:00,datetime
+income_band,"{""ZipCensus[IncomeBand]"": null}",Units,12057,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Average Order Value,87.2017,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Average Unit Price,47.105,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Orders PY,5335,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Orders YoY %,0.22080599812558577,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Revenue PY,418671.48,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Revenue Rolling 12M,149272.93,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Revenue YoY %,0.3565395235424204,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Revenue YTD,105051.36,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Units per Order,1.8512206356517733,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Active Households 12M,588,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Average Recency Days,978.8464770523594,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Customers per Household,1.166082895504962,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Female Share,0.2856070087609512,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Male Share,0.6107634543178974,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Multi-member Household Share,0.14214827787507298,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",New Households,3366,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Orders per Household,1.166082895504962,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Repeat Household Rate,0.11354349095154699,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Repeat Households,389,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Repeat Within 12M Rate,0.08348009862627685,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Returning Households,60,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Revenue per Household,106.9632,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Unknown Gender Share,0.10362953692115144,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Channel Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Discounted Order Share,0.24719791186857054,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",First-Order AOV,89.0886,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",First-Order Revenue,299872.39,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Free-Shipping Order Share,0.009519422693075388,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Households with First-Day Ties,35,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Payment Mix %,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Average Ship Delay Days,7.642352472882874,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Distinct Products per Order,1.5029940119760479,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Lines per Order,1.5429141716566865,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Max Ship Delay Days,625,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Multi-group Household Share,0.21015761821366025,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Orders Containing Products,6513,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Orders over $200,471,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Product Group Revenue Share,1.0,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Ship Delay over 7 Days Order Share,0.2838937509596192,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Zero-Value Order Share,0.035006909258406264,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Holiday-Window Order Share,0.3789344388146783,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Seasonality Index,12.000000008451531,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Weekend Order Share,0.22179793158313443,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Weekend Revenue Share,0.23305592531494412,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Weekend Shopper Score,0.023917174513764777,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Weekend Unit Share,0.21639433059492644,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Active ZIPs,1821,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Average Neighbourhood Bachelors Share,,blank
+income_band,"{""ZipCensus[IncomeBand]"": null}",Average Neighbourhood Income,,blank
+income_band,"{""ZipCensus[IncomeBand]"": null}",Census Match Rate,,blank
+income_band,"{""ZipCensus[IncomeBand]"": null}",Households per 10k Population,,blank
+income_band,"{""ZipCensus[IncomeBand]"": null}",States Active,90,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Valid ZIP Rate,0.6086288960540458,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Households Before Cutoff,3094,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Invalid Tenure Subscribers,1,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Invalid ZIP Orders,2549,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Leakage Gap Households,34,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Leakage Gap Share,0.01098901098901099,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Negative Ship Delay Lines,3,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Order-Line Reconciliation Difference,0,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Orders Before Cutoff,5832,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Subscribers Outside Survival Scope,2124152,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Unknown-Customer Orders,2518,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",AOV 95% CI Lower,80.7645,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",AOV 95% CI Upper,93.6389,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Median Household Revenue,29.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Median Order Value,26.95,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Order Value Std Dev,265.0527,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",P90 Household Revenue,195,decimal
+income_band,"{""ZipCensus[IncomeBand]"": null}",Top 20% Household Revenue Share,0.7721523543469628,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Declining ZIPs,486,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",Year 1 Index,1.230368098159509,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Year 1/2 Growth,0.7680965147453083,double
+income_band,"{""ZipCensus[IncomeBand]"": null}",Years of Declining Sales,1,int
+income_band,"{""ZipCensus[IncomeBand]"": null}",ZIP Households (Relative Year),,blank
+income_band,"{""ZipCensus[IncomeBand]"": null}",ZIP Slope,77.85714285714286,double

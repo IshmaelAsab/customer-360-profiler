@@ -1,0 +1,145 @@
+{
+  "name": "CorporateRed.json",
+  "dataColors": [
+    "#007C92",
+    "#E60000",
+    "#4A4D4E",
+    "#EB9700",
+    "#9C2AA0",
+    "#00B0CA",
+    "#A8B400",
+    "#5E2750",
+    "#FECB00",
+    "#AFAFAF"
+  ],
+  "foreground": "#25282B",
+  "foregroundNeutralSecondary": "#4A4D4E",
+  "foregroundNeutralTertiary": "#7E7E7E",
+  "background": "#FFFFFF",
+  "backgroundLight": "#F4F4F4",
+  "backgroundNeutral": "#D9D9D9",
+  "tableAccent": "#E60000",
+  "good": "#007C92",
+  "neutral": "#EB9700",
+  "bad": "#E60000",
+  "maximum": "#007C92",
+  "center": "#F2F2F2",
+  "minimum": "#FFFFFF",
+  "textClasses": {
+    "callout": {
+      "fontSize": 20,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#25282B"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#25282B"
+    },
+    "header": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#25282B"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#4A4D4E"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E2E2E2"
+              }
+            },
+            "radius": 4
+          }
+        ],
+        "padding": [
+          {
+            "top": 8,
+            "bottom": 8,
+            "left": 8,
+            "right": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontSize": 11,
+            "fontColor": {
+              "solid": {
+                "color": "#25282B"
+              }
+            },
+            "titleWrap": true
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F4F4"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F4F4F4"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#4A4D4E"
+              }
+            },
+            "textSize": 10
+          }
+        ],
+        "items": [
+          {
+            "textSize": 9
+          }
+        ]
+      }
+    }
+  }
+}

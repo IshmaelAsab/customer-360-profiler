@@ -1,0 +1,127 @@
+grain,key,measure,value,value_type
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Active Subscribers,1169999,int
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Average Monthly Fee,39.457,decimal
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Average Tenure Days,1495.182191603613,double
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Early Stop Rate 90 Days,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Hazard,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Involuntary Stop Share,0.13858608148216564,double
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Migration Stop Share,0.005485480637938308,double
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Retention 365 Days,1.0,double
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Stop Rate,0.4064549349255912,double
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Stopped Subscribers,801206,int
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Stops at Tenure,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Subscribers,1971205,int
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Subscribers at Risk,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Survival,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Voluntary Stop Share,0.855928437879896,double
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Subscribers Outside Survival Scope,1583843,int
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Invalid Tenure Subscribers,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""2+ years""}",Headline Subscribers,"1,169,999 active subscribers; 100.0% of new starts survive their first year; 86% of stops are voluntary.",text
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Active Subscribers,143,int
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Average Monthly Fee,57.4828,decimal
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Average Tenure Days,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Early Stop Rate 90 Days,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Hazard,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Involuntary Stop Share,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Migration Stop Share,0.5,double
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Retention 365 Days,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Stop Rate,0.013793103448275862,double
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Stopped Subscribers,2,int
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Stops at Tenure,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Subscribers,145,int
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Subscribers at Risk,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Survival,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Voluntary Stop Share,0.5,double
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Subscribers Outside Survival Scope,145,int
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Invalid Tenure Subscribers,1,int
+tenure_band,"{""Subscribers[TenureBand]"": ""Invalid""}",Headline Subscribers,143 active subscribers;  of new starts survive their first year; 50% of stops are voluntary.,text
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Active Subscribers,79381,int
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Average Monthly Fee,40.4215,decimal
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Average Tenure Days,58.85883969942141,double
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Early Stop Rate 90 Days,0.9658012180388096,double
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Hazard,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Involuntary Stop Share,0.3328747807545483,double
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Migration Stop Share,0.014914422624984238,double
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Retention 365 Days,0.0737869513119268,double
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Stop Rate,0.5235577269344345,double
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Stopped Subscribers,87231,int
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Stops at Tenure,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Subscribers,166612,int
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Subscribers at Risk,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Survival,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Voluntary Stop Share,0.6522107966204675,double
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Subscribers Outside Survival Scope,7375,int
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Invalid Tenure Subscribers,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""31-90 days""}",Headline Subscribers,"79,381 active subscribers; 7.4% of new starts survive their first year; 65% of stops are voluntary.",text
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Active Subscribers,117245,int
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Average Monthly Fee,41.5779,decimal
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Average Tenure Days,132.88649671411218,double
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Early Stop Rate 90 Days,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Hazard,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Involuntary Stop Share,0.8025250056894706,double
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Migration Stop Share,0.004715731665914289,double
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Retention 365 Days,0.03315397757851592,double
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Stop Rate,0.6956920090115344,double
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Stopped Subscribers,268039,int
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Stops at Tenure,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Subscribers,385284,int
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Subscribers at Risk,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Survival,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Voluntary Stop Share,0.19275926264461515,double
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Subscribers Outside Survival Scope,50474,int
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Invalid Tenure Subscribers,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""91-180 days""}",Headline Subscribers,"117,245 active subscribers; 3.3% of new starts survive their first year; 19% of stops are voluntary.",text
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Active Subscribers,276511,int
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Average Monthly Fee,39.5017,decimal
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Average Tenure Days,285.6452390867809,double
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Early Stop Rate 90 Days,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Hazard,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Involuntary Stop Share,0.4992923700774978,double
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Migration Stop Share,0.005307813129184259,double
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Retention 365 Days,0.259935613572982,double
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Stop Rate,0.605642299705634,double
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Stopped Subscribers,424657,int
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Stops at Tenure,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Subscribers,701168,int
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Subscribers at Risk,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Survival,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Voluntary Stop Share,0.4953998167933179,double
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Subscribers Outside Survival Scope,124874,int
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Invalid Tenure Subscribers,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""181-365 days""}",Headline Subscribers,"276,511 active subscribers; 26.0% of new starts survive their first year; 50% of stops are voluntary.",text
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Active Subscribers,687498,int
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Average Monthly Fee,38.1148,decimal
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Average Tenure Days,510.15636266831854,double
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Early Stop Rate 90 Days,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Hazard,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Involuntary Stop Share,0.2093276231654867,double
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Migration Stop Share,0.004338615390943869,double
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Retention 365 Days,1.0,double
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Stop Rate,0.560046894337995,double
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Stopped Subscribers,875164,int
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Stops at Tenure,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Subscribers,1562662,int
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Subscribers at Risk,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Survival,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Voluntary Stop Share,0.7863337614435695,double
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Subscribers Outside Survival Scope,354710,int
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Invalid Tenure Subscribers,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""1-2 years""}",Headline Subscribers,"687,498 active subscribers; 100.0% of new starts survive their first year; 79% of stops are voluntary.",text
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Active Subscribers,60182,int
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Average Monthly Fee,40.3491,decimal
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Average Tenure Days,12.464637189056054,double
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Early Stop Rate 90 Days,1.0,double
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Hazard,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Involuntary Stop Share,0.18141382480964954,double
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Migration Stop Share,0.011305525484991643,double
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Retention 365 Days,0.01932813443311819,double
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Stop Rate,0.7857979278115312,double
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Stopped Subscribers,220777,int
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Stops at Tenure,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Subscribers,280959,int
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Subscribers at Risk,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Survival,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Voluntary Stop Share,0.8072806497053588,double
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Subscribers Outside Survival Scope,2731,int
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Invalid Tenure Subscribers,,blank
+tenure_band,"{""Subscribers[TenureBand]"": ""0-30 days""}",Headline Subscribers,"60,182 active subscribers; 1.9% of new starts survive their first year; 81% of stops are voluntary.",text

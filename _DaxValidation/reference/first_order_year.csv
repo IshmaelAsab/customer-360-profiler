@@ -1,0 +1,730 @@
+grain,key,measure,value,value_type
+first_order_year,"{""Households[FirstOrderYear]"": null}",Customers,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",First Order Date,2009-10-07T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": null}",Households,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": null}",Last Order Date,2016-09-18T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": null}",Line Revenue,312256.68,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Order Lines,5164,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Orders,3424,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Revenue,312256.68,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": null}",Units,15278,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Average Order Value,91.1965,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Average Unit Price,20.4383,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Orders PY,2692,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Orders YoY %,0.27191679049034173,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Revenue PY,226190.73,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Revenue Rolling 12M,86065.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Revenue YoY %,0.38050166777391803,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Revenue YTD,60806.39,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Units per Order,4.462032710280374,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Active Households 12M,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Average Recency Days,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Customers per Household,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Female Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Male Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Multi-member Household Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",New Households,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Orders per Household,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Repeat Household Rate,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Repeat Households,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Repeat Within 12M Rate,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Returning Households,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Revenue per Household,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Unknown Gender Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Discounted Order Share,0.2108644859813084,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",First-Order AOV,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",First-Order Revenue,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Free-Shipping Order Share,0.0073014018691588784,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Households with First-Day Ties,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Average Ship Delay Days,7.251161890007746,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Distinct Products per Order,1.4772196261682242,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Lines per Order,1.5081775700934579,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Max Ship Delay Days,158,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Multi-group Household Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Orders Containing Products,3424,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Orders over $200,270,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Ship Delay over 7 Days Order Share,0.24123831775700935,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Zero-Value Order Share,0.05899532710280374,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Holiday-Window Order Share,0.38639018691588783,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Seasonality Index,12.0,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Weekend Order Share,0.22842954686530106,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Weekend Revenue Share,0.2263574313286108,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Weekend Shopper Score,0.02997595690928303,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Weekend Unit Share,0.25708691580829146,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Active ZIPs,679,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Average Neighbourhood Bachelors Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Average Neighbourhood Income,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Census Match Rate,0.9216683621566633,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Households per 10k Population,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",States Active,79,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Valid ZIP Rate,0.2870911214953271,double
+first_order_year,"{""Households[FirstOrderYear]"": null}",Households Before Cutoff,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Invalid ZIP Orders,2441,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Leakage Gap Households,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Leakage Gap Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Negative Ship Delay Lines,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Orders Before Cutoff,2957,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",Unknown-Customer Orders,3424,int
+first_order_year,"{""Households[FirstOrderYear]"": null}",AOV 95% CI Lower,82.1936,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",AOV 95% CI Upper,100.1994,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Median Household Revenue,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Median Order Value,26.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",Order Value Std Dev,268.7794,decimal
+first_order_year,"{""Households[FirstOrderYear]"": null}",P90 Household Revenue,,blank
+first_order_year,"{""Households[FirstOrderYear]"": null}",Top 20% Household Revenue Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Customers,21917,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",First Order Date,2010-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Households,16291,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Last Order Date,2016-09-13T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Line Revenue,1218017.92,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Order Lines,28694,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Orders,21917,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Revenue,1218017.92,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Units,40711,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Average Order Value,55.5741,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Average Unit Price,29.9186,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Orders PY,21476,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Orders YoY %,0.020534550195567144,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Revenue PY,1172833.76,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Revenue Rolling 12M,45184.16,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Revenue YoY %,0.03852563043546768,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Revenue YTD,28247.57,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Units per Order,1.8575078706027284,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Active Households 12M,470,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Average Recency Days,1774.9480081026334,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Customers per Household,1.3453440549996931,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Female Share,0.40010037870146464,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Male Share,0.5093762832504448,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Multi-member Household Share,0.20839727456878032,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",New Households,16291,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Orders per Household,1.3453440549996931,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Repeat Household Rate,0.20839727456878032,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Repeat Households,3395,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Repeat Within 12M Rate,0.10785096065312136,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Revenue per Household,74.7663,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Unknown Gender Share,0.09052333804809053,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Discounted Order Share,0.5619838481544007,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",First-Order AOV,52.483,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",First-Order Revenue,855000.19,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Free-Shipping Order Share,0.00401514805858466,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Households with First-Day Ties,61,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Average Ship Delay Days,13.636126019376873,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Distinct Products per Order,1.286170552539125,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Lines per Order,1.3092120271935028,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Max Ship Delay Days,576,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Multi-group Household Share,0.1630961880793076,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Orders Containing Products,21917,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Orders over $200,758,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Ship Delay over 7 Days Order Share,0.5004334534835972,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Zero-Value Order Share,0.03358123830816261,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Holiday-Window Order Share,0.39243509604416665,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Seasonality Index,12.000000003940828,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Weekend Order Share,0.1716160710070346,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Weekend Revenue Share,0.1917911519725424,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Weekend Shopper Score,0.008742784844452083,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Weekend Unit Share,0.15098502758077226,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Active ZIPs,4373,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Average Neighbourhood Bachelors Share,0.534,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Average Neighbourhood Income,86287.6973,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Census Match Rate,0.9801980198019802,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Households per 10k Population,1.632340947657937,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",States Active,53,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Valid ZIP Rate,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Households Before Cutoff,16291,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Invalid ZIP Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Leakage Gap Households,204,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Leakage Gap Share,0.012522251549935547,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Negative Ship Delay Lines,2,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Orders Before Cutoff,21696,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",AOV 95% CI Lower,53.9034,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",AOV 95% CI Upper,57.2448,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Median Household Revenue,22.5,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Median Order Value,22.5,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Order Value Std Dev,126.1911,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",P90 Household Revenue,175,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2010""}",Top 20% Household Revenue Share,0.720279213954422,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Customers,20605,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",First Order Date,2012-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Households,16488,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Last Order Date,2016-09-18T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Line Revenue,1464509.39,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Order Lines,29972,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Orders,20605,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Revenue,1464509.39,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Units,34011,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Average Order Value,71.0754,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Average Unit Price,43.0599,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Orders PY,20033,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Orders YoY %,0.02855288773523686,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Revenue PY,1400252.06,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Revenue Rolling 12M,64257.33,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Revenue YoY %,0.045889830720906064,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Revenue YTD,37620.48,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Units per Order,1.6506187818490659,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Active Households 12M,570,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Average Recency Days,1192.144590004852,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Customers per Household,1.2496967491508977,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Female Share,0.37490900266925503,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Male Share,0.531909730647901,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Multi-member Household Share,0.16842552159146046,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",New Households,16488,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Orders per Household,1.2496967491508977,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Repeat Household Rate,0.16842552159146046,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Repeat Households,2777,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Repeat Within 12M Rate,0.08636584182435711,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Revenue per Household,88.8227,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Unknown Gender Share,0.09318126668284397,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Discounted Order Share,0.5275903906818733,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",First-Order AOV,69.1072,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",First-Order Revenue,1139438.81,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Free-Shipping Order Share,0.0041737442368357195,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Households with First-Day Ties,94,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Average Ship Delay Days,7.538369144534899,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Distinct Products per Order,1.4363504003882552,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Lines per Order,1.4545983984469788,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Max Ship Delay Days,414,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Multi-group Household Share,0.12336244541484716,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Orders Containing Products,20605,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Orders over $200,1191,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Ship Delay over 7 Days Order Share,0.27551565154088814,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Zero-Value Order Share,0.02149963601067702,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Holiday-Window Order Share,0.3631642805144382,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Seasonality Index,11.999999996722451,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Weekend Order Share,0.19417716496379328,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Weekend Revenue Share,0.19221070340832708,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Weekend Shopper Score,0.014184045872702498,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Weekend Unit Share,0.19831875637420032,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Active ZIPs,5073,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Average Neighbourhood Bachelors Share,0.5219,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Average Neighbourhood Income,81691.3532,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Census Match Rate,0.977657972703871,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Households per 10k Population,1.4078702587702618,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",States Active,57,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Valid ZIP Rate,0.9992234894443096,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Households Before Cutoff,16488,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Invalid ZIP Orders,16,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Leakage Gap Households,239,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Leakage Gap Share,0.014495390587093643,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Negative Ship Delay Lines,2,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Orders Before Cutoff,20342,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",AOV 95% CI Lower,68.8939,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",AOV 95% CI Upper,73.2569,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Median Household Revenue,29.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Median Order Value,26.65,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Order Value Std Dev,159.7627,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",P90 Household Revenue,195,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2012""}",Top 20% Household Revenue Share,0.7294207720989757,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Customers,28999,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",First Order Date,2011-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Households,22357,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Last Order Date,2016-09-16T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Line Revenue,1589076.26,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Order Lines,37925,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Orders,28999,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Revenue,1589076.26,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Units,54881,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Average Order Value,54.7976,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Average Unit Price,28.9549,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Orders PY,28328,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Orders YoY %,0.023686811635131318,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Revenue PY,1540183.26,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Revenue Rolling 12M,48893,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Revenue YoY %,0.03174492365278662,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Revenue YTD,27424.26,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Units per Order,1.892513534949481,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Active Households 12M,773,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Average Recency Days,1534.3217784139197,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Customers per Household,1.2970881603077336,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Female Share,0.38025449153419083,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Male Share,0.5362253870823132,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Multi-member Household Share,0.18472961488571812,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",New Households,22357,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Orders per Household,1.2970881603077336,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Repeat Household Rate,0.18472961488571812,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Repeat Households,4130,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Repeat Within 12M Rate,0.09527217426309434,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Revenue per Household,71.0773,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Unknown Gender Share,0.08352012138349599,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Discounted Order Share,0.5442946308493396,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",First-Order AOV,51.967,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",First-Order Revenue,1161825.58,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Free-Shipping Order Share,0.004620848994792924,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Households with First-Day Ties,91,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Average Ship Delay Days,8.543546473302571,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Distinct Products per Order,1.2868719611021069,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Lines per Order,1.3078037173695645,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Max Ship Delay Days,460,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Multi-group Household Share,0.15100415977098894,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Orders Containing Products,28999,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Orders over $200,1081,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Ship Delay over 7 Days Order Share,0.35894341184178763,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Zero-Value Order Share,0.02520776578502707,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Holiday-Window Order Share,0.4293251491430739,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Seasonality Index,11.999999996979378,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Weekend Order Share,0.27306494976652046,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Weekend Revenue Share,0.27918683399121447,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Weekend Shopper Score,0.052123357803222775,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Weekend Unit Share,0.26376012890269246,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Active ZIPs,5310,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Average Neighbourhood Bachelors Share,0.5317,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Average Neighbourhood Income,85779.8721,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Census Match Rate,0.9791968536534879,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Households per 10k Population,1.8646370457874777,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",States Active,59,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Valid ZIP Rate,0.9995517086796096,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Households Before Cutoff,22357,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Invalid ZIP Orders,13,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Leakage Gap Households,263,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Leakage Gap Share,0.011763653441875029,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Negative Ship Delay Lines,2,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Orders Before Cutoff,28714,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",AOV 95% CI Lower,53.4805,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",AOV 95% CI Upper,56.1147,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Median Household Revenue,22.5,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Median Order Value,20.25,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Order Value Std Dev,114.432,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",P90 Household Revenue,175,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2011""}",Top 20% Household Revenue Share,0.7235931836273232,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Customers,40801,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",First Order Date,2014-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Households,35592,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Last Order Date,2016-09-19T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Line Revenue,2922734.88,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Order Lines,66560,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Orders,40801,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Revenue,2922734.88,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Units,69305,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Average Order Value,71.6339,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Average Unit Price,42.1721,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Orders PY,39460,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Orders YoY %,0.03398378104409529,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Revenue PY,2803147.18,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Revenue Rolling 12M,119587.7,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Revenue YoY %,0.042661941140029615,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Revenue YTD,55707.47,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Units per Order,1.698610328178231,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Active Households 12M,1668,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Average Recency Days,496.8222634299843,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Customers per Household,1.1463531130591145,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Female Share,0.43395995196196174,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Male Share,0.48143427857160365,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Multi-member Household Share,0.11629017756799281,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",New Households,35592,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Orders per Household,1.1463531130591145,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Repeat Household Rate,0.11629017756799281,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Repeat Households,4139,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Repeat Within 12M Rate,0.09153742414025624,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Revenue per Household,82.1177,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Unknown Gender Share,0.08460576946643465,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Discounted Order Share,0.38771108551260997,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",First-Order AOV,69.5474,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",First-Order Revenue,2475330.01,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Free-Shipping Order Share,0.0499252469302223,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Households with First-Day Ties,396,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Average Ship Delay Days,7.167518028846154,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Distinct Products per Order,1.5866277787309135,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Lines per Order,1.6313325653782995,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Max Ship Delay Days,419,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Multi-group Household Share,0.3163351314902225,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Orders Containing Products,40801,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Orders over $200,2904,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Ship Delay over 7 Days Order Share,0.2660964192054116,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Zero-Value Order Share,0.09619862258277984,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Holiday-Window Order Share,0.3668292443812652,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Seasonality Index,12.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Weekend Order Share,0.1856763206421521,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Weekend Revenue Share,0.19470255201525496,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Weekend Shopper Score,0.0124949785842166,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Weekend Unit Share,0.18477327115420017,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Active ZIPs,7761,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Average Neighbourhood Bachelors Share,0.5154,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Average Neighbourhood Income,82635.1714,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Census Match Rate,0.9811912994433409,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Households per 10k Population,2.1410736599939755,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",States Active,58,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Valid ZIP Rate,0.9994607975294724,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Households Before Cutoff,35592,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Invalid ZIP Orders,22,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Leakage Gap Households,524,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Leakage Gap Share,0.014722409530231512,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Negative Ship Delay Lines,2,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Orders Before Cutoff,40216,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",AOV 95% CI Lower,69.7997,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",AOV 95% CI Upper,73.4681,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Median Household Revenue,26.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Median Order Value,25.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Order Value Std Dev,189.0223,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",P90 Household Revenue,195,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2014""}",Top 20% Household Revenue Share,0.75382194090762,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Customers,11409,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",First Order Date,2009-10-04T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Households,7077,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Last Order Date,2016-09-13T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Line Revenue,431091.96,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Order Lines,16931,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Orders,11409,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Revenue,431091.96,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Units,102777,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Average Order Value,37.7853,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Average Unit Price,4.1944,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Orders PY,11163,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Orders YoY %,0.022037086804622415,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Revenue PY,416346.01,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Revenue Rolling 12M,14745.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Revenue YoY %,0.0354175364860588,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Revenue YTD,9578.04,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Units per Order,9.008414409676572,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Active Households 12M,157,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Average Recency Days,2030.6726013847676,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Customers per Household,1.6121237812632472,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Female Share,0.33131738101498814,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Male Share,0.5848014725216935,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Multi-member Household Share,0.2803447788610993,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",New Households,7077,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Orders per Household,1.6121237812632472,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Repeat Household Rate,0.2803447788610993,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Repeat Households,1984,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Repeat Within 12M Rate,0.12024869294898968,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Revenue per Household,60.9145,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Unknown Gender Share,0.08388114646331843,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Discounted Order Share,0.21535629765974232,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",First-Order AOV,35.4557,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",First-Order Revenue,250920,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Free-Shipping Order Share,0.003944254535892716,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Households with First-Day Ties,22,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Average Ship Delay Days,10.223790679818086,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Distinct Products per Order,1.466649136646507,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Lines per Order,1.4840038566044351,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Max Ship Delay Days,625,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Multi-group Household Share,0.3631482266497103,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Orders Containing Products,11409,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Orders over $200,273,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Ship Delay over 7 Days Order Share,0.5298448593215882,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Zero-Value Order Share,0.1123674292225436,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Holiday-Window Order Share,0.34779559996493997,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Seasonality Index,12.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Weekend Order Share,0.2088476350350548,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Weekend Revenue Share,0.1934127001579895,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Weekend Shopper Score,0.01622041639857743,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Weekend Unit Share,0.2039782620165673,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Active ZIPs,2575,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Average Neighbourhood Bachelors Share,0.5244,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Average Neighbourhood Income,90467.9393,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Census Match Rate,0.9854500832675958,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Households per 10k Population,1.1616799076617952,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",States Active,51,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Valid ZIP Rate,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Households Before Cutoff,7077,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Invalid ZIP Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Leakage Gap Households,90,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Leakage Gap Share,0.01271725307333616,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Negative Ship Delay Lines,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Orders Before Cutoff,11251,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",AOV 95% CI Lower,36.2634,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",AOV 95% CI Upper,39.3072,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Median Household Revenue,24.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Median Order Value,19.63,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Order Value Std Dev,82.9393,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",P90 Household Revenue,145.628,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2009""}",Top 20% Household Revenue Share,0.6980519191311292,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Customers,25473,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",First Order Date,2015-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Households,22885,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Last Order Date,2016-09-16T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Line Revenue,2222745.45,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Order Lines,45809,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Orders,25473,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Revenue,2222745.45,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Units,58499,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Average Order Value,87.2589,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Average Unit Price,37.9963,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Orders PY,14243,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Orders YoY %,0.7884574878887874,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Revenue PY,1257538.41,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Revenue Rolling 12M,965207.04,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Revenue YoY %,0.7675368261713772,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Revenue YTD,73586.58,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Units per Order,2.2965100302280845,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Active Households 12M,22885,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Average Recency Days,155.5701988201879,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Customers per Household,1.113087175005462,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Female Share,0.4192282024103953,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Male Share,0.49864562477917795,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Multi-member Household Share,0.08560192265676207,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",New Households,22885,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Orders per Household,1.113087175005462,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Repeat Household Rate,0.08560192265676207,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Repeat Households,1959,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Repeat Within 12M Rate,0.0831965378301746,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Revenue per Household,97.1267,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Unknown Gender Share,0.08212617281042672,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Discounted Order Share,0.40800062811604443,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",First-Order AOV,85.5223,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",First-Order Revenue,1957178.55,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Free-Shipping Order Share,0.014603698033211637,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Households with First-Day Ties,313,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Average Ship Delay Days,6.735510489205178,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Distinct Products per Order,1.703018882738586,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Lines per Order,1.7983354924822361,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Max Ship Delay Days,254,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Multi-group Household Share,0.38767751802490713,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Orders Containing Products,25473,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Orders over $200,2223,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Ship Delay over 7 Days Order Share,0.21124327719546185,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Zero-Value Order Share,0.04475326816629372,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Holiday-Window Order Share,0.3446394221332391,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Seasonality Index,12.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Weekend Order Share,0.2769489993013603,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Weekend Revenue Share,0.285138246487019,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Weekend Shopper Score,0.0599952181410757,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Weekend Unit Share,0.2819662897005936,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Active ZIPs,6456,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Average Neighbourhood Bachelors Share,0.5138,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Average Neighbourhood Income,81804.3214,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Census Match Rate,0.9791044776119403,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Households per 10k Population,1.5948990007702903,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",States Active,55,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Valid ZIP Rate,0.9994896557138931,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Households Before Cutoff,22885,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Invalid ZIP Orders,13,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Leakage Gap Households,584,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Leakage Gap Share,0.02551889884203627,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Negative Ship Delay Lines,36,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Orders Before Cutoff,24777,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",AOV 95% CI Lower,84.3295,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",AOV 95% CI Upper,90.1883,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Median Household Revenue,31.5,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Median Order Value,29.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Order Value Std Dev,238.5343,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",P90 Household Revenue,195,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2015""}",Top 20% Household Revenue Share,0.7438430702894927,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Customers,12523,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",First Order Date,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Households,11910,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Last Order Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Line Revenue,1425813.76,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Order Lines,17814,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Orders,12523,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Revenue,1425813.76,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Units,19318,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Average Order Value,113.8556,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Average Unit Price,73.8075,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Orders PY,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Orders YoY %,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Revenue PY,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Revenue Rolling 12M,1425813.76,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Revenue YoY %,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Revenue YTD,1425813.76,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Units per Order,1.542601613032021,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Active Households 12M,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Average Recency Days,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Customers per Household,1.0514693534844668,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Female Share,0.413958316697277,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Male Share,0.5082647927812824,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Multi-member Household Share,0.045004198152812765,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",New Households,11910,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Orders per Household,1.0514693534844668,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Repeat Household Rate,0.045004198152812765,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Repeat Households,536,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Repeat Within 12M Rate,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Revenue per Household,119.7157,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Unknown Gender Share,0.07777689052144054,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Discounted Order Share,0.34464585163299527,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",First-Order AOV,111.9866,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",First-Order Revenue,1333760.99,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Free-Shipping Order Share,0.018525912321328754,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Households with First-Day Ties,128,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Average Ship Delay Days,4.665487818569664,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Distinct Products per Order,1.349916154276132,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Lines per Order,1.4225025952247865,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Max Ship Delay Days,112,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Multi-group Household Share,0.13383711167086482,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Orders Containing Products,12523,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Orders over $200,1467,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Ship Delay over 7 Days Order Share,0.16305996965583328,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Zero-Value Order Share,0.011099576778727142,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Holiday-Window Order Share,0.3091112353269983,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Seasonality Index,9.000000000631218,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Weekend Order Share,0.21406653746770027,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Weekend Revenue Share,0.21520158425178895,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Weekend Shopper Score,0.019768206949146275,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Weekend Unit Share,0.20928454396504642,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Active ZIPs,4824,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Average Neighbourhood Bachelors Share,0.5046,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Average Neighbourhood Income,80777.7421,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Census Match Rate,0.9736926275387814,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Households per 10k Population,1.056845079128854,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",States Active,58,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Valid ZIP Rate,0.9986424978040406,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Households Before Cutoff,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Invalid ZIP Orders,17,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Leakage Gap Households,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Leakage Gap Share,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Negative Ship Delay Lines,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Orders Before Cutoff,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",AOV 95% CI Lower,108.555,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",AOV 95% CI Upper,119.1562,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Median Household Revenue,26.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Median Order Value,26.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Order Value Std Dev,302.6374,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",P90 Household Revenue,337.5,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2016""}",Top 20% Household Revenue Share,0.7997239835867483,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Customers,27832,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",First Order Date,2013-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Households,23658,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Last Order Date,2016-09-16T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Line Revenue,2122650,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Order Lines,37148,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Orders,27832,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Revenue,2122650,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Units,40604,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Average Order Value,76.2665,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Average Unit Price,52.2769,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Orders PY,27082,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Orders YoY %,0.02769367107303744,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Revenue PY,2057076.97,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Revenue Rolling 12M,65573.03,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Revenue YoY %,0.03187679943740754,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Revenue YTD,35371.34,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Units per Order,1.4588962345501582,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Active Households 12M,779,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Average Recency Days,835.5566827288866,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Customers per Household,1.1764308056471384,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Female Share,0.43130209830411037,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Male Share,0.48235843633227937,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Multi-member Household Share,0.1287091047425818,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",New Households,23658,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Orders per Household,1.1764308056471384,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Repeat Household Rate,0.1287091047425818,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Repeat Households,3045,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Repeat Within 12M Rate,0.08449573083100854,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Returning Households,0,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Revenue per Household,89.7223,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Unknown Gender Share,0.08633946536361023,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Channel Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Discounted Order Share,0.2843848807128485,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",First-Order AOV,76.3657,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",First-Order Revenue,1806660.24,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Free-Shipping Order Share,0.0038085656797930438,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Households with First-Day Ties,137,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Payment Mix %,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Average Ship Delay Days,6.2391784214493375,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Distinct Products per Order,1.3236202931876977,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Lines per Order,1.3347226214429433,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Max Ship Delay Days,189,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Multi-group Household Share,0.10934990278130019,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Orders Containing Products,27832,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Orders over $200,2227,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Product Group Revenue Share,1.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Ship Delay over 7 Days Order Share,0.20566254670882436,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Zero-Value Order Share,0.01904282839896522,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Holiday-Window Order Share,0.37830554757114115,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Seasonality Index,12.0,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Weekend Order Share,0.19569994872170537,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Weekend Revenue Share,0.2059715544248934,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Weekend Shopper Score,0.015220447063744072,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Weekend Unit Share,0.1942942942942943,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Active ZIPs,6742,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Average Neighbourhood Bachelors Share,0.5101,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Average Neighbourhood Income,81014.9351,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Census Match Rate,0.978565006293832,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Households per 10k Population,1.5652942013271294,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",States Active,60,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Valid ZIP Rate,0.9990298936475999,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Households Before Cutoff,23658,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Invalid Tenure Subscribers,1,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Invalid ZIP Orders,27,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Leakage Gap Households,273,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Leakage Gap Share,0.011539436976921126,double
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Negative Ship Delay Lines,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Order-Line Reconciliation Difference,0,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Orders Before Cutoff,27533,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Subscribers Outside Survival Scope,2124152,int
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Unknown-Customer Orders,,blank
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",AOV 95% CI Lower,74.2657,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",AOV 95% CI Upper,78.2673,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Median Household Revenue,28.9,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Median Order Value,26.95,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Order Value Std Dev,170.3047,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",P90 Household Revenue,195,decimal
+first_order_year,"{""Households[FirstOrderYear]"": ""2013""}",Top 20% Household Revenue Share,0.7540787835959767,double

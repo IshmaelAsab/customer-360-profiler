@@ -1,0 +1,14 @@
+rule,orders,share_of_orders,distinct_values,top_examples,note
+Blank / null city,17,8.809066083541038e-05,1,(blank),expected 17
+Contains a digit,156,0.000808361358254354,143,PSC 116; HAMBURG 22605; 8800 ROESELARE,"military PSC codes, postcodes, typos (L0S)"
+"Comma suffix (CITY, STATE or COUNTRY)",185,0.000958633662032407,149,"WASHINGTON,; TONBRIDGE, KENT; BASEL, SWITZERLAND",base token kept before the comma
+Other punctuation in base city,28,0.00014509050019949945,26,MUNICH/ GERMANY; #36 NYE; TOWN & COUNTRY,
+"Invalid city (blank, digit or punctuation)",197,0.0010208153049750496,167,(blank); PSC 116; HAMBURG 22605,excluded from city features
+NYC variants with state NY (Manhattan),18915,0.09801381468834042,10,NEW YORK; NY; NEW YORK CITY,"NEW YORK, NY, NYC, NEW YORK CITY..."
+Naive 'contains NEW YORK' rule,18225,0.09443837021913848,20,NEW YORK; NEW YORK CITY; WEST NEW YORK,false positives: WEST NEW YORK (NJ)
+...naive rule hits that are not Manhattan,74,0.0003834534648129628,14,WEST NEW YORK; NEW YORK; W NEW YORK,why exact-token rules are needed
+Brooklyn / Bronx / Staten Island (state NY),6179,0.032018364311882395,8,BROOKLYN; BRONX; STATEN ISLAND,
+Queens postal names (state NY),3035,0.015726773860910027,34,FLUSHING; FOREST HILLS; BAYSIDE,list-based approximation
+NEW YORK city but state not NY,13,6.736344652119617e-05,1,NEW YORK,state/city conflict
+Saint prefix (ST / SAINT),1683,0.008720975422705626,146,ST LOUIS; ST. LOUIS; ST PAUL,spelling variants of the same city
+Direction prefix (NORTH/SOUTH/EAST/WEST),5389,0.027924739484825087,690,WEST HARTFORD; WEST ORANGE; WEST PALM BEACH,

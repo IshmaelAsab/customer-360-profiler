@@ -1,0 +1,159 @@
+/// Date table (1958-01-01 to 2016-12-31) from the source calendar, with holiday flags, a +/-7 day national-holiday window and seasons. Marked as the model's date table.
+table Calendar
+	lineageTag: 3e5e5b17-7769-461f-a243-167220080b42
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isUnique
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: 34b8c327-7d34-4515-9398-cffbc0a907dc
+		summarizeBy: none
+		sourceColumn: Date
+
+	/// Day of week (Sun..Sat).
+	column DOW
+		dataType: string
+		lineageTag: 6d869991-9725-4f35-ae5c-3a08fd5f1703
+		sourceColumn: DOW
+		sortByColumn: DOWint
+
+	column DOWint
+		dataType: int64
+		isHidden
+		lineageTag: 040be451-2caa-4836-9607-9a173ad9dc7f
+		summarizeBy: none
+		sourceColumn: DOWint
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: bd3d4086-9c4f-40f8-9dcc-bc188f6aeeae
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Month
+		dataType: int64
+		isHidden
+		lineageTag: e2b331dc-2c68-4561-bbb1-6948019d1a32
+		summarizeBy: none
+		sourceColumn: Month
+
+	/// Day of month.
+	column DOM
+		dataType: int64
+		lineageTag: e0319024-ee88-4274-bac4-0d5b00e5a2e2
+		summarizeBy: none
+		sourceColumn: DOM
+
+	/// Month name (Jan..Dec).
+	column MonthAbbr
+		dataType: string
+		lineageTag: 4c4406c2-b12a-4746-b149-8d52336bd08b
+		sourceColumn: MonthAbbr
+		sortByColumn: Month
+
+	/// Day of year.
+	column DOY
+		dataType: int64
+		lineageTag: 2ee6baa7-3808-4786-826a-5eae6821dfb4
+		summarizeBy: none
+		sourceColumn: DOY
+
+	/// Number of holidays (any type) on the date.
+	column NumHolidays
+		dataType: int64
+		lineageTag: 43e3e6a3-ab6a-423b-85ce-23dd169c9235
+		summarizeBy: none
+		sourceColumn: NumHolidays
+
+	/// Holiday name, or (none).
+	column HolidayName
+		dataType: string
+		lineageTag: 4a25a512-3d4d-4cac-a13c-bca1cad3bc99
+		sourceColumn: HolidayName
+
+	/// Holiday type (national, minor, religious...), or (none).
+	column HolidayType
+		dataType: string
+		lineageTag: 7a3c593c-a80c-42c9-b20f-d43961236ea0
+		sourceColumn: HolidayType
+
+	/// Yes when the date is within 7 days of a national holiday.
+	column IsHolidayWindow
+		dataType: string
+		lineageTag: 5dd2ceda-8082-4dcd-a8a2-f58ab7169d97
+		sourceColumn: IsHolidayWindow
+
+	column Quarter
+		dataType: string
+		lineageTag: 4b47ad23-ab08-4517-a136-a1bf564c5b87
+		sourceColumn: Quarter
+
+	column YearMonthSort
+		dataType: int64
+		isHidden
+		lineageTag: b6394e6d-0486-465f-be23-042fbf6863b0
+		summarizeBy: none
+		sourceColumn: YearMonthSort
+
+	/// Year and month as yyyy-mm.
+	column YearMonth
+		dataType: string
+		lineageTag: 5530f88f-e8e0-458a-9047-5c7b5a482af9
+		sourceColumn: YearMonth
+		sortByColumn: YearMonthSort
+
+	/// Yes on Saturday and Sunday.
+	column IsWeekend
+		dataType: string
+		lineageTag: 46ec902e-e015-41a8-b6d8-d24e827b9048
+		sourceColumn: IsWeekend
+
+	column SeasonSort
+		dataType: int64
+		isHidden
+		lineageTag: a79b1af5-5824-4468-87af-0c513de7594c
+		summarizeBy: none
+		sourceColumn: SeasonSort
+
+	/// Meteorological season: Winter (Dec-Feb), Spring, Summer, Autumn.
+	column Season
+		dataType: string
+		lineageTag: 14b81054-59e6-4414-998e-b023f08c3f71
+		sourceColumn: Season
+		sortByColumn: SeasonSort
+
+	/// Yes on a national holiday.
+	column IsNationalHoliday
+		dataType: string
+		lineageTag: 20573143-f478-40e0-a897-092803faba15
+		sourceColumn: IsNationalHoliday
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("Calendar", {"Date", "DOW", "DOWint", "Year", "Month", "DOM", "MonthAbbr", "DOY", "NumHolidays", "HolidayName", "HolidayType", "hol_National"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Date", type date}, {"DOW", type text}, {"DOWint", Int64.Type}, {"Year", Int64.Type}, {"Month", Int64.Type}, {"DOM", Int64.Type}, {"MonthAbbr", type text}, {"DOY", Int64.Type}, {"NumHolidays", Int64.Type}, {"HolidayName", type text}, {"HolidayType", type text}, {"hol_National", type text}}, "en-US"),
+				    InRange = Table.SelectRows(Typed, each [Date] >= #date(1958, 1, 1) and [Date] <= #date(2016, 12, 31)),
+				    NationalDates = List.Buffer(Table.SelectRows(InRange, each [hol_National] <> null and Text.Trim([hol_National]) <> "")[Date]),
+				    WindowDates = List.Distinct(List.Combine(List.Transform(NationalDates, (h) => List.Dates(Date.AddDays(h, -7), 15, #duration(1, 0, 0, 0))))),
+				    WindowTable = Table.AddColumn(Table.FromList(WindowDates, Splitter.SplitByNothing(), type table [WinDate = date]), "IsHolidayWindow", each "Yes", type text),
+				    Joined = Table.NestedJoin(InRange, {"Date"}, WindowTable, {"WinDate"}, "W", JoinKind.LeftOuter),
+				    Expanded = Table.ExpandTableColumn(Joined, "W", {"IsHolidayWindow"}),
+				    Window = Table.ReplaceValue(Expanded, null, "No", Replacer.ReplaceValue, {"IsHolidayWindow"}),
+				    Quarter = Table.AddColumn(Window, "Quarter", each "Q" & Text.From(Number.RoundUp([Month] / 3)), type text),
+				    YearMonth = Table.AddColumn(Quarter, "YearMonth", each Text.From([Year]) & "-" & Text.PadStart(Text.From([Month]), 2, "0"), type text),
+				    YearMonthSort = Table.AddColumn(YearMonth, "YearMonthSort", each [Year] * 100 + [Month], Int64.Type),
+				    Weekend = Table.AddColumn(YearMonthSort, "IsWeekend", each if List.Contains({"Sat", "Sun"}, [DOW]) then "Yes" else "No", type text),
+				    SeasonSort = Table.AddColumn(Weekend, "SeasonSort", each if List.Contains({12, 1, 2}, [Month]) then 1 else if [Month] <= 5 then 2 else if [Month] <= 8 then 3 else 4, Int64.Type),
+				    Season = Table.AddColumn(SeasonSort, "Season", each {"Winter", "Spring", "Summer", "Autumn"}{[SeasonSort] - 1}, type text),
+				    National = Table.AddColumn(Season, "IsNationalHoliday", each if [hol_National] <> null and Text.Trim([hol_National]) <> "" then "Yes" else "No", type text),
+				    Dropped = Table.RemoveColumns(National, {"hol_National"}),
+				    Holidays = Table.TransformColumns(Dropped, {{"HolidayName", each if _ = null or Text.Trim(_) = "" then "(none)" else _, type text}, {"HolidayType", each if _ = null or Text.Trim(_) = "" then "(none)" else _, type text}}),
+				    Sorted = Table.Sort(Holidays, {{"Date", Order.Ascending}})
+				in
+				    Sorted
+

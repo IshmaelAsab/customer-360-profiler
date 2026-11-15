@@ -1,0 +1,325 @@
+grain,key,measure,value,value_type
+gender,"{""Customers[Gender]"": ""Unknown""}",Customers,16204,int
+gender,"{""Customers[Gender]"": ""Unknown""}",First Order Date,2009-10-04T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Unknown""}",Households,13508,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Last Data Date,2016-09-20T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Unknown""}",Last Order Date,2016-09-18T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Unknown""}",Line Revenue,1422970.12,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Order Lines,29050,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Orders,19628,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Revenue,1422970.12,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Unknown""}",Units,55549,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Headline Acquisition,"13,369 new households, first order $67.11 on average; 8.7% ordered again within 12 months.",text
+gender,"{""Customers[Gender]"": ""Unknown""}",Headline Executive,"$1,422,970 from 13,508 households; 12.7% ordered more than once; revenue up 26.4% like-for-like.",text
+gender,"{""Customers[Gender]"": ""Unknown""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Order Value,72.4969,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Unit Price,25.6165,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Orders PY,16705,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Orders YoY %,0.17497755163124812,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Revenue PY,1125598.74,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Revenue Rolling 12M,297371.38,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Revenue YoY %,0.26418951037560684,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Revenue YTD,197891.65,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Units per Order,2.8300896678214795,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Active Households 12M,2274,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Recency Days,965.2182729007634,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Customers per Household,1.1995854308557892,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Female Share,4.744137250061713,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Male Share,5.954147124166872,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Multi-member Household Share,0.14339650577435595,double
+gender,"{""Customers[Gender]"": ""Unknown""}",New Households,13369,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Orders per Household,1.1995854308557892,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Repeat Household Rate,0.12688777021024578,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Repeat Households,1714,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Repeat Within 12M Rate,0.08747105737072293,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Returning Households,139,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Revenue per Household,82.2263,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Unknown Gender Share,1.0,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Channel Revenue Share,1.0,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Discounted Order Share,0.3914306093336051,double
+gender,"{""Customers[Gender]"": ""Unknown""}",First-Order AOV,67.113,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",First-Order Revenue,897233.04,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Free-Shipping Order Share,0.014214387609537395,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Households with First-Day Ties,96,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Payment Mix %,1.0,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Ship Delay Days,7.872530120481928,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Distinct Products per Order,1.4466068881190137,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Lines per Order,1.4800285306704708,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Max Ship Delay Days,625,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Multi-group Household Share,0.2061000888362452,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Orders Containing Products,19628,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Orders over $200,1242,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Product Group Revenue Share,1.0,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Ship Delay over 7 Days Order Share,0.2973303444059507,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Zero-Value Order Share,0.05395353576523334,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Holiday-Window Order Share,0.3742103117994701,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Seasonality Index,12.000000003373225,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Weekend Order Share,0.22133663632936615,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Weekend Revenue Share,0.2127065324463735,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Weekend Shopper Score,0.02134531934001237,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Weekend Unit Share,0.2174921614112009,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Active ZIPs,4780,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Neighbourhood Bachelors Share,0.5244,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Neighbourhood Income,82427.2573,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Census Match Rate,0.9726769589280513,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Households per 10k Population,1.216806265395552,double
+gender,"{""Customers[Gender]"": ""Unknown""}",States Active,88,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Valid ZIP Rate,0.8745159975545139,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Declining ZIPs,1563,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Year 1 Index,1.148694583062125,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Year 1/2 Growth,0.6636443404504241,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Years of Declining Sales,1,int
+gender,"{""Customers[Gender]"": ""Unknown""}",ZIP Households (Relative Year),,blank
+gender,"{""Customers[Gender]"": ""Unknown""}",ZIP Slope,329.39285714285717,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Active Subscribers,2390959,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Monthly Fee,39.2922,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Average Tenure Days,791.1192936310772,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Early Stop Rate 90 Days,0.10564168951994919,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Hazard,,blank
+gender,"{""Customers[Gender]"": ""Unknown""}",Involuntary Stop Share,0.29526879326548816,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Migration Stop Share,0.0057928874637851145,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Retention 365 Days,0.7125717564569695,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Stop Rate,0.5282276069522014,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Stopped Subscribers,2677076,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Stops at Tenure,,blank
+gender,"{""Customers[Gender]"": ""Unknown""}",Subscribers,5068035,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Subscribers at Risk,,blank
+gender,"{""Customers[Gender]"": ""Unknown""}",Survival,,blank
+gender,"{""Customers[Gender]"": ""Unknown""}",Voluntary Stop Share,0.6989383192707267,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Households Before Cutoff,12576,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Invalid Tenure Subscribers,1,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Invalid ZIP Orders,2463,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Leakage Gap Households,161,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Leakage Gap Share,0.012802162849872773,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Negative Ship Delay Lines,3,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Order-Line Reconciliation Difference,0,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Orders Before Cutoff,17986,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Subscribers Outside Survival Scope,2124152,int
+gender,"{""Customers[Gender]"": ""Unknown""}",Unknown-Customer Orders,3424,int
+gender,"{""Customers[Gender]"": ""Unknown""}",AOV 95% CI Lower,69.8848,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",AOV 95% CI Upper,75.109,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Median Household Revenue,26.95,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Median Order Value,25.95,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Order Value Std Dev,186.7063,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",P90 Household Revenue,179.909,decimal
+gender,"{""Customers[Gender]"": ""Unknown""}",Top 20% Household Revenue Share,0.7499858649410058,double
+gender,"{""Customers[Gender]"": ""Unknown""}",Colour Decline,#EB9700,text
+gender,"{""Customers[Gender]"": ""Unknown""}",Colour Growth,#007C92,text
+gender,"{""Customers[Gender]"": ""Unknown""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+gender,"{""Customers[Gender]"": ""Female""}",Customers,76874,int
+gender,"{""Customers[Gender]"": ""Female""}",First Order Date,2009-10-04T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Female""}",Households,65565,int
+gender,"{""Customers[Gender]"": ""Female""}",Last Data Date,2016-09-20T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Female""}",Last Order Date,2016-09-20T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Female""}",Line Revenue,4757235.12,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Order Lines,113496,int
+gender,"{""Customers[Gender]"": ""Female""}",Orders,76874,int
+gender,"{""Customers[Gender]"": ""Female""}",Revenue,4757235.12,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Female""}",Units,177887,int
+gender,"{""Customers[Gender]"": ""Female""}",Headline Acquisition,"64,853 new households, first order $61.67 on average; 8.8% ordered again within 12 months.",text
+gender,"{""Customers[Gender]"": ""Female""}",Headline Executive,"$4,757,235 from 65,565 households; 12.3% ordered more than once; revenue up 26.2% like-for-like.",text
+gender,"{""Customers[Gender]"": ""Female""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+gender,"{""Customers[Gender]"": ""Female""}",Average Order Value,61.8835,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Average Unit Price,26.743,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Orders PY,65063,int
+gender,"{""Customers[Gender]"": ""Female""}",Orders YoY %,0.1815317461537279,double
+gender,"{""Customers[Gender]"": ""Female""}",Revenue PY,3770159.49,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Revenue Rolling 12M,987075.63,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Revenue YoY %,0.2618126985391804,double
+gender,"{""Customers[Gender]"": ""Female""}",Revenue YTD,553827.84,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Units per Order,2.3140073366808025,double
+gender,"{""Customers[Gender]"": ""Female""}",Active Households 12M,11504,int
+gender,"{""Customers[Gender]"": ""Female""}",Average Recency Days,938.1122836570221,double
+gender,"{""Customers[Gender]"": ""Female""}",Customers per Household,1.1724853199115381,double
+gender,"{""Customers[Gender]"": ""Female""}",Female Share,1.0,double
+gender,"{""Customers[Gender]"": ""Female""}",Male Share,1.2550537242760882,double
+gender,"{""Customers[Gender]"": ""Female""}",Multi-member Household Share,0.13972393807671776,double
+gender,"{""Customers[Gender]"": ""Female""}",New Households,64853,int
+gender,"{""Customers[Gender]"": ""Female""}",Orders per Household,1.1724853199115381,double
+gender,"{""Customers[Gender]"": ""Female""}",Repeat Household Rate,0.12262640128117136,double
+gender,"{""Customers[Gender]"": ""Female""}",Repeat Households,8040,int
+gender,"{""Customers[Gender]"": ""Female""}",Repeat Within 12M Rate,0.08779732430631831,double
+gender,"{""Customers[Gender]"": ""Female""}",Returning Households,712,int
+gender,"{""Customers[Gender]"": ""Female""}",Revenue per Household,72.5575,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Unknown Gender Share,0.21078648177537268,double
+gender,"{""Customers[Gender]"": ""Female""}",Channel Revenue Share,1.0,double
+gender,"{""Customers[Gender]"": ""Female""}",Discounted Order Share,0.44246429221843536,double
+gender,"{""Customers[Gender]"": ""Female""}",First-Order AOV,61.6735,decimal
+gender,"{""Customers[Gender]"": ""Female""}",First-Order Revenue,3999713.86,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Free-Shipping Order Share,0.020670187579675835,double
+gender,"{""Customers[Gender]"": ""Female""}",Households with First-Day Ties,532,int
+gender,"{""Customers[Gender]"": ""Female""}",Payment Mix %,1.0,double
+gender,"{""Customers[Gender]"": ""Female""}",Average Ship Delay Days,8.102488193416509,double
+gender,"{""Customers[Gender]"": ""Female""}",Distinct Products per Order,1.4387699352186696,double
+gender,"{""Customers[Gender]"": ""Female""}",Lines per Order,1.4763899367796653,double
+gender,"{""Customers[Gender]"": ""Female""}",Max Ship Delay Days,625,int
+gender,"{""Customers[Gender]"": ""Female""}",Multi-group Household Share,0.22075802638602912,double
+gender,"{""Customers[Gender]"": ""Female""}",Orders Containing Products,76874,int
+gender,"{""Customers[Gender]"": ""Female""}",Orders over $200,4076,int
+gender,"{""Customers[Gender]"": ""Female""}",Product Group Revenue Share,1.0,double
+gender,"{""Customers[Gender]"": ""Female""}",Ship Delay over 7 Days Order Share,0.30265109139631086,double
+gender,"{""Customers[Gender]"": ""Female""}",Zero-Value Order Share,0.04666076957098629,double
+gender,"{""Customers[Gender]"": ""Female""}",Holiday-Window Order Share,0.37108775398704374,double
+gender,"{""Customers[Gender]"": ""Female""}",Seasonality Index,12.0,double
+gender,"{""Customers[Gender]"": ""Female""}",Weekend Order Share,0.20722638394258192,double
+gender,"{""Customers[Gender]"": ""Female""}",Weekend Revenue Share,0.2109059032592024,double
+gender,"{""Customers[Gender]"": ""Female""}",Weekend Shopper Score,0.018350295448388114,double
+gender,"{""Customers[Gender]"": ""Female""}",Weekend Unit Share,0.2080186273057873,double
+gender,"{""Customers[Gender]"": ""Female""}",Active ZIPs,9338,int
+gender,"{""Customers[Gender]"": ""Female""}",Average Neighbourhood Bachelors Share,0.5241,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Average Neighbourhood Income,84157.9027,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Census Match Rate,0.9855164875204956,double
+gender,"{""Customers[Gender]"": ""Female""}",Households per 10k Population,3.4479695896909877,double
+gender,"{""Customers[Gender]"": ""Female""}",States Active,60,int
+gender,"{""Customers[Gender]"": ""Female""}",Valid ZIP Rate,0.9996357676197414,double
+gender,"{""Customers[Gender]"": ""Female""}",Declining ZIPs,3744,int
+gender,"{""Customers[Gender]"": ""Female""}",Year 1 Index,1.2225495853962274,double
+gender,"{""Customers[Gender]"": ""Female""}",Year 1/2 Growth,0.671415226529659,double
+gender,"{""Customers[Gender]"": ""Female""}",Years of Declining Sales,1,int
+gender,"{""Customers[Gender]"": ""Female""}",ZIP Households (Relative Year),,blank
+gender,"{""Customers[Gender]"": ""Female""}",ZIP Slope,1743.0357142857142,double
+gender,"{""Customers[Gender]"": ""Female""}",Active Subscribers,2390959,int
+gender,"{""Customers[Gender]"": ""Female""}",Average Monthly Fee,39.2922,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Average Tenure Days,791.1192936310772,double
+gender,"{""Customers[Gender]"": ""Female""}",Early Stop Rate 90 Days,0.10564168951994919,double
+gender,"{""Customers[Gender]"": ""Female""}",Hazard,,blank
+gender,"{""Customers[Gender]"": ""Female""}",Involuntary Stop Share,0.29526879326548816,double
+gender,"{""Customers[Gender]"": ""Female""}",Migration Stop Share,0.0057928874637851145,double
+gender,"{""Customers[Gender]"": ""Female""}",Retention 365 Days,0.7125717564569695,double
+gender,"{""Customers[Gender]"": ""Female""}",Stop Rate,0.5282276069522014,double
+gender,"{""Customers[Gender]"": ""Female""}",Stopped Subscribers,2677076,int
+gender,"{""Customers[Gender]"": ""Female""}",Stops at Tenure,,blank
+gender,"{""Customers[Gender]"": ""Female""}",Subscribers,5068035,int
+gender,"{""Customers[Gender]"": ""Female""}",Subscribers at Risk,,blank
+gender,"{""Customers[Gender]"": ""Female""}",Survival,,blank
+gender,"{""Customers[Gender]"": ""Female""}",Voluntary Stop Share,0.6989383192707267,double
+gender,"{""Customers[Gender]"": ""Female""}",Households Before Cutoff,60552,int
+gender,"{""Customers[Gender]"": ""Female""}",Invalid Tenure Subscribers,1,int
+gender,"{""Customers[Gender]"": ""Female""}",Invalid ZIP Orders,28,int
+gender,"{""Customers[Gender]"": ""Female""}",Leakage Gap Households,698,int
+gender,"{""Customers[Gender]"": ""Female""}",Leakage Gap Share,0.011527282335843573,double
+gender,"{""Customers[Gender]"": ""Female""}",Negative Ship Delay Lines,20,int
+gender,"{""Customers[Gender]"": ""Female""}",Order-Line Reconciliation Difference,0,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Orders Before Cutoff,70816,int
+gender,"{""Customers[Gender]"": ""Female""}",Subscribers Outside Survival Scope,2124152,int
+gender,"{""Customers[Gender]"": ""Female""}",Unknown-Customer Orders,,blank
+gender,"{""Customers[Gender]"": ""Female""}",AOV 95% CI Lower,60.829,decimal
+gender,"{""Customers[Gender]"": ""Female""}",AOV 95% CI Upper,62.938,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Median Household Revenue,26.95,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Median Order Value,24.95,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Order Value Std Dev,149.1678,decimal
+gender,"{""Customers[Gender]"": ""Female""}",P90 Household Revenue,175.5,decimal
+gender,"{""Customers[Gender]"": ""Female""}",Top 20% Household Revenue Share,0.7209707684155834,double
+gender,"{""Customers[Gender]"": ""Female""}",Colour Decline,#EB9700,text
+gender,"{""Customers[Gender]"": ""Female""}",Colour Growth,#007C92,text
+gender,"{""Customers[Gender]"": ""Female""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+gender,"{""Customers[Gender]"": ""Male""}",Customers,96481,int
+gender,"{""Customers[Gender]"": ""Male""}",First Order Date,2009-10-04T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Male""}",Households,78743,int
+gender,"{""Customers[Gender]"": ""Male""}",Last Data Date,2016-09-20T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Male""}",Last Order Date,2016-09-19T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Male""}",Line Revenue,7528691.06,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Order Lines,143471,int
+gender,"{""Customers[Gender]"": ""Male""}",Orders,96481,int
+gender,"{""Customers[Gender]"": ""Male""}",Revenue,7528691.06,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+gender,"{""Customers[Gender]"": ""Male""}",Units,201948,int
+gender,"{""Customers[Gender]"": ""Male""}",Headline Acquisition,"78,036 new households, first order $77.95 on average; 9.8% ordered again within 12 months.",text
+gender,"{""Customers[Gender]"": ""Male""}",Headline Executive,"$7,528,691 from 78,743 households; 14.4% ordered more than once; revenue up 25.9% like-for-like.",text
+gender,"{""Customers[Gender]"": ""Male""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+gender,"{""Customers[Gender]"": ""Male""}",Average Order Value,78.0329,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Average Unit Price,37.2803,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Orders PY,82709,int
+gender,"{""Customers[Gender]"": ""Male""}",Orders YoY %,0.1665115041893869,double
+gender,"{""Customers[Gender]"": ""Male""}",Revenue PY,5977810.15,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Revenue Rolling 12M,1550880.91,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Revenue YoY %,0.25943963944723136,double
+gender,"{""Customers[Gender]"": ""Male""}",Revenue YTD,1002436.4,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Units per Order,2.093137508939584,double
+gender,"{""Customers[Gender]"": ""Male""}",Active Households 12M,13614,int
+gender,"{""Customers[Gender]"": ""Male""}",Average Recency Days,978.5972534056943,double
+gender,"{""Customers[Gender]"": ""Male""}",Customers per Household,1.225264467952707,double
+gender,"{""Customers[Gender]"": ""Male""}",Female Share,0.7967786403540593,double
+gender,"{""Customers[Gender]"": ""Male""}",Male Share,1.0,double
+gender,"{""Customers[Gender]"": ""Male""}",Multi-member Household Share,0.15779180371588586,double
+gender,"{""Customers[Gender]"": ""Male""}",New Households,78036,int
+gender,"{""Customers[Gender]"": ""Male""}",Orders per Household,1.225264467952707,double
+gender,"{""Customers[Gender]"": ""Male""}",Repeat Household Rate,0.14389850526395997,double
+gender,"{""Customers[Gender]"": ""Male""}",Repeat Households,11331,int
+gender,"{""Customers[Gender]"": ""Male""}",Repeat Within 12M Rate,0.09809803892591662,double
+gender,"{""Customers[Gender]"": ""Male""}",Returning Households,707,int
+gender,"{""Customers[Gender]"": ""Male""}",Revenue per Household,95.6109,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Unknown Gender Share,0.16795016635399715,double
+gender,"{""Customers[Gender]"": ""Male""}",Channel Revenue Share,1.0,double
+gender,"{""Customers[Gender]"": ""Male""}",Discounted Order Share,0.40315709828878227,double
+gender,"{""Customers[Gender]"": ""Male""}",First-Order AOV,77.9533,decimal
+gender,"{""Customers[Gender]"": ""Male""}",First-Order Revenue,6083167.47,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Free-Shipping Order Share,0.013028471927115183,double
+gender,"{""Customers[Gender]"": ""Male""}",Households with First-Day Ties,631,int
+gender,"{""Customers[Gender]"": ""Male""}",Payment Mix %,1.0,double
+gender,"{""Customers[Gender]"": ""Male""}",Average Ship Delay Days,7.694774553742568,double
+gender,"{""Customers[Gender]"": ""Male""}",Distinct Products per Order,1.4485442729656617,double
+gender,"{""Customers[Gender]"": ""Male""}",Lines per Order,1.487038898850551,double
+gender,"{""Customers[Gender]"": ""Male""}",Max Ship Delay Days,567,int
+gender,"{""Customers[Gender]"": ""Male""}",Multi-group Household Share,0.22172129586121941,double
+gender,"{""Customers[Gender]"": ""Male""}",Orders Containing Products,96481,int
+gender,"{""Customers[Gender]"": ""Male""}",Orders over $200,7076,int
+gender,"{""Customers[Gender]"": ""Male""}",Product Group Revenue Share,1.0,double
+gender,"{""Customers[Gender]"": ""Male""}",Ship Delay over 7 Days Order Share,0.2987842165815031,double
+gender,"{""Customers[Gender]"": ""Male""}",Zero-Value Order Share,0.04645474238451094,double
+gender,"{""Customers[Gender]"": ""Male""}",Holiday-Window Order Share,0.37415656968729594,double
+gender,"{""Customers[Gender]"": ""Male""}",Seasonality Index,11.999999999362439,double
+gender,"{""Customers[Gender]"": ""Male""}",Weekend Order Share,0.22177414971901868,double
+gender,"{""Customers[Gender]"": ""Male""}",Weekend Revenue Share,0.23293577144072639,double
+gender,"{""Customers[Gender]"": ""Male""}",Weekend Shopper Score,0.024011400637018895,double
+gender,"{""Customers[Gender]"": ""Male""}",Weekend Unit Share,0.21719951569095847,double
+gender,"{""Customers[Gender]"": ""Male""}",Active ZIPs,10811,int
+gender,"{""Customers[Gender]"": ""Male""}",Average Neighbourhood Bachelors Share,0.514,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Average Neighbourhood Income,82739.0885,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Census Match Rate,0.9752963504558041,double
+gender,"{""Customers[Gender]"": ""Male""}",Households per 10k Population,3.8206588540584008,double
+gender,"{""Customers[Gender]"": ""Male""}",States Active,64,int
+gender,"{""Customers[Gender]"": ""Male""}",Valid ZIP Rate,0.9993988453685182,double
+gender,"{""Customers[Gender]"": ""Male""}",Declining ZIPs,4278,int
+gender,"{""Customers[Gender]"": ""Male""}",Year 1 Index,1.1754043949806903,double
+gender,"{""Customers[Gender]"": ""Male""}",Year 1/2 Growth,0.7032348077718066,double
+gender,"{""Customers[Gender]"": ""Male""}",Years of Declining Sales,1,int
+gender,"{""Customers[Gender]"": ""Male""}",ZIP Households (Relative Year),,blank
+gender,"{""Customers[Gender]"": ""Male""}",ZIP Slope,1790.5,double
+gender,"{""Customers[Gender]"": ""Male""}",Active Subscribers,2390959,int
+gender,"{""Customers[Gender]"": ""Male""}",Average Monthly Fee,39.2922,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Average Tenure Days,791.1192936310772,double
+gender,"{""Customers[Gender]"": ""Male""}",Early Stop Rate 90 Days,0.10564168951994919,double
+gender,"{""Customers[Gender]"": ""Male""}",Hazard,,blank
+gender,"{""Customers[Gender]"": ""Male""}",Involuntary Stop Share,0.29526879326548816,double
+gender,"{""Customers[Gender]"": ""Male""}",Migration Stop Share,0.0057928874637851145,double
+gender,"{""Customers[Gender]"": ""Male""}",Retention 365 Days,0.7125717564569695,double
+gender,"{""Customers[Gender]"": ""Male""}",Stop Rate,0.5282276069522014,double
+gender,"{""Customers[Gender]"": ""Male""}",Stopped Subscribers,2677076,int
+gender,"{""Customers[Gender]"": ""Male""}",Stops at Tenure,,blank
+gender,"{""Customers[Gender]"": ""Male""}",Subscribers,5068035,int
+gender,"{""Customers[Gender]"": ""Male""}",Subscribers at Risk,,blank
+gender,"{""Customers[Gender]"": ""Male""}",Survival,,blank
+gender,"{""Customers[Gender]"": ""Male""}",Voluntary Stop Share,0.6989383192707267,double
+gender,"{""Customers[Gender]"": ""Male""}",Households Before Cutoff,72599,int
+gender,"{""Customers[Gender]"": ""Male""}",Invalid Tenure Subscribers,1,int
+gender,"{""Customers[Gender]"": ""Male""}",Invalid ZIP Orders,58,int
+gender,"{""Customers[Gender]"": ""Male""}",Leakage Gap Households,1166,int
+gender,"{""Customers[Gender]"": ""Male""}",Leakage Gap Share,0.01606082728412237,double
+gender,"{""Customers[Gender]"": ""Male""}",Negative Ship Delay Lines,21,int
+gender,"{""Customers[Gender]"": ""Male""}",Order-Line Reconciliation Difference,0,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Orders Before Cutoff,88684,int
+gender,"{""Customers[Gender]"": ""Male""}",Subscribers Outside Survival Scope,2124152,int
+gender,"{""Customers[Gender]"": ""Male""}",Unknown-Customer Orders,,blank
+gender,"{""Customers[Gender]"": ""Male""}",AOV 95% CI Lower,76.7332,decimal
+gender,"{""Customers[Gender]"": ""Male""}",AOV 95% CI Upper,79.3326,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Median Household Revenue,28.75,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Median Order Value,25.95,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Order Value Std Dev,205.9687,decimal
+gender,"{""Customers[Gender]"": ""Male""}",P90 Household Revenue,195,decimal
+gender,"{""Customers[Gender]"": ""Male""}",Top 20% Household Revenue Share,0.7612050360849845,double
+gender,"{""Customers[Gender]"": ""Male""}",Colour Decline,#EB9700,text
+gender,"{""Customers[Gender]"": ""Male""}",Colour Growth,#007C92,text
+gender,"{""Customers[Gender]"": ""Male""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text

@@ -1,0 +1,649 @@
+grain,key,measure,value,value_type
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Customers,12437,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",First Order Date,2009-10-07T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Households,10237,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Last Data Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Last Order Date,2016-09-19T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Line Revenue,471008.74,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Order Lines,17878,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Orders,12739,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Revenue,471008.74,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Units,140697,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Headline Acquisition,"6,838 new households, first order $49.16 on average; 10.3% ordered again within 12 months.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Headline Executive,"$471,009 from 10,237 households; 9.3% ordered more than once; revenue up 8.7% like-for-like.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Order Value,36.9738,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Unit Price,3.3477,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Orders PY,11947,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Orders YoY %,0.06629279316983343,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Revenue PY,433363.85,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Revenue Rolling 12M,37644.89,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Revenue YoY %,0.08686670565622859,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Revenue YTD,30981.31,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Units per Order,11.044587487243897,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Active Households 12M,853,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Recency Days,1526.5153405090032,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Customers per Household,1.2149067109504739,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Female Share,0.33987295971697357,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Male Share,0.5290664951354829,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Multi-member Household Share,0.4667383022369835,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",New Households,6838,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Orders per Household,1.2149067109504739,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Repeat Household Rate,0.09280062518315912,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Repeat Households,950,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Repeat Within 12M Rate,0.10327720986169574,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Returning Households,3399,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Revenue per Household,41.4792,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Unknown Gender Share,0.13106054514754362,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Channel Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Discounted Order Share,0.24837114373184707,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",First-Order AOV,49.1632,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",First-Order Revenue,336178.26,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Free-Shipping Order Share,0.009576889865766543,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Households with First-Day Ties,79,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Payment Mix %,0.06601099578719369,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Ship Delay Days,8.417831972256405,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Distinct Products per Order,1.3877855404662847,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Lines per Order,1.4034068608211006,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Max Ship Delay Days,625,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Multi-group Household Share,0.1467226726580053,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Orders Containing Products,12739,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Orders over $200,303,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Product Group Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Ship Delay over 7 Days Order Share,0.3114059188319334,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Zero-Value Order Share,0.4082738048512442,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Holiday-Window Order Share,0.38943402150875267,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Seasonality Index,12.000000010190893,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Weekend Order Share,0.28588485009286285,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Weekend Revenue Share,0.267744458414933,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Weekend Shopper Score,0.04386099210247592,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Weekend Unit Share,0.23055531415660033,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Active ZIPs,3921,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Neighbourhood Bachelors Share,0.4973,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Neighbourhood Income,82562.6109,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Census Match Rate,0.9724006661908161,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Households per 10k Population,1.1175580790314492,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",States Active,60,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Valid ZIP Rate,0.9897951173561504,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Declining ZIPs,796,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Year 1 Index,0.5678014454165082,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Year 1/2 Growth,0.6796812749003984,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Years of Declining Sales,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",ZIP Households (Relative Year),,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",ZIP Slope,-300.10714285714283,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Active Subscribers,2390959,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Monthly Fee,39.2922,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Average Tenure Days,791.1192936310772,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Early Stop Rate 90 Days,0.10564168951994919,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Hazard,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Involuntary Stop Share,0.29526879326548816,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Migration Stop Share,0.0057928874637851145,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Retention 365 Days,0.7125717564569695,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Stop Rate,0.5282276069522014,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Stopped Subscribers,2677076,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Stops at Tenure,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Subscribers,5068035,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Subscribers at Risk,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Survival,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Voluntary Stop Share,0.6989383192707267,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Households Before Cutoff,9941,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Invalid Tenure Subscribers,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Invalid ZIP Orders,130,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Leakage Gap Households,20,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Leakage Gap Share,0.0020118700331958556,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Negative Ship Delay Lines,2,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Order-Line Reconciliation Difference,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Orders Before Cutoff,12307,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Subscribers Outside Survival Scope,2124152,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Unknown-Customer Orders,302,int
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",AOV 95% CI Lower,34.0601,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",AOV 95% CI Upper,39.8875,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Median Household Revenue,15,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Median Order Value,14.95,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Order Value Std Dev,167.7926,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",P90 Household Revenue,59.9,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Top 20% Household Revenue Share,0.7977049619212826,double
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Colour Decline,#EB9700,text
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Colour Growth,#007C92,text
+payment_method,"{""Orders[PaymentMethod]"": ""Debit card""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Customers,75289,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",First Order Date,2009-10-04T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Households,66120,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Last Data Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Last Order Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Line Revenue,5013438.13,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Order Lines,113043,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Orders,77017,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Revenue,5013438.13,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Units,122858,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Headline Acquisition,"64,067 new households, first order $63.17 on average; 9.0% ordered again within 12 months.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Headline Executive,"$5,013,438 from 66,120 households; 10.1% ordered more than once; revenue up 25.4% like-for-like.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Order Value,65.0952,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Unit Price,40.8068,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Orders PY,65502,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Orders YoY %,0.17579615889591158,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Revenue PY,3998831.08,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Revenue Rolling 12M,1014607.05,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Revenue YoY %,0.25372590882233514,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Revenue YTD,609785.46,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Units per Order,1.5952062531648856,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Active Households 12M,10982,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Recency Days,975.7567123737581,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Customers per Household,1.1386721113127647,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Female Share,0.4251218637516769,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Male Share,0.4957563521895629,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Multi-member Household Share,0.16526013309134907,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",New Households,64067,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Orders per Household,1.1386721113127647,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Repeat Household Rate,0.10105868118572293,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Repeat Households,6682,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Repeat Within 12M Rate,0.09009841770431189,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Returning Households,2053,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Revenue per Household,73.6813,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Unknown Gender Share,0.07912178405876025,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Channel Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Discounted Order Share,0.4265551761299453,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",First-Order AOV,63.1672,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",First-Order Revenue,4046931.97,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Free-Shipping Order Share,0.014788942700962125,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Households with First-Day Ties,537,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Payment Mix %,0.3990869662094589,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Ship Delay Days,7.775580973611811,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Distinct Products per Order,1.4338522663827467,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Lines per Order,1.4677668566680084,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Max Ship Delay Days,625,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Multi-group Household Share,0.2104658197217181,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Orders Containing Products,77017,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Orders over $200,4252,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Product Group Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Ship Delay over 7 Days Order Share,0.2975836503629069,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Zero-Value Order Share,0.0009348585377254372,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Holiday-Window Order Share,0.3786047236324448,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Seasonality Index,12.000000000957426,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Weekend Order Share,0.21230749236467605,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Weekend Revenue Share,0.22504669664687774,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Weekend Shopper Score,0.020850858335863854,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Weekend Unit Share,0.21035395706895849,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Active ZIPs,10235,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Neighbourhood Bachelors Share,0.5122,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Neighbourhood Income,81303.9938,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Census Match Rate,0.9800029115549027,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Households per 10k Population,3.282083468592554,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",States Active,81,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Valid ZIP Rate,0.9810950829037745,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Declining ZIPs,3919,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Year 1 Index,1.1718263893125116,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Year 1/2 Growth,0.711360248849718,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Years of Declining Sales,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",ZIP Households (Relative Year),,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",ZIP Slope,1564.4285714285713,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Active Subscribers,2390959,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Monthly Fee,39.2922,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Average Tenure Days,791.1192936310772,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Early Stop Rate 90 Days,0.10564168951994919,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Hazard,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Involuntary Stop Share,0.29526879326548816,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Migration Stop Share,0.0057928874637851145,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Retention 365 Days,0.7125717564569695,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Stop Rate,0.5282276069522014,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Stopped Subscribers,2677076,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Stops at Tenure,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Subscribers,5068035,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Subscribers at Risk,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Survival,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Voluntary Stop Share,0.6989383192707267,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Households Before Cutoff,60895,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Invalid Tenure Subscribers,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Invalid ZIP Orders,1456,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Leakage Gap Households,615,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Leakage Gap Share,0.010099351342474751,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Negative Ship Delay Lines,14,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Order-Line Reconciliation Difference,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Orders Before Cutoff,70686,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Subscribers Outside Survival Scope,2124152,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Unknown-Customer Orders,1728,int
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",AOV 95% CI Lower,64.0241,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",AOV 95% CI Upper,66.1663,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Median Household Revenue,26.95,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Median Order Value,25.95,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Order Value Std Dev,151.6621,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",P90 Household Revenue,175.5,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Top 20% Household Revenue Share,0.7195563834135614,double
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Colour Decline,#EB9700,text
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Colour Growth,#007C92,text
+payment_method,"{""Orders[PaymentMethod]"": ""Visa""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Customers,46583,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",First Order Date,2009-10-04T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Households,41308,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Last Data Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Last Order Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Line Revenue,3302579.39,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Order Lines,71006,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Orders,47318,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Revenue,3302579.39,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Units,78399,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Headline Acquisition,"39,252 new households, first order $67.90 on average; 9.3% ordered again within 12 months.",text
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Headline Executive,"$3,302,579 from 41,308 households; 9.4% ordered more than once; revenue up 27.2% like-for-like.",text
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Order Value,69.7954,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Unit Price,42.1253,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Orders PY,39432,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Orders YoY %,0.19998985595455468,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Revenue PY,2596525.75,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Revenue Rolling 12M,706053.64,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Revenue YoY %,0.27192244867974064,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Revenue YTD,435968.08,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Units per Order,1.6568536286402638,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Active Households 12M,7556,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Recency Days,900.7476161385429,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Customers per Household,1.1276992350150092,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Female Share,0.4173410900972458,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Male Share,0.5025223794087972,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Multi-member Household Share,0.17538975501113585,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",New Households,39252,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Orders per Household,1.1276992350150092,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Repeat Household Rate,0.09363803621574514,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Repeat Households,3868,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Repeat Within 12M Rate,0.09254289418930736,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Returning Households,2056,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Revenue per Household,78.7221,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Unknown Gender Share,0.08013653049395703,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Channel Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Discounted Order Share,0.4247220930724037,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",First-Order AOV,67.9018,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",First-Order Revenue,2665281.38,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Free-Shipping Order Share,0.018365104188680842,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Households with First-Day Ties,325,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Payment Mix %,0.24519258172999694,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Ship Delay Days,7.527223051573107,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Distinct Products per Order,1.463861532609155,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Lines per Order,1.5006128745931782,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Max Ship Delay Days,417,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Multi-group Household Share,0.21707659533262322,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Orders Containing Products,47318,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Orders over $200,2990,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Product Group Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Ship Delay over 7 Days Order Share,0.28680417600067626,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Zero-Value Order Share,0.0006551418065006974,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Holiday-Window Order Share,0.37051439198613634,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Seasonality Index,11.99999999854659,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Weekend Order Share,0.2113265802440417,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Weekend Revenue Share,0.2233741033550143,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Weekend Shopper Score,0.02162104688281063,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Weekend Unit Share,0.2190810465858328,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Active ZIPs,8059,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Neighbourhood Bachelors Share,0.5095,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Neighbourhood Income,82396.1358,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Census Match Rate,0.9800371898176844,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Households per 10k Population,2.4411954496334407,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",States Active,73,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Valid ZIP Rate,0.9887780548628429,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Declining ZIPs,3014,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Year 1 Index,1.3139789222509446,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Year 1/2 Growth,0.7149484048092398,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Years of Declining Sales,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",ZIP Households (Relative Year),,blank
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",ZIP Slope,1257.2142857142858,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Active Subscribers,2390959,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Monthly Fee,39.2922,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Average Tenure Days,791.1192936310772,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Early Stop Rate 90 Days,0.10564168951994919,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Hazard,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Involuntary Stop Share,0.29526879326548816,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Migration Stop Share,0.0057928874637851145,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Retention 365 Days,0.7125717564569695,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Stop Rate,0.5282276069522014,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Stopped Subscribers,2677076,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Stops at Tenure,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Subscribers,5068035,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Subscribers at Risk,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Survival,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Voluntary Stop Share,0.6989383192707267,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Households Before Cutoff,37649,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Invalid Tenure Subscribers,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Invalid ZIP Orders,531,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Leakage Gap Households,435,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Leakage Gap Share,0.011554091742144546,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Negative Ship Delay Lines,10,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Order-Line Reconciliation Difference,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Orders Before Cutoff,42949,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Subscribers Outside Survival Scope,2124152,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Unknown-Customer Orders,735,int
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",AOV 95% CI Lower,68.3297,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",AOV 95% CI Upper,71.2611,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Median Household Revenue,26.95,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Median Order Value,25.95,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Order Value Std Dev,162.6734,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",P90 Household Revenue,179.9,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Top 20% Household Revenue Share,0.7291985188413386,double
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Colour Decline,#EB9700,text
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Colour Growth,#007C92,text
+payment_method,"{""Orders[PaymentMethod]"": ""MasterCard""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Customers,46790,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",First Order Date,2009-10-04T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Households,40304,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Last Data Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Last Order Date,2016-09-19T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Line Revenue,4656038.04,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Order Lines,73059,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Orders,47382,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Revenue,4656038.04,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Units,81746,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Headline Acquisition,"38,721 new households, first order $95.84 on average; 10.1% ordered again within 12 months.",text
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Headline Executive,"$4,656,038 from 40,304 households; 11.3% ordered more than once; revenue up 28.3% like-for-like.",text
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Order Value,98.266,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Unit Price,56.9574,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Orders PY,39807,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Orders YoY %,0.19029316451880324,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Revenue PY,3629398.3,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Revenue Rolling 12M,1026639.74,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Revenue YoY %,0.2828677524866863,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Revenue YTD,644156.47,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Units per Order,1.7252543159849731,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Active Households 12M,7304,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Recency Days,958.6883550576322,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Customers per Household,1.160926955140929,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Female Share,0.3732635178456935,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Male Share,0.538298781790981,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Multi-member Household Share,0.18340611353711792,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",New Households,38721,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Orders per Household,1.160926955140929,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Repeat Household Rate,0.11343787217149663,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Repeat Households,4572,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Repeat Within 12M Rate,0.10133744855967078,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Returning Households,1583,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Revenue per Household,113.7908,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Unknown Gender Share,0.0884377003633255,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Channel Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Discounted Order Share,0.47724874424887087,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",First-Order AOV,95.8386,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",First-Order Revenue,3710965.26,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Free-Shipping Order Share,0.018635768857371997,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Households with First-Day Ties,403,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Payment Mix %,0.24552421715902437,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Ship Delay Days,7.82341669061991,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Distinct Products per Order,1.4879912202946266,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Lines per Order,1.5419146511333417,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Max Ship Delay Days,576,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Multi-group Household Share,0.21940750297737197,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Orders Containing Products,47382,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Orders over $200,4649,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Product Group Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Ship Delay over 7 Days Order Share,0.3024566290996581,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Zero-Value Order Share,0.0008442024397450509,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Holiday-Window Order Share,0.3782026930057828,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Seasonality Index,12.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Weekend Order Share,0.21484094461577458,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Weekend Revenue Share,0.21525263784142107,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Weekend Shopper Score,0.019809913612327677,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Weekend Unit Share,0.20882295338817078,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Active ZIPs,6751,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Neighbourhood Bachelors Share,0.5504,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Neighbourhood Income,88410.7637,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Census Match Rate,0.9765932546015533,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Households per 10k Population,2.8092634489162887,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",States Active,78,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Valid ZIP Rate,0.9918323413954666,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Declining ZIPs,2369,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Year 1 Index,1.2630980343676597,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Year 1/2 Growth,0.7732570459843187,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Years of Declining Sales,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",ZIP Households (Relative Year),,blank
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",ZIP Slope,1006.6785714285714,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Active Subscribers,2390959,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Monthly Fee,39.2922,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Average Tenure Days,791.1192936310772,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Early Stop Rate 90 Days,0.10564168951994919,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Hazard,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Involuntary Stop Share,0.29526879326548816,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Migration Stop Share,0.0057928874637851145,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Retention 365 Days,0.7125717564569695,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Stop Rate,0.5282276069522014,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Stopped Subscribers,2677076,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Stops at Tenure,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Subscribers,5068035,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Subscribers at Risk,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Survival,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Voluntary Stop Share,0.6989383192707267,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Households Before Cutoff,37132,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Invalid Tenure Subscribers,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Invalid ZIP Orders,387,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Leakage Gap Households,505,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Leakage Gap Share,0.013600129268555423,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Negative Ship Delay Lines,12,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Order-Line Reconciliation Difference,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Orders Before Cutoff,43422,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Subscribers Outside Survival Scope,2124152,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Unknown-Customer Orders,592,int
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",AOV 95% CI Lower,96.0085,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",AOV 95% CI Upper,100.5235,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Median Household Revenue,31.15,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Median Order Value,29.39,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Order Value Std Dev,250.7197,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",P90 Household Revenue,296.457,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Top 20% Household Revenue Share,0.7643541338777625,double
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Colour Decline,#EB9700,text
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Colour Growth,#007C92,text
+payment_method,"{""Orders[PaymentMethod]"": ""American Express""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Customers,8157,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",First Order Date,2009-10-04T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Households,7635,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Last Data Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Last Order Date,2016-09-19T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Line Revenue,264647.83,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Order Lines,10641,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Orders,8214,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Revenue,264647.83,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Units,11293,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Headline Acquisition,"7,202 new households, first order $30.60 on average; 6.7% ordered again within 12 months.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Headline Executive,"$264,648 from 7,635 households; 5.1% ordered more than once; revenue up 23.4% like-for-like.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Order Value,32.2191,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Unit Price,23.4347,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Orders PY,7519,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Orders YoY %,0.0924325043223833,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Revenue PY,214476.46,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Revenue Rolling 12M,50171.37,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Revenue YoY %,0.23392483259001945,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Revenue YTD,33159.78,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Units per Order,1.3748478207937667,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Active Households 12M,1077,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Recency Days,718.6097060833903,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Customers per Household,1.068369351669941,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Female Share,0.44182910383719504,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Male Share,0.4707613093048915,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Multi-member Household Share,0.14878847413228552,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",New Households,7202,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Orders per Household,1.068369351669941,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Repeat Household Rate,0.050818598559266535,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Repeat Households,388,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Repeat Within 12M Rate,0.0671372784620006,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Returning Households,433,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Revenue per Household,34.178,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Unknown Gender Share,0.08740958685791345,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Channel Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Discounted Order Share,0.2202337472607743,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",First-Order AOV,30.6003,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",First-Order Revenue,220383.02,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Free-Shipping Order Share,0.013148283418553688,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Households with First-Day Ties,31,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Payment Mix %,0.04256333459423887,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Ship Delay Days,10.07292547692886,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Distinct Products per Order,1.2764791818845873,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Lines per Order,1.2954711468224982,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Max Ship Delay Days,188,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Multi-group Household Share,0.1278323510150622,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Orders Containing Products,8214,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Orders over $200,199,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Product Group Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Ship Delay over 7 Days Order Share,0.36510835159483807,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Zero-Value Order Share,0.4243973703433163,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Holiday-Window Order Share,0.28061845629413196,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Seasonality Index,12.00000001813731,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Weekend Order Share,0.2201776649746193,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Weekend Revenue Share,0.24561591908764185,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Weekend Shopper Score,0.024833202817306874,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Weekend Unit Share,0.21268608414239482,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Active ZIPs,3177,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Neighbourhood Bachelors Share,0.4997,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Neighbourhood Income,82527.084,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Census Match Rate,0.9918062859239329,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Households per 10k Population,0.9360635263833889,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",States Active,55,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Valid ZIP Rate,0.9954954954954955,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Declining ZIPs,1740,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Year 1 Index,0.9972222222222222,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Year 1/2 Growth,0.2626829268292683,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Years of Declining Sales,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",ZIP Households (Relative Year),,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",ZIP Slope,372.39285714285717,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Active Subscribers,2390959,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Monthly Fee,39.2922,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Average Tenure Days,791.1192936310772,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Early Stop Rate 90 Days,0.10564168951994919,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Hazard,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Involuntary Stop Share,0.29526879326548816,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Migration Stop Share,0.0057928874637851145,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Retention 365 Days,0.7125717564569695,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Stop Rate,0.5282276069522014,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Stopped Subscribers,2677076,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Stops at Tenure,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Subscribers,5068035,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Subscribers at Risk,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Survival,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Voluntary Stop Share,0.6989383192707267,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Households Before Cutoff,7315,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Invalid Tenure Subscribers,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Invalid ZIP Orders,37,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Leakage Gap Households,32,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Leakage Gap Share,0.004374572795625427,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Negative Ship Delay Lines,6,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Order-Line Reconciliation Difference,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Orders Before Cutoff,7837,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Subscribers Outside Survival Scope,2124152,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Unknown-Customer Orders,57,int
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",AOV 95% CI Lower,30.2005,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",AOV 95% CI Upper,34.2377,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Median Household Revenue,10.95,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Median Order Value,12.99,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Order Value Std Dev,93.343,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",P90 Household Revenue,67.398,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Top 20% Household Revenue Share,0.7925991495730601,double
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Colour Decline,#EB9700,text
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Colour Growth,#007C92,text
+payment_method,"{""Orders[PaymentMethod]"": ""Other card""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Customers,303,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",First Order Date,2014-10-28T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Households,298,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Last Data Date,2016-09-20T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Last Order Date,2016-09-02T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Line Revenue,1184.17,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Order Lines,390,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Orders,313,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Revenue,1184.17,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Units,391,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Headline Acquisition,"178 new households, first order $2.10 on average; 6.4% ordered again within 12 months.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Headline Executive,"$1,184 from 298 households; 1.3% ordered more than once; revenue up 21.7% like-for-like.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Order Value,3.7833,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Unit Price,3.0286,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Orders PY,270,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Orders YoY %,0.15925925925925927,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Revenue PY,972.94,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Revenue Rolling 12M,211.23,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Revenue YoY %,0.2171048574423911,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Revenue YTD,104.79,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Units per Order,1.2492012779552715,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Active Households 12M,217,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Recency Days,304.3874538745387,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Customers per Household,1.016778523489933,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Female Share,0.429042904290429,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Male Share,0.46204620462046203,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Multi-member Household Share,0.4395973154362416,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",New Households,178,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Orders per Household,1.016778523489933,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Repeat Household Rate,0.013422818791946308,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Repeat Households,4,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Repeat Within 12M Rate,0.06432748538011696,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Returning Households,120,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Revenue per Household,3.9737,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Unknown Gender Share,0.10891089108910891,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Channel Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Discounted Order Share,0.18849840255591055,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",First-Order AOV,2.1038,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",First-Order Revenue,374.48,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Free-Shipping Order Share,0.012779552715654952,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Households with First-Day Ties,6,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Payment Mix %,0.0016219045200872616,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Ship Delay Days,24.53846153846154,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Distinct Products per Order,1.2428115015974441,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Lines per Order,1.2460063897763578,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Max Ship Delay Days,80,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Multi-group Household Share,0.18791946308724833,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Orders Containing Products,313,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Orders over $200,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Product Group Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Ship Delay over 7 Days Order Share,0.4536741214057508,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Zero-Value Order Share,0.952076677316294,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Holiday-Window Order Share,0.3003194888178914,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Seasonality Index,12.000004053473422,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Weekend Order Share,0.26666666666666666,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Weekend Revenue Share,0.33854936368933514,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Weekend Shopper Score,0.05583584901061633,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Weekend Unit Share,0.23076923076923078,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Active ZIPs,255,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Neighbourhood Bachelors Share,0.5426,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Neighbourhood Income,88058.017,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Census Match Rate,0.9868852459016394,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Households per 10k Population,0.38843415154771455,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",States Active,35,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Valid ZIP Rate,0.9744408945686901,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Declining ZIPs,42,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Year 1 Index,5.605166051660516,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Year 1/2 Growth,4.018518518518518,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Years of Declining Sales,0,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",ZIP Households (Relative Year),,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",ZIP Slope,27.107142857142858,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Active Subscribers,2390959,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Monthly Fee,39.2922,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Average Tenure Days,791.1192936310772,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Early Stop Rate 90 Days,0.10564168951994919,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Hazard,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Involuntary Stop Share,0.29526879326548816,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Migration Stop Share,0.0057928874637851145,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Retention 365 Days,0.7125717564569695,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Stop Rate,0.5282276069522014,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Stopped Subscribers,2677076,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Stops at Tenure,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Subscribers,5068035,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Subscribers at Risk,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Survival,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Voluntary Stop Share,0.6989383192707267,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Households Before Cutoff,271,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Invalid Tenure Subscribers,1,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Invalid ZIP Orders,8,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Leakage Gap Households,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Leakage Gap Share,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Negative Ship Delay Lines,,blank
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Order-Line Reconciliation Difference,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Orders Before Cutoff,285,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Subscribers Outside Survival Scope,2124152,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Unknown-Customer Orders,10,int
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",AOV 95% CI Lower,1.0391,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",AOV 95% CI Upper,6.5275,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Median Household Revenue,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Median Order Value,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Order Value Std Dev,24.7706,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",P90 Household Revenue,0,decimal
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Top 20% Household Revenue Share,1.0,double
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Colour Decline,#007C92,text
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Colour Growth,#007C92,text
+payment_method,"{""Orders[PaymentMethod]"": ""Unknown""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text

@@ -1,0 +1,8 @@
+relative_year,calendar_year,python,power_bi,match,sort
+Year 1,2015,27288,27288,True,1
+Year 2,2014,39793,39793,True,2
+Year 3,2013,26085,26085,True,3
+Year 4,2012,18682,18682,True,4
+Year 5,2011,24326,24326,True,5
+Year 6,2010,17082,17082,True,6
+Year 7+,<= 2009,7077,7077,True,7

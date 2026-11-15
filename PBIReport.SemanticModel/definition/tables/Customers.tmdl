@@ -1,0 +1,43 @@
+/// One row per customer (189,559) plus an Unknown member (CustomerId 0) for orders without a customer record. Each customer has exactly one order; repeat behaviour is analysed at household level. FirstName is not loaded (personal data).
+table Customers
+	lineageTag: 6334b70e-5924-47a8-9ee2-8c09f7226e67
+
+	column CustomerId
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 17650f26-c9fa-4f49-8516-265f06fa9bbf
+		summarizeBy: none
+		sourceColumn: CustomerId
+
+	column HouseholdId
+		dataType: int64
+		isHidden
+		lineageTag: 2a093b28-8af1-4f92-82ea-533dc14d4384
+		summarizeBy: none
+		sourceColumn: HouseholdId
+
+	/// Male, Female or Unknown (blank in source).
+	column Gender
+		dataType: string
+		lineageTag: 1fc1c80a-c81b-4a0b-84eb-df4a17ccf2d3
+		sourceColumn: Gender
+
+	/// No only for the Unknown member (CustomerId 0).
+	column IsKnownCustomer
+		dataType: string
+		lineageTag: 140b4cfe-0347-43db-b767-fb6b7c5c952d
+		sourceColumn: IsKnownCustomer
+
+	partition Customers = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("Customers", {"CustomerId", "HouseholdId", "Gender"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"CustomerId", Int64.Type}, {"HouseholdId", Int64.Type}, {"Gender", type text}}, "en-US"),
+				    Gender = Table.TransformColumns(Typed, {{"Gender", each if _ = "M" then "Male" else if _ = "F" then "Female" else "Unknown", type text}}),
+				    Unknown = Table.InsertRows(Gender, 0, {[CustomerId = 0, HouseholdId = 0, Gender = "Unknown"]}),
+				    Known = Table.AddColumn(Unknown, "IsKnownCustomer", each if [CustomerId] = 0 then "No" else "Yes", type text)
+				in
+				    Known
+

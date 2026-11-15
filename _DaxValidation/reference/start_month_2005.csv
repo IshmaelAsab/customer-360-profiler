@@ -1,0 +1,217 @@
+grain,key,measure,value,value_type
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Active Subscribers,57441,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Average Monthly Fee,39.3789,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Average Tenure Days,505.3544998519917,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Early Stop Rate 90 Days,0.09066107702031313,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Involuntary Stop Share,0.3125740170535291,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Migration Stop Share,0.006853979156797726,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Retention 365 Days,0.7658028849615582,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Stop Rate,0.5404462649908395,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Stopped Subscribers,67552,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Subscribers,124993,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Voluntary Stop Share,0.6805720037896731,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-01""}",Headline Subscribers,"57,441 active subscribers; 76.6% of new starts survive their first year; 68% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Active Subscribers,42689,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Average Monthly Fee,39.6125,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Average Tenure Days,465.6290319230689,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Early Stop Rate 90 Days,0.11379732901323032,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Involuntary Stop Share,0.39041134222553864,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Migration Stop Share,0.00574573267419084,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Retention 365 Days,0.7029825326603938,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Stop Rate,0.5566805823831183,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Stopped Subscribers,53605,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Subscribers,96294,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Voluntary Stop Share,0.6038429251002705,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-02""}",Headline Subscribers,"42,689 active subscribers; 70.3% of new starts survive their first year; 60% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Active Subscribers,49505,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Average Monthly Fee,39.7647,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Average Tenure Days,460.8942397344572,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Early Stop Rate 90 Days,0.1028512288815127,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Involuntary Stop Share,0.3610057665333264,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Migration Stop Share,0.0063379915839783885,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Retention 365 Days,0.7229329056800803,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Stop Rate,0.5384235259016149,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Stopped Subscribers,57747,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Subscribers,107252,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Voluntary Stop Share,0.6326562418826952,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-03""}",Headline Subscribers,"49,505 active subscribers; 72.3% of new starts survive their first year; 63% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Active Subscribers,44566,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Average Monthly Fee,40.2215,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Average Tenure Days,440.2673024861022,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Early Stop Rate 90 Days,0.10760710078736903,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Involuntary Stop Share,0.369531908373554,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Migration Stop Share,0.006186317321688501,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Retention 365 Days,0.7127962966789981,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Stop Rate,0.5395027795573374,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Stopped Subscribers,52212,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Subscribers,96778,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Voluntary Stop Share,0.6242817743047575,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-04""}",Headline Subscribers,"44,566 active subscribers; 71.3% of new starts survive their first year; 62% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Active Subscribers,46036,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Average Monthly Fee,40.2423,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Average Tenure Days,425.3157265799432,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Early Stop Rate 90 Days,0.11330307445570709,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Involuntary Stop Share,0.36869720235804143,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Migration Stop Share,0.005834329355995381,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Retention 365 Days,0.7094413987568001,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Stop Rate,0.5174372896990534,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Stopped Subscribers,49363,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Subscribers,95399,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Voluntary Stop Share,0.6254684682859631,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-05""}",Headline Subscribers,"46,036 active subscribers; 70.9% of new starts survive their first year; 63% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Active Subscribers,55499,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Average Monthly Fee,40.2438,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Average Tenure Days,420.77418510031333,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Early Stop Rate 90 Days,0.09968666697844082,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Involuntary Stop Share,0.35531741092267,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Migration Stop Share,0.005581920024894975,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Retention 365 Days,0.7312537997474629,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Stop Rate,0.4809053921339382,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Stopped Subscribers,51416,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Subscribers,106915,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Voluntary Stop Share,0.639100669052435,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-06""}",Headline Subscribers,"55,499 active subscribers; 73.1% of new starts survive their first year; 64% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Active Subscribers,53090,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Average Monthly Fee,39.5399,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Average Tenure Days,404.88022192877395,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Early Stop Rate 90 Days,0.10107586319851775,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Involuntary Stop Share,0.37839413439763225,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Migration Stop Share,0.0055158187403305005,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Retention 365 Days,0.72862860711032,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Stop Rate,0.45654065452609816,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Stopped Subscribers,44599,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Subscribers,97689,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Voluntary Stop Share,0.6160900468620373,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-07""}",Headline Subscribers,"53,090 active subscribers; 72.9% of new starts survive their first year; 62% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Active Subscribers,68605,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Average Monthly Fee,38.4513,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Average Tenure Days,398.2380503119078,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Early Stop Rate 90 Days,0.08055923808284467,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Involuntary Stop Share,0.3183741812026202,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Migration Stop Share,0.005832781335099728,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Retention 365 Days,0.7552072743243369,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Stop Rate,0.44202256146657665,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Stopped Subscribers,54348,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Subscribers,122953,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Voluntary Stop Share,0.6757930374622801,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-08""}",Headline Subscribers,"68,605 active subscribers; 75.5% of new starts survive their first year; 68% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Active Subscribers,71709,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Average Monthly Fee,38.1054,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Average Tenure Days,379.8920127384437,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Early Stop Rate 90 Days,0.080853733071702,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Involuntary Stop Share,0.34751799996200533,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Migration Stop Share,0.005471228556773495,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Retention 365 Days,0.7478608421526683,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Stop Rate,0.42332003731463314,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Stopped Subscribers,52639,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Subscribers,124348,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Voluntary Stop Share,0.6470107714812211,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-09""}",Headline Subscribers,"71,709 active subscribers; 74.8% of new starts survive their first year; 65% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Active Subscribers,63202,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Average Monthly Fee,38.3003,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Average Tenure Days,355.2587361276713,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Early Stop Rate 90 Days,0.09177290653948454,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Involuntary Stop Share,0.38103342934450557,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Migration Stop Share,0.006022518984027232,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Retention 365 Days,0.7300009171787564,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Stop Rate,0.42032468128038153,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Stopped Subscribers,45828,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Subscribers,109030,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Voluntary Stop Share,0.6129440516714673,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-10""}",Headline Subscribers,"63,202 active subscribers; 73.0% of new starts survive their first year; 61% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Active Subscribers,57740,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Average Monthly Fee,37.6157,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Average Tenure Days,340.21468603333017,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Early Stop Rate 90 Days,0.08781743635381241,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Involuntary Stop Share,0.3688231602499386,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Migration Stop Share,0.006603181532920407,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Retention 365 Days,0.7402663445952383,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Stop Rate,0.38827617624935107,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Stopped Subscribers,36649,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Subscribers,94389,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Voluntary Stop Share,0.624573658217141,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-11""}",Headline Subscribers,"57,740 active subscribers; 74.0% of new starts survive their first year; 62% of stops are voluntary.",text
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Active Subscribers,80565,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Average Monthly Fee,36.828,decimal
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Average Tenure Days,321.15852165200937,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Early Stop Rate 90 Days,0.0817098964711121,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Hazard,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Involuntary Stop Share,0.46020875904346387,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Migration Stop Share,0.0062959076600209865,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Retention 365 Days,0.7439806854535019,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Stop Rate,0.310107125424948,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Stopped Subscribers,36214,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Stops at Tenure,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Subscribers,116779,int
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Subscribers at Risk,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Survival,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Voluntary Stop Share,0.5334953332965151,double
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Subscribers Outside Survival Scope,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Invalid Tenure Subscribers,,blank
+start_month_2005,"{""Calendar[YearMonth]"": ""2005-12""}",Headline Subscribers,"80,565 active subscribers; 74.4% of new starts survive their first year; 53% of stops are voluntary.",text

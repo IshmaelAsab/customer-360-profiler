@@ -1,0 +1,487 @@
+grain,key,measure,value,value_type
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Customers,190,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",First Order Date,2009-10-07T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Households,178,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Last Order Date,2016-09-18T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Line Revenue,312804.47,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Order Lines,5398,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Orders,3614,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Revenue,312804.47,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Units,15510,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Average Order Value,86.5535,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Average Unit Price,20.1679,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Orders PY,2872,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Orders YoY %,0.25835654596100277,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Revenue PY,226539.12,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Revenue Rolling 12M,86265.35,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Revenue YoY %,0.38079670301535556,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Revenue YTD,60911.18,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Units per Order,4.291643608190371,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Active Households 12M,150,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Average Recency Days,304.60693641618496,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Customers per Household,1.0674157303370786,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Female Share,0.4052631578947368,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Male Share,0.4473684210526316,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Multi-member Household Share,0.06179775280898876,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",New Households,178,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Orders per Household,1.0674157303370786,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Repeat Household Rate,0.06179775280898876,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Repeat Households,11,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Repeat Within 12M Rate,0.06432748538011696,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Returning Households,0,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Revenue per Household,3.0775,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Unknown Gender Share,0.14736842105263157,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Channel Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Discounted Order Share,0.20392916436081904,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",First-Order AOV,2.1038,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",First-Order Revenue,374.48,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Free-Shipping Order Share,0.00691754288876591,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Households with First-Day Ties,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Payment Mix %,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Average Ship Delay Days,8.554094108929233,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Distinct Products per Order,1.4637520752628665,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Lines per Order,1.4936358605423354,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Max Ship Delay Days,158,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Multi-group Household Share,0.15730337078651685,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Orders Containing Products,3614,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Orders over $200,270,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Product Group Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Ship Delay over 7 Days Order Share,0.2628666297731046,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Zero-Value Order Share,0.10459324847814057,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Holiday-Window Order Share,0.3790813503043719,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Seasonality Index,11.99999998465495,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Weekend Order Share,0.22867737948084055,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Weekend Revenue Share,0.2263373026606685,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Weekend Shopper Score,0.030021556613047028,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Weekend Unit Share,0.2571307300509338,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Active ZIPs,779,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Average Neighbourhood Bachelors Share,0.5379,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Average Neighbourhood Income,84484.4576,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Census Match Rate,0.9335038363171355,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Households per 10k Population,0.08822694667057773,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",States Active,79,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Valid ZIP Rate,0.32457111234089653,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Households Before Cutoff,173,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Invalid Tenure Subscribers,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Invalid ZIP Orders,2441,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Leakage Gap Households,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Leakage Gap Share,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Negative Ship Delay Lines,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Order-Line Reconciliation Difference,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Orders Before Cutoff,3142,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Subscribers Outside Survival Scope,2124152,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Unknown-Customer Orders,3424,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",AOV 95% CI Lower,77.9991,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",AOV 95% CI Upper,95.1079,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Median Household Revenue,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Median Order Value,25.95,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Order Value Std Dev,262.3775,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",P90 Household Revenue,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Unknown""}",Top 20% Household Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Customers,10149,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",First Order Date,2009-10-07T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Households,6838,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Last Order Date,2016-09-17T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Line Revenue,502785.31,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Order Lines,15484,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Orders,10149,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Revenue,502785.31,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Units,128141,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Average Order Value,49.5404,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Average Unit Price,3.9237,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Orders PY,9616,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Orders YoY %,0.05542845257903494,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Revenue PY,470313.73,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Revenue Rolling 12M,32471.58,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Revenue YoY %,0.06904238156092105,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Revenue YTD,23814.31,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Units per Order,12.625973002266234,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Active Households 12M,462,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Average Recency Days,1622.0999851212616,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Customers per Household,1.4842059081602808,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Female Share,0.3085033008178146,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Male Share,0.546950438466844,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Multi-member Household Share,0.20166715413863703,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",New Households,6838,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Orders per Household,1.4842059081602808,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Repeat Household Rate,0.20166715413863703,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Repeat Households,1379,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Repeat Within 12M Rate,0.10327720986169574,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Returning Households,0,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Revenue per Household,73.5281,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Unknown Gender Share,0.1445462607153414,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Channel Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Discounted Order Share,0.21342004138338752,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",First-Order AOV,49.1632,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",First-Order Revenue,336178.26,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Free-Shipping Order Share,0.0052221893782638685,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Households with First-Day Ties,28,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Payment Mix %,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Average Ship Delay Days,9.140855076207698,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Distinct Products per Order,1.502611094689132,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Lines per Order,1.5256675534535422,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Max Ship Delay Days,625,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Multi-group Household Share,0.2544603685288096,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Orders Containing Products,10149,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Orders over $200,341,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Product Group Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Ship Delay over 7 Days Order Share,0.3783624002364765,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Zero-Value Order Share,0.1670115282293822,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Holiday-Window Order Share,0.37481525273425953,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Seasonality Index,12.000000009546818,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Weekend Order Share,0.27489945587887393,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Weekend Revenue Share,0.2692193015742644,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Weekend Shopper Score,0.037977585166261,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Weekend Unit Share,0.21378371016071915,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Active ZIPs,3125,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Average Neighbourhood Bachelors Share,0.4846,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Average Neighbourhood Income,80945.7675,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Census Match Rate,0.9713215728786834,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Households per 10k Population,0.9242387715433588,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",States Active,53,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Valid ZIP Rate,0.9998029362498768,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Households Before Cutoff,6721,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Invalid Tenure Subscribers,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Invalid ZIP Orders,2,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Leakage Gap Households,80,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Leakage Gap Share,0.01190299062639488,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Negative Ship Delay Lines,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Order-Line Reconciliation Difference,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Orders Before Cutoff,9853,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Subscribers Outside Survival Scope,2124152,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Unknown-Customer Orders,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",AOV 95% CI Lower,46.3029,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",AOV 95% CI Upper,52.7779,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Median Household Revenue,24.95,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Median Order Value,20,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Order Value Std Dev,166.4017,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",P90 Household Revenue,175,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Debit card""}",Top 20% Household Revenue Share,0.747098677167,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Customers,76990,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",First Order Date,2009-10-04T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Households,64067,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Last Order Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Line Revenue,4927114.35,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Order Lines,112639,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Orders,76990,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Revenue,4927114.35,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Units,122506,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Average Order Value,63.9968,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Average Unit Price,40.2194,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Orders PY,65614,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Orders YoY %,0.17337763282226354,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Revenue PY,3934360.55,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Revenue Rolling 12M,992753.8,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Revenue YoY %,0.2523291364336194,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Revenue YTD,601060.08,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Units per Order,1.5911936615144824,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Active Households 12M,11012,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Average Recency Days,959.7045181182131,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Customers per Household,1.2017107091014094,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Female Share,0.42502922457462006,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Male Share,0.4955708533575789,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Multi-member Household Share,0.1385112460393026,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",New Households,64067,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Orders per Household,1.2017107091014094,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Repeat Household Rate,0.1385112460393026,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Repeat Households,8874,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Repeat Within 12M Rate,0.09009841770431189,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Returning Households,0,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Revenue per Household,76.9057,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Unknown Gender Share,0.07939992206780101,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Channel Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Discounted Order Share,0.4319522015846214,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",First-Order AOV,63.1672,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",First-Order Revenue,4046931.97,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Free-Shipping Order Share,0.015456552799064814,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Households with First-Day Ties,510,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Payment Mix %,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Average Ship Delay Days,7.731114445263186,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Distinct Products per Order,1.4289777893232887,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Lines per Order,1.4630341602805559,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Max Ship Delay Days,625,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Multi-group Household Share,0.2229228776124994,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Orders Containing Products,76990,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Orders over $200,4194,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Product Group Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Ship Delay over 7 Days Order Share,0.29503831666450187,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Zero-Value Order Share,0.02047019093388752,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Holiday-Window Order Share,0.37929601246915184,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Seasonality Index,12.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Weekend Order Share,0.21177765401649562,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Weekend Revenue Share,0.22313425504321815,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Weekend Shopper Score,0.02045394046319546,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Weekend Unit Share,0.20951646218550132,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Active ZIPs,10136,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Average Neighbourhood Bachelors Share,0.5122,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Average Neighbourhood Income,81156.8843,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Census Match Rate,0.9801018949338463,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Households per 10k Population,3.1940984100492904,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",States Active,63,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Valid ZIP Rate,0.9993765424081049,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Households Before Cutoff,59029,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Invalid Tenure Subscribers,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Invalid ZIP Orders,48,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Leakage Gap Households,849,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Leakage Gap Share,0.014382761015771909,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Negative Ship Delay Lines,14,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Order-Line Reconciliation Difference,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Orders Before Cutoff,70753,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Subscribers Outside Survival Scope,2124152,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Unknown-Customer Orders,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",AOV 95% CI Lower,62.9351,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",AOV 95% CI Upper,65.0585,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Median Household Revenue,26.95,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Median Order Value,25.69,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Order Value Std Dev,150.3011,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",P90 Household Revenue,175.5,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Visa""}",Top 20% Household Revenue Share,0.7245891847425867,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Customers,46718,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",First Order Date,2009-10-04T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Households,39252,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Last Order Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Line Revenue,3177679.09,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Order Lines,69506,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Orders,46718,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Revenue,3177679.09,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Units,76914,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Average Order Value,68.0183,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Average Unit Price,41.3147,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Orders PY,39083,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Orders YoY %,0.1953534784944861,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Revenue PY,2510051.63,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Revenue Rolling 12M,667627.46,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Revenue YoY %,0.26598156468996614,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Revenue YTD,409704.83,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Units per Order,1.6463461620788562,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Active Households 12M,7391,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Average Recency Days,888.4952136418185,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Customers per Household,1.1902068684398248,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Female Share,0.41872511665739115,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Male Share,0.501327111605805,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Multi-member Household Share,0.13219708549882808,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",New Households,39252,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Orders per Household,1.1902068684398248,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Repeat Household Rate,0.13219708549882808,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Repeat Households,5189,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Repeat Within 12M Rate,0.09254289418930736,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Returning Households,0,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Revenue per Household,80.9559,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Unknown Gender Share,0.0799477717368038,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Channel Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Discounted Order Share,0.4246543088317137,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",First-Order AOV,67.9018,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",First-Order Revenue,2665281.38,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Free-Shipping Order Share,0.01842972729997003,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Households with First-Day Ties,299,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Payment Mix %,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Average Ship Delay Days,7.528342876873939,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Distinct Products per Order,1.4522667922428185,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Lines per Order,1.4877777302110535,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Max Ship Delay Days,417,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Multi-group Household Share,0.22893100988484663,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Orders Containing Products,46718,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Orders over $200,2866,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Product Group Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Ship Delay over 7 Days Order Share,0.28475105954878205,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Zero-Value Order Share,0.02108395051158012,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Holiday-Window Order Share,0.37184810993621303,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Seasonality Index,12.000000001510536,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Weekend Order Share,0.2110073688583736,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Weekend Revenue Share,0.22275953925857253,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Weekend Shopper Score,0.02140844263486546,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Weekend Unit Share,0.21832588163708033,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Active ZIPs,7915,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Average Neighbourhood Bachelors Share,0.5088,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Average Neighbourhood Income,82182.4382,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Census Match Rate,0.9804026558149497,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Households per 10k Population,2.3470968778998813,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",States Active,59,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Valid ZIP Rate,0.9994006592747977,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Households Before Cutoff,35831,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Invalid Tenure Subscribers,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Invalid ZIP Orders,28,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Leakage Gap Households,554,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Leakage Gap Share,0.015461471909798777,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Negative Ship Delay Lines,11,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Order-Line Reconciliation Difference,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Orders Before Cutoff,42521,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Subscribers Outside Survival Scope,2124152,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Unknown-Customer Orders,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",AOV 95% CI Lower,66.5554,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",AOV 95% CI Upper,69.4812,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Median Household Revenue,27,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Median Order Value,25.95,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Order Value Std Dev,161.3284,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",P90 Household Revenue,195,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""MasterCard""}",Top 20% Household Revenue Share,0.7312723230337271,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Customers,47335,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",First Order Date,2009-10-04T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Households,38721,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Last Order Date,2016-09-19T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Line Revenue,4523123.68,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Order Lines,72342,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Orders,47335,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Revenue,4523123.68,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Units,80994,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Average Order Value,95.5556,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Average Unit Price,55.8452,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Orders PY,39861,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Orders YoY %,0.18750156794862147,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Revenue PY,3515559.38,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Revenue Rolling 12M,1007564.3,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Revenue YoY %,0.28660141704106273,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Revenue YTD,627788.08,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Units per Order,1.7110805957536706,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Active Households 12M,7193,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Average Recency Days,950.6478960049308,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Customers per Household,1.2224632628289558,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Female Share,0.37416288158867644,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Male Share,0.5374247385655435,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Multi-member Household Share,0.15002195191239895,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",New Households,38721,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Orders per Household,1.2224632628289558,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Repeat Household Rate,0.15002195191239895,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Repeat Households,5809,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Repeat Within 12M Rate,0.10133744855967078,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Returning Households,0,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Revenue per Household,116.8132,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Unknown Gender Share,0.08841237984578008,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Channel Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Discounted Order Share,0.4791169325023767,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",First-Order AOV,95.8386,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",First-Order Revenue,3710965.26,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Free-Shipping Order Share,0.018464138586669482,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Households with First-Day Ties,376,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Payment Mix %,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Average Ship Delay Days,7.794268889441818,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Distinct Products per Order,1.475884651948875,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Lines per Order,1.5282982993556564,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Max Ship Delay Days,576,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Multi-group Household Share,0.22827406316985616,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Orders Containing Products,47335,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Orders over $200,4522,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Product Group Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Ship Delay over 7 Days Order Share,0.2993979085243477,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Zero-Value Order Share,0.023386500475335376,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Holiday-Window Order Share,0.37857821907679307,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Seasonality Index,12.000000001061213,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Weekend Order Share,0.2151942545643333,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Weekend Revenue Share,0.2171790867323796,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Weekend Shopper Score,0.0200779491503603,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Weekend Unit Share,0.20881942084796315,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Active ZIPs,6635,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Average Neighbourhood Bachelors Share,0.5502,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Average Neighbourhood Income,88242.8399,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Census Match Rate,0.9770642201834863,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Households per 10k Population,2.731760678956443,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",States Active,59,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Valid ZIP Rate,0.999387345516003,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Households Before Cutoff,35694,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Invalid Tenure Subscribers,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Invalid ZIP Orders,29,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Leakage Gap Households,618,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Leakage Gap Share,0.017313834257858464,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Negative Ship Delay Lines,13,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Order-Line Reconciliation Difference,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Orders Before Cutoff,43448,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Subscribers Outside Survival Scope,2124152,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Unknown-Customer Orders,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",AOV 95% CI Lower,93.3279,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",AOV 95% CI Upper,97.7833,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Median Household Revenue,31.45,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Median Order Value,27,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Order Value Std Dev,247.2838,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",P90 Household Revenue,306,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""American Express""}",Top 20% Household Revenue Share,0.7641372101503092,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Customers,8177,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",First Order Date,2009-10-04T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Households,7202,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Last Order Date,2016-09-19T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Line Revenue,265389.4,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Order Lines,10648,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Orders,8177,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Revenue,265389.4,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Units,11319,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Average Order Value,32.4556,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Average Unit Price,23.4464,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Orders PY,7431,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Orders YoY %,0.10039025703135514,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Revenue PY,216743.97,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Revenue Rolling 12M,48645.43,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Revenue YoY %,0.2244372934573451,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Revenue YTD,30877.41,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Units per Order,1.3842485018955608,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Active Households 12M,1094,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Average Recency Days,707.6891304347826,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Customers per Household,1.135379061371841,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Female Share,0.44881986058456647,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Male Share,0.46850923321511556,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Multi-member Household Share,0.09761177450708136,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",New Households,7202,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Orders per Household,1.135379061371841,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Repeat Household Rate,0.09761177450708136,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Repeat Households,703,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Repeat Within 12M Rate,0.0671372784620006,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Returning Households,0,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Revenue per Household,36.8494,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Unknown Gender Share,0.08267090620031796,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Channel Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Discounted Order Share,0.23443805796746972,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",First-Order AOV,30.6003,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",First-Order Revenue,220383.02,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Free-Shipping Order Share,0.01491989727283845,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Households with First-Day Ties,28,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Payment Mix %,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Average Ship Delay Days,10.013054094665664,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Distinct Products per Order,1.282866576984224,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Lines per Order,1.3021890668949492,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Max Ship Delay Days,188,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Multi-group Household Share,0.14912524298805888,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Orders Containing Products,8177,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Orders over $200,201,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Product Group Revenue Share,1.0,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Ship Delay over 7 Days Order Share,0.36064571358689007,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Zero-Value Order Share,0.41421059068117894,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Holiday-Window Order Share,0.28164363458481106,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Seasonality Index,12.00000001808663,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Weekend Order Share,0.22275574112734864,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Weekend Revenue Share,0.24097590182576997,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Weekend Shopper Score,0.02514856550671148,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Weekend Unit Share,0.21654096893774766,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Active ZIPs,3089,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Average Neighbourhood Bachelors Share,0.4987,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Average Neighbourhood Income,82375.7673,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Census Match Rate,0.9921722113502935,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Households per 10k Population,0.9057968849969613,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",States Active,52,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Valid ZIP Rate,0.9998777057600587,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Households Before Cutoff,6900,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Invalid Tenure Subscribers,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Invalid ZIP Orders,1,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Leakage Gap Households,76,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Leakage Gap Share,0.011014492753623189,double
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Negative Ship Delay Lines,6,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Order-Line Reconciliation Difference,0,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Orders Before Cutoff,7769,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Subscribers Outside Survival Scope,2124152,int
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Unknown-Customer Orders,,blank
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",AOV 95% CI Lower,30.4619,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",AOV 95% CI Upper,34.4493,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Median Household Revenue,12.95,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Median Order Value,13.5,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Order Value Std Dev,91.9814,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",P90 Household Revenue,75.936,decimal
+first_payment,"{""Households[FirstPaymentMethod]"": ""Other card""}",Top 20% Household Revenue Share,0.7968129473143991,double

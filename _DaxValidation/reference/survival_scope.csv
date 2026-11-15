@@ -1,0 +1,37 @@
+grain,key,measure,value,value_type
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Active Subscribers,859074,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Average Monthly Fee,39.7046,decimal
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Average Tenure Days,1339.4627367047283,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Early Stop Rate 90 Days,0.10564168951994919,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Hazard,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Involuntary Stop Share,0.21517566505780672,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Migration Stop Share,0.005555388679591298,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Retention 365 Days,0.7125717564569695,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Stop Rate,0.5955684903905182,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Stopped Subscribers,1265078,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Stops at Tenure,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Subscribers,2124152,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Subscribers at Risk,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Survival,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Voluntary Stop Share,0.779268946262602,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Subscribers Outside Survival Scope,2124152,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Invalid Tenure Subscribers,1,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""No""}",Headline Subscribers,"859,074 active subscribers; 71.3% of new starts survive their first year; 78% of stops are voluntary.",text
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Active Subscribers,1531885,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Average Monthly Fee,38.9947,decimal
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Average Tenure Days,395.4903533870062,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Early Stop Rate 90 Days,0.10564168951994919,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Hazard,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Involuntary Stop Share,0.3670281402664876,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Migration Stop Share,0.006005674229000325,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Retention 365 Days,0.7125717564569695,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Stop Rate,0.4796379475678891,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Stopped Subscribers,1411998,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Stops at Tenure,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Subscribers,2943883,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Subscribers at Risk,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Survival,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Voluntary Stop Share,0.626966185504512,double
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Subscribers Outside Survival Scope,2124152,int
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Invalid Tenure Subscribers,,blank
+survival_scope,"{""Subscribers[InSurvivalScope]"": ""Yes""}",Headline Subscribers,"1,531,885 active subscribers; 71.3% of new starts survive their first year; 63% of stops are voluntary.",text

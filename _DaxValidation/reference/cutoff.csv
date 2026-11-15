@@ -1,0 +1,757 @@
+grain,key,measure,value,value_type
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Customers,189559,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",First Order Date,2009-10-04T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Last Data Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Last Order Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Line Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Order Lines,286017,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Orders,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Selected Cutoff,2010-01-01T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Units,435384,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Order Value,71.0368,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Unit Price,31.4869,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Orders PY,164477,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Orders YoY %,0.17331298601020204,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Revenue PY,10873568.38,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Revenue Rolling 12M,2835327.92,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Revenue YoY %,0.2607541352492051,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Revenue YTD,1754155.89,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Units per Order,2.2560743692449594,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Active Households 12M,7077,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Recency Days,47.180584993641375,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Customers per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Female Share,0.405541282661335,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Male Share,0.5089760971518102,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Multi-member Household Share,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",New Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Orders per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Repeat Household Rate,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Repeat Households,21965,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Repeat Within 12M Rate,0.09293738182627072,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Returning Households,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Revenue per Household,85.7341,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Unknown Gender Share,0.08548262018685475,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Channel Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Discounted Order Share,0.4176222776099449,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",First-Order AOV,70.2691,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",First-Order Revenue,10980114.37,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Free-Shipping Order Share,0.016193136182979847,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Households with First-Day Ties,1242,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Payment Mix %,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Ship Delay Days,7.874615844512738,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Distinct Products per Order,1.4444536565396953,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Lines per Order,1.4820839141271511,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Max Ship Delay Days,625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Multi-group Household Share,0.2236621484979969,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Orders Containing Products,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Orders over $200,12394,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Product Group Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Zero-Value Order Share,0.047299503065036816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Holiday-Window Order Share,0.37293958535207766,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Seasonality Index,12.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Weekend Order Share,0.21593103260721763,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Weekend Revenue Share,0.22319123312647715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Weekend Shopper Score,0.021502151092740725,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Weekend Unit Share,0.2136775033007405,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Active ZIPs,13628,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Neighbourhood Income,83218.1725,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Census Match Rate,0.9791843893422393,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Households per 10k Population,6.659198865619038,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",States Active,91,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Valid ZIP Rate,0.9867915826782669,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Declining ZIPs,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Year 1 Index,7.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Year 1/2 Growth,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Years of Declining Sales,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",ZIP Households (Relative Year),,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",ZIP Slope,758.25,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Active Subscribers,2390959,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Monthly Fee,39.2922,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Average Tenure Days,791.1192936310772,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Early Stop Rate 90 Days,0.10564168951994919,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Hazard,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Involuntary Stop Share,0.29526879326548816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Migration Stop Share,0.0057928874637851145,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Retention 365 Days,0.7125717564569695,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Stop Rate,0.5282276069522014,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Stopped Subscribers,2677076,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Stops at Tenure,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Subscribers,5068035,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Subscribers at Risk,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Survival,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Voluntary Stop Share,0.6989383192707267,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Households Before Cutoff,7077,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Invalid Tenure Subscribers,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Invalid ZIP Orders,2549,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Leakage Gap Households,1660,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Leakage Gap Share,0.23456266779708917,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Negative Ship Delay Lines,44,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Order-Line Reconciliation Difference,0,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Orders Before Cutoff,7693,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Subscribers Outside Survival Scope,2124152,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Unknown-Customer Orders,3424,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",AOV 95% CI Lower,70.2181,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",AOV 95% CI Upper,71.8555,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Median Household Revenue,26.99,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Median Order Value,25.95,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Order Value Std Dev,183.5104,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",P90 Household Revenue,195,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Top 20% Household Revenue Share,0.74764040566167,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Colour Decline,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Colour Growth,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2010-01-01""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2010,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Customers,189559,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",First Order Date,2009-10-04T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Last Data Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Last Order Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Line Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Order Lines,286017,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Orders,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Selected Cutoff,2011-01-01T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Units,435384,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Order Value,71.0368,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Unit Price,31.4869,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Orders PY,164477,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Orders YoY %,0.17331298601020204,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Revenue PY,10873568.38,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Revenue Rolling 12M,2835327.92,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Revenue YoY %,0.2607541352492051,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Revenue YTD,1754155.89,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Units per Order,2.2560743692449594,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Active Households 12M,17082,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Recency Days,182.80092434097912,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Customers per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Female Share,0.405541282661335,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Male Share,0.5089760971518102,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Multi-member Household Share,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",New Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Orders per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Repeat Household Rate,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Repeat Households,21965,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Repeat Within 12M Rate,0.09293738182627072,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Returning Households,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Revenue per Household,85.7341,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Unknown Gender Share,0.08548262018685475,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Channel Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Discounted Order Share,0.4176222776099449,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",First-Order AOV,70.2691,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",First-Order Revenue,10980114.37,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Free-Shipping Order Share,0.016193136182979847,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Households with First-Day Ties,1242,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Payment Mix %,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Ship Delay Days,7.874615844512738,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Distinct Products per Order,1.4444536565396953,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Lines per Order,1.4820839141271511,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Max Ship Delay Days,625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Multi-group Household Share,0.2236621484979969,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Orders Containing Products,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Orders over $200,12394,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Product Group Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Zero-Value Order Share,0.047299503065036816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Holiday-Window Order Share,0.37293958535207766,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Seasonality Index,12.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Weekend Order Share,0.21593103260721763,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Weekend Revenue Share,0.22319123312647715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Weekend Shopper Score,0.021502151092740725,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Weekend Unit Share,0.2136775033007405,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Active ZIPs,13628,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Neighbourhood Income,83218.1725,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Census Match Rate,0.9791843893422393,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Households per 10k Population,6.659198865619038,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",States Active,91,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Valid ZIP Rate,0.9867915826782669,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Declining ZIPs,911,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Year 1 Index,4.949459828635291,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Year 1/2 Growth,2.413734633319203,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Years of Declining Sales,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",ZIP Households (Relative Year),,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",ZIP Slope,2335.714285714286,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Active Subscribers,2390959,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Monthly Fee,39.2922,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Average Tenure Days,791.1192936310772,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Early Stop Rate 90 Days,0.10564168951994919,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Hazard,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Involuntary Stop Share,0.29526879326548816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Migration Stop Share,0.0057928874637851145,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Retention 365 Days,0.7125717564569695,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Stop Rate,0.5282276069522014,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Stopped Subscribers,2677076,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Stops at Tenure,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Subscribers,5068035,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Subscribers at Risk,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Survival,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Voluntary Stop Share,0.6989383192707267,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Households Before Cutoff,23368,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Invalid Tenure Subscribers,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Invalid ZIP Orders,2549,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Leakage Gap Households,3974,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Leakage Gap Share,0.17006162273194111,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Negative Ship Delay Lines,44,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Order-Line Reconciliation Difference,0,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Orders Before Cutoff,26212,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Subscribers Outside Survival Scope,2124152,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Unknown-Customer Orders,3424,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",AOV 95% CI Lower,70.2181,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",AOV 95% CI Upper,71.8555,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Median Household Revenue,26.99,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Median Order Value,25.95,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Order Value Std Dev,183.5104,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",P90 Household Revenue,195,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Top 20% Household Revenue Share,0.74764040566167,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Colour Decline,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Colour Growth,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2011-01-01""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2011,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Customers,189559,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",First Order Date,2009-10-04T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Last Data Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Last Order Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Line Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Order Lines,286017,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Orders,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Selected Cutoff,2012-01-01T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Units,435384,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Order Value,71.0368,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Unit Price,31.4869,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Orders PY,164477,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Orders YoY %,0.17331298601020204,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Revenue PY,10873568.38,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Revenue Rolling 12M,2835327.92,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Revenue YoY %,0.2607541352492051,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Revenue YTD,1754155.89,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Units per Order,2.2560743692449594,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Active Households 12M,24336,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Recency Days,359.5281574630946,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Customers per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Female Share,0.405541282661335,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Male Share,0.5089760971518102,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Multi-member Household Share,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",New Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Orders per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Repeat Household Rate,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Repeat Households,21965,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Repeat Within 12M Rate,0.09293738182627072,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Returning Households,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Revenue per Household,85.7341,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Unknown Gender Share,0.08548262018685475,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Channel Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Discounted Order Share,0.4176222776099449,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",First-Order AOV,70.2691,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",First-Order Revenue,10980114.37,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Free-Shipping Order Share,0.016193136182979847,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Households with First-Day Ties,1242,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Payment Mix %,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Ship Delay Days,7.874615844512738,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Distinct Products per Order,1.4444536565396953,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Lines per Order,1.4820839141271511,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Max Ship Delay Days,625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Multi-group Household Share,0.2236621484979969,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Orders Containing Products,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Orders over $200,12394,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Product Group Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Zero-Value Order Share,0.047299503065036816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Holiday-Window Order Share,0.37293958535207766,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Seasonality Index,12.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Weekend Order Share,0.21593103260721763,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Weekend Revenue Share,0.22319123312647715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Weekend Shopper Score,0.021502151092740725,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Weekend Unit Share,0.2136775033007405,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Active ZIPs,13628,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Neighbourhood Income,83218.1725,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Census Match Rate,0.9791843893422393,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Households per 10k Population,6.659198865619038,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",States Active,91,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Valid ZIP Rate,0.9867915826782669,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Declining ZIPs,1994,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Year 1 Index,3.512055274827266,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Year 1/2 Growth,1.4240721227022597,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Years of Declining Sales,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",ZIP Households (Relative Year),,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",ZIP Slope,4079.25,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Active Subscribers,2390959,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Monthly Fee,39.2922,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Average Tenure Days,791.1192936310772,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Early Stop Rate 90 Days,0.10564168951994919,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Hazard,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Involuntary Stop Share,0.29526879326548816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Migration Stop Share,0.0057928874637851145,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Retention 365 Days,0.7125717564569695,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Stop Rate,0.5282276069522014,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Stopped Subscribers,2677076,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Stops at Tenure,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Subscribers,5068035,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Subscribers at Risk,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Survival,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Voluntary Stop Share,0.6989383192707267,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Households Before Cutoff,45725,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Invalid Tenure Subscribers,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Invalid ZIP Orders,2549,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Leakage Gap Households,5641,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Leakage Gap Share,0.12336796063422635,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Negative Ship Delay Lines,44,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Order-Line Reconciliation Difference,0,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Orders Before Cutoff,53097,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Subscribers Outside Survival Scope,2124152,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Unknown-Customer Orders,3424,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",AOV 95% CI Lower,70.2181,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",AOV 95% CI Upper,71.8555,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Median Household Revenue,26.99,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Median Order Value,25.95,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Order Value Std Dev,183.5104,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",P90 Household Revenue,195,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Top 20% Household Revenue Share,0.74764040566167,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Colour Decline,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Colour Growth,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2012-01-01""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2012,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Customers,189559,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",First Order Date,2009-10-04T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Last Data Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Last Order Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Line Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Order Lines,286017,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Orders,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Selected Cutoff,2013-01-01T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Units,435384,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Order Value,71.0368,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Unit Price,31.4869,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Orders PY,164477,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Orders YoY %,0.17331298601020204,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Revenue PY,10873568.38,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Revenue Rolling 12M,2835327.92,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Revenue YoY %,0.2607541352492051,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Revenue YTD,1754155.89,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Units per Order,2.2560743692449594,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Active Households 12M,18693,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Recency Days,564.8650282095382,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Customers per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Female Share,0.405541282661335,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Male Share,0.5089760971518102,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Multi-member Household Share,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",New Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Orders per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Repeat Household Rate,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Repeat Households,21965,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Repeat Within 12M Rate,0.09293738182627072,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Returning Households,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Revenue per Household,85.7341,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Unknown Gender Share,0.08548262018685475,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Channel Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Discounted Order Share,0.4176222776099449,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",First-Order AOV,70.2691,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",First-Order Revenue,10980114.37,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Free-Shipping Order Share,0.016193136182979847,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Households with First-Day Ties,1242,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Payment Mix %,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Ship Delay Days,7.874615844512738,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Distinct Products per Order,1.4444536565396953,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Lines per Order,1.4820839141271511,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Max Ship Delay Days,625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Multi-group Household Share,0.2236621484979969,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Orders Containing Products,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Orders over $200,12394,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Product Group Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Zero-Value Order Share,0.047299503065036816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Holiday-Window Order Share,0.37293958535207766,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Seasonality Index,12.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Weekend Order Share,0.21593103260721763,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Weekend Revenue Share,0.22319123312647715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Weekend Shopper Score,0.021502151092740725,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Weekend Unit Share,0.2136775033007405,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Active ZIPs,13628,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Neighbourhood Income,83218.1725,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Census Match Rate,0.9791843893422393,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Households per 10k Population,6.659198865619038,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",States Active,91,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Valid ZIP Rate,0.9867915826782669,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Declining ZIPs,3529,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Year 1 Index,1.9469977816487265,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Year 1/2 Growth,0.7679848721532516,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Years of Declining Sales,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",ZIP Households (Relative Year),,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",ZIP Slope,4349.285714285715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Active Subscribers,2390959,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Monthly Fee,39.2922,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Average Tenure Days,791.1192936310772,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Early Stop Rate 90 Days,0.10564168951994919,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Hazard,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Involuntary Stop Share,0.29526879326548816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Migration Stop Share,0.0057928874637851145,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Retention 365 Days,0.7125717564569695,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Stop Rate,0.5282276069522014,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Stopped Subscribers,2677076,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Stops at Tenure,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Subscribers,5068035,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Subscribers at Risk,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Survival,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Voluntary Stop Share,0.6989383192707267,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Households Before Cutoff,62213,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Invalid Tenure Subscribers,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Invalid ZIP Orders,2549,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Leakage Gap Households,6264,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Leakage Gap Share,0.10068635172713099,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Negative Ship Delay Lines,44,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Order-Line Reconciliation Difference,0,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Orders Before Cutoff,73625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Subscribers Outside Survival Scope,2124152,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Unknown-Customer Orders,3424,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",AOV 95% CI Lower,70.2181,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",AOV 95% CI Upper,71.8555,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Median Household Revenue,26.99,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Median Order Value,25.95,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Order Value Std Dev,183.5104,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",P90 Household Revenue,195,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Top 20% Household Revenue Share,0.74764040566167,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Colour Decline,#EB9700,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Colour Growth,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2013-01-01""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2013,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Customers,189559,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",First Order Date,2009-10-04T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Last Data Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Last Order Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Line Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Order Lines,286017,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Orders,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Selected Cutoff,2014-01-01T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Units,435384,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Order Value,71.0368,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Unit Price,31.4869,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Orders PY,164477,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Orders YoY %,0.17331298601020204,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Revenue PY,10873568.38,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Revenue Rolling 12M,2835327.92,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Revenue YoY %,0.2607541352492051,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Revenue YTD,1754155.89,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Units per Order,2.2560743692449594,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Active Households 12M,26111,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Recency Days,696.1927542476506,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Customers per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Female Share,0.405541282661335,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Male Share,0.5089760971518102,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Multi-member Household Share,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",New Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Orders per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Repeat Household Rate,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Repeat Households,21965,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Repeat Within 12M Rate,0.09293738182627072,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Returning Households,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Revenue per Household,85.7341,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Unknown Gender Share,0.08548262018685475,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Channel Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Discounted Order Share,0.4176222776099449,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",First-Order AOV,70.2691,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",First-Order Revenue,10980114.37,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Free-Shipping Order Share,0.016193136182979847,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Households with First-Day Ties,1242,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Payment Mix %,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Ship Delay Days,7.874615844512738,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Distinct Products per Order,1.4444536565396953,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Lines per Order,1.4820839141271511,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Max Ship Delay Days,625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Multi-group Household Share,0.2236621484979969,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Orders Containing Products,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Orders over $200,12394,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Product Group Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Zero-Value Order Share,0.047299503065036816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Holiday-Window Order Share,0.37293958535207766,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Seasonality Index,12.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Weekend Order Share,0.21593103260721763,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Weekend Revenue Share,0.22319123312647715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Weekend Shopper Score,0.021502151092740725,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Weekend Unit Share,0.2136775033007405,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Active ZIPs,13628,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Neighbourhood Income,83218.1725,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Census Match Rate,0.9791843893422393,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Households per 10k Population,6.659198865619038,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",States Active,91,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Valid ZIP Rate,0.9867915826782669,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Declining ZIPs,2289,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Year 1 Index,1.9580813280144125,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Year 1/2 Growth,1.3962637833208436,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Years of Declining Sales,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",ZIP Households (Relative Year),,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",ZIP Slope,4745.285714285715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Active Subscribers,2390959,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Monthly Fee,39.2922,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Average Tenure Days,791.1192936310772,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Early Stop Rate 90 Days,0.10564168951994919,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Hazard,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Involuntary Stop Share,0.29526879326548816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Migration Stop Share,0.0057928874637851145,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Retention 365 Days,0.7125717564569695,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Stop Rate,0.5282276069522014,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Stopped Subscribers,2677076,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Stops at Tenure,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Subscribers,5068035,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Subscribers at Risk,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Survival,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Voluntary Stop Share,0.6989383192707267,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Households Before Cutoff,85871,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Invalid Tenure Subscribers,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Invalid ZIP Orders,2549,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Leakage Gap Households,6771,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Leakage Gap Share,0.07885083439112156,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Negative Ship Delay Lines,44,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Order-Line Reconciliation Difference,0,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Orders Before Cutoff,102190,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Subscribers Outside Survival Scope,2124152,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Unknown-Customer Orders,3424,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",AOV 95% CI Lower,70.2181,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",AOV 95% CI Upper,71.8555,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Median Household Revenue,26.99,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Median Order Value,25.95,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Order Value Std Dev,183.5104,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",P90 Household Revenue,195,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Top 20% Household Revenue Share,0.74764040566167,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Colour Decline,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Colour Growth,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2014-01-01""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2014,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Customers,189559,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",First Order Date,2009-10-04T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Last Data Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Last Order Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Line Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Order Lines,286017,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Orders,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Selected Cutoff,2015-01-01T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Units,435384,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Order Value,71.0368,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Unit Price,31.4869,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Orders PY,164477,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Orders YoY %,0.17331298601020204,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Revenue PY,10873568.38,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Revenue Rolling 12M,2835327.92,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Revenue YoY %,0.2607541352492051,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Revenue YTD,1754155.89,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Units per Order,2.2560743692449594,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Active Households 12M,39814,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Recency Days,768.6176860443098,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Customers per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Female Share,0.405541282661335,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Male Share,0.5089760971518102,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Multi-member Household Share,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",New Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Orders per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Repeat Household Rate,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Repeat Households,21965,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Repeat Within 12M Rate,0.09293738182627072,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Returning Households,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Revenue per Household,85.7341,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Unknown Gender Share,0.08548262018685475,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Channel Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Discounted Order Share,0.4176222776099449,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",First-Order AOV,70.2691,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",First-Order Revenue,10980114.37,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Free-Shipping Order Share,0.016193136182979847,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Households with First-Day Ties,1242,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Payment Mix %,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Ship Delay Days,7.874615844512738,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Distinct Products per Order,1.4444536565396953,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Lines per Order,1.4820839141271511,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Max Ship Delay Days,625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Multi-group Household Share,0.2236621484979969,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Orders Containing Products,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Orders over $200,12394,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Product Group Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Zero-Value Order Share,0.047299503065036816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Holiday-Window Order Share,0.37293958535207766,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Seasonality Index,12.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Weekend Order Share,0.21593103260721763,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Weekend Revenue Share,0.22319123312647715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Weekend Shopper Score,0.021502151092740725,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Weekend Unit Share,0.2136775033007405,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Active ZIPs,13628,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Neighbourhood Income,83218.1725,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Census Match Rate,0.9791843893422393,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Households per 10k Population,6.659198865619038,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",States Active,91,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Valid ZIP Rate,0.9867915826782669,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Declining ZIPs,2916,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Year 1 Index,2.0936600398361453,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Year 1/2 Growth,1.5255127467893426,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Years of Declining Sales,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",ZIP Households (Relative Year),,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",ZIP Slope,5678.392857142857,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Active Subscribers,2390959,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Monthly Fee,39.2922,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Average Tenure Days,791.1192936310772,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Early Stop Rate 90 Days,0.10564168951994919,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Hazard,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Involuntary Stop Share,0.29526879326548816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Migration Stop Share,0.0057928874637851145,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Retention 365 Days,0.7125717564569695,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Stop Rate,0.5282276069522014,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Stopped Subscribers,2677076,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Stops at Tenure,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Subscribers,5068035,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Subscribers at Risk,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Survival,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Voluntary Stop Share,0.6989383192707267,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Households Before Cutoff,121463,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Invalid Tenure Subscribers,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Invalid ZIP Orders,2549,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Leakage Gap Households,5660,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Leakage Gap Share,0.046598552645661644,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Negative Ship Delay Lines,44,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Order-Line Reconciliation Difference,0,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Orders Before Cutoff,146371,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Subscribers Outside Survival Scope,2124152,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Unknown-Customer Orders,3424,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",AOV 95% CI Lower,70.2181,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",AOV 95% CI Upper,71.8555,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Median Household Revenue,26.99,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Median Order Value,25.95,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Order Value Std Dev,183.5104,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",P90 Household Revenue,195,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Top 20% Household Revenue Share,0.74764040566167,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Colour Decline,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Colour Growth,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2015-01-01""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2015,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Customers,189559,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",First Order Date,2009-10-04T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Last Data Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Last Order Date,2016-09-20T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Line Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Order Lines,286017,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Orders,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Revenue,13708896.3,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Units,435384,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Order Value,71.0368,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Unit Price,31.4869,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Orders PY,164477,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Orders YoY %,0.17331298601020204,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Revenue PY,10873568.38,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Revenue Rolling 12M,2835327.92,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Revenue YoY %,0.2607541352492051,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Revenue YTD,1754155.89,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Units per Order,2.2560743692449594,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Active Households 12M,27302,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Recency Days,957.7990827721894,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Customers per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Female Share,0.405541282661335,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Male Share,0.5089760971518102,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Multi-member Household Share,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",New Households,156258,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Orders per Household,1.2131154884869895,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Repeat Household Rate,0.14056880287729268,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Repeat Households,21965,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Repeat Within 12M Rate,0.09293738182627072,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Returning Households,0,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Revenue per Household,85.7341,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Unknown Gender Share,0.08548262018685475,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Channel Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Discounted Order Share,0.4176222776099449,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",First-Order AOV,70.2691,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",First-Order Revenue,10980114.37,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Free-Shipping Order Share,0.016193136182979847,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Households with First-Day Ties,1242,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Payment Mix %,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Ship Delay Days,7.874615844512738,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Distinct Products per Order,1.4444536565396953,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Lines per Order,1.4820839141271511,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Max Ship Delay Days,625,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Multi-group Household Share,0.2236621484979969,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Orders Containing Products,192983,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Orders over $200,12394,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Product Group Revenue Share,1.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Zero-Value Order Share,0.047299503065036816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Holiday-Window Order Share,0.37293958535207766,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Seasonality Index,12.0,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Weekend Order Share,0.21593103260721763,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Weekend Revenue Share,0.22319123312647715,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Weekend Shopper Score,0.021502151092740725,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Weekend Unit Share,0.2136775033007405,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Active ZIPs,13628,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Neighbourhood Income,83218.1725,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Census Match Rate,0.9791843893422393,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Households per 10k Population,6.659198865619038,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",States Active,91,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Valid ZIP Rate,0.9867915826782669,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Declining ZIPs,5754,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Year 1 Index,1.191370460229647,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Year 1/2 Growth,0.6857487497801121,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Years of Declining Sales,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",ZIP Households (Relative Year),,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",ZIP Slope,3850.5,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Active Subscribers,2390959,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Monthly Fee,39.2922,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Average Tenure Days,791.1192936310772,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Early Stop Rate 90 Days,0.10564168951994919,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Hazard,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Involuntary Stop Share,0.29526879326548816,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Migration Stop Share,0.0057928874637851145,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Retention 365 Days,0.7125717564569695,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Stop Rate,0.5282276069522014,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Stopped Subscribers,2677076,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Stops at Tenure,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Subscribers,5068035,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Subscribers at Risk,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Survival,,blank
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Voluntary Stop Share,0.6989383192707267,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Households Before Cutoff,144348,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Invalid Tenure Subscribers,1,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Invalid ZIP Orders,2549,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Leakage Gap Households,2177,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Leakage Gap Share,0.015081608335411644,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Negative Ship Delay Lines,44,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Order-Line Reconciliation Difference,0,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Orders Before Cutoff,177486,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Subscribers Outside Survival Scope,2124152,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Unknown-Customer Orders,3424,int
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",AOV 95% CI Lower,70.2181,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",AOV 95% CI Upper,71.8555,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Median Household Revenue,26.99,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Median Order Value,25.95,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Order Value Std Dev,183.5104,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",P90 Household Revenue,195,decimal
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Top 20% Household Revenue Share,0.74764040566167,double
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Colour Decline,#EB9700,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Colour Growth,#007C92,text
+cutoff,"{""Cutoff Date[Cutoff Label]"": ""2016-01-01""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text

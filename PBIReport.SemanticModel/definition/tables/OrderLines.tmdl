@@ -1,0 +1,72 @@
+/// Order line fact (286,017 rows). Grain: one product line on an order. Line revenue reconciles exactly to Orders[TotalPrice].
+table OrderLines
+	lineageTag: d88d8fe9-a680-4eb4-9b6e-9c0e2148a5a9
+
+	column OrderId
+		dataType: int64
+		isHidden
+		lineageTag: 41e63a5a-b4df-4780-a207-7e886b592f96
+		summarizeBy: none
+		sourceColumn: OrderId
+
+	column ProductId
+		dataType: int64
+		isHidden
+		lineageTag: 71a5b391-a9b7-45d4-a697-e53b6da9ac48
+		summarizeBy: none
+		sourceColumn: ProductId
+
+	column ShipDate
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 6e02ad65-848b-42bd-9abe-eb318aa59956
+		summarizeBy: none
+		sourceColumn: ShipDate
+
+	column UnitPrice
+		dataType: decimal
+		isHidden
+		formatString: \$#,0.00
+		lineageTag: fdf387eb-9cb9-417c-82b7-90f7384f9388
+		sourceColumn: UnitPrice
+
+	column NumUnits
+		dataType: int64
+		isHidden
+		lineageTag: f65a6c30-5b54-408f-86a1-5a7d12881a9b
+		sourceColumn: NumUnits
+
+	column TotalPrice
+		dataType: decimal
+		isHidden
+		formatString: \$#,0.00
+		lineageTag: 3b7ed171-2bf5-41eb-a22c-70480195a0f7
+		sourceColumn: TotalPrice
+
+	/// Days from order date to ship date (reference pattern 6); negative values are data-quality exceptions.
+	column ShipDelayDays = INT ( OrderLines[ShipDate] - RELATED ( Orders[OrderDate] ) )
+		isHidden
+		lineageTag: 7dae98e4-cb8c-4db9-8e91-ad88b3560b24
+		summarizeBy: none
+
+	column ShipDelayBandSort =
+			VAR _d = OrderLines[ShipDelayDays]
+			RETURN SWITCH ( TRUE (), _d < 0, 7, _d <= 3, 1, _d <= 7, 2, _d <= 14, 3, _d <= 30, 4, _d <= 60, 5, 6 )
+		isHidden
+		lineageTag: 7ae92f8c-04c5-4d68-9a6f-621669d6d347
+		summarizeBy: none
+
+	/// Ship delay band: 0-3, 4-7, 8-14, 15-30, 31-60, 61+ days, or Negative (data-quality exception).
+	column ShipDelayBand = SWITCH ( OrderLines[ShipDelayBandSort], 1, "0-3 days", 2, "4-7 days", 3, "8-14 days", 4, "15-30 days", 5, "31-60 days", 6, "61+ days", "Negative" )
+		lineageTag: 99d58f57-628f-47b3-b7c8-d6453e61a63a
+
+	partition OrderLines = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("OrderLines", {"OrderId", "ProductId", "ShipDate", "UnitPrice", "NumUnits", "TotalPrice"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"OrderId", Int64.Type}, {"ProductId", Int64.Type}, {"ShipDate", type date}, {"UnitPrice", Currency.Type}, {"NumUnits", Int64.Type}, {"TotalPrice", Currency.Type}}, "en-US")
+				in
+				    Typed
+

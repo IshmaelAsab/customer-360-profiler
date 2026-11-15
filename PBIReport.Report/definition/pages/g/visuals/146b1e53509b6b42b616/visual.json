@@ -1,0 +1,326 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "146b1e53509b6b42b616",
+  "position": {
+    "x": 856,
+    "y": 178,
+    "z": 1012,
+    "height": 506,
+    "width": 408,
+    "tabOrder": 1012
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Data sources",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#E60000",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Orders, order lines, customers, products, campaigns: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "offline extracts of the transaction database (orders to 20 Sep 2016).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Census (ZipCensus): ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "ZIP-level demographics: population, income, education, poverty, age.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Subscribers: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "5.07 million subscription records with start, stop and stop type (three markets).",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Customer Analytics: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "one row per household at the cutoff from the Python notebooks: RFM, segment, propensity, expected value.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Results, tests, survival: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "notebook outputs (charts, hypothesis register, life tables) reconciled 141/141 with Power BI.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Validation: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "every DAX measure re-implemented in Python; 82,647 of 82,647 reference cells match.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "How to use the report",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#E60000",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Pillars: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "acquisition, value, product, timing, geography, territory trend, subscriber survival, governance.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Reading a page: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "headline sentence, KPI tier, then 4-6 visuals answering the business question in the header.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Drill-through: ",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#25282B",
+                      "fontFamily": "Segoe UI Semibold",
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "right-click a household or ZIP to open Household 360 or ZIP profile.",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#4A4D4E",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

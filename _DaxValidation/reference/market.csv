@@ -1,0 +1,325 @@
+grain,key,measure,value,value_type
+market,"{""Subscribers[Market]"": ""Gotham""}",Customers,189559,int
+market,"{""Subscribers[Market]"": ""Gotham""}",First Order Date,2009-10-04T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Gotham""}",Households,156258,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Last Data Date,2016-09-20T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Gotham""}",Last Order Date,2016-09-20T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Gotham""}",Line Revenue,13708896.3,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Order Lines,286017,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Orders,192983,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Revenue,13708896.3,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Gotham""}",Units,435384,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+market,"{""Subscribers[Market]"": ""Gotham""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+market,"{""Subscribers[Market]"": ""Gotham""}",Headline Subscribers,"1,005,667 active subscribers; 68.2% of new starts survive their first year; 70% of stops are voluntary.",text
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Order Value,71.0368,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Unit Price,31.4869,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Orders PY,164477,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Orders YoY %,0.17331298601020204,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Revenue PY,10873568.38,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Revenue Rolling 12M,2835327.92,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Revenue YoY %,0.2607541352492051,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Revenue YTD,1754155.89,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Units per Order,2.2560743692449594,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Active Households 12M,27302,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Recency Days,957.7990827721894,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Customers per Household,1.2131154884869895,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Female Share,0.405541282661335,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Male Share,0.5089760971518102,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Multi-member Household Share,0.14056880287729268,double
+market,"{""Subscribers[Market]"": ""Gotham""}",New Households,156258,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Orders per Household,1.2131154884869895,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Repeat Household Rate,0.14056880287729268,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Repeat Households,21965,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Repeat Within 12M Rate,0.09293738182627072,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Returning Households,0,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Revenue per Household,85.7341,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Unknown Gender Share,0.08548262018685475,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Channel Revenue Share,1.0,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Discounted Order Share,0.4176222776099449,double
+market,"{""Subscribers[Market]"": ""Gotham""}",First-Order AOV,70.2691,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",First-Order Revenue,10980114.37,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Free-Shipping Order Share,0.016193136182979847,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Households with First-Day Ties,1242,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Payment Mix %,1.0,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Ship Delay Days,7.874615844512738,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Distinct Products per Order,1.4444536565396953,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Lines per Order,1.4820839141271511,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Max Ship Delay Days,625,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Multi-group Household Share,0.2236621484979969,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Orders Containing Products,192983,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Orders over $200,12394,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Product Group Revenue Share,1.0,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Zero-Value Order Share,0.047299503065036816,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Holiday-Window Order Share,0.37293958535207766,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Seasonality Index,12.0,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Weekend Order Share,0.21593103260721763,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Weekend Revenue Share,0.22319123312647715,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Weekend Shopper Score,0.021502151092740725,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Weekend Unit Share,0.2136775033007405,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Active ZIPs,13628,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Neighbourhood Income,83218.1725,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Census Match Rate,0.9791843893422393,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Households per 10k Population,6.659198865619038,double
+market,"{""Subscribers[Market]"": ""Gotham""}",States Active,91,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Valid ZIP Rate,0.9867915826782669,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Declining ZIPs,5754,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Year 1 Index,1.191370460229647,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Year 1/2 Growth,0.6857487497801121,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Years of Declining Sales,1,int
+market,"{""Subscribers[Market]"": ""Gotham""}",ZIP Households (Relative Year),,blank
+market,"{""Subscribers[Market]"": ""Gotham""}",ZIP Slope,3850.5,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Active Subscribers,1005667,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Monthly Fee,39.1291,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Average Tenure Days,737.7776191451414,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Early Stop Rate 90 Days,0.10969106785867175,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Hazard,,blank
+market,"{""Subscribers[Market]"": ""Gotham""}",Involuntary Stop Share,0.29313813598803107,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Migration Stop Share,0.004023774611602078,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Retention 365 Days,0.6815866060552207,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Stop Rate,0.605465136442063,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Stopped Subscribers,1543327,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Stops at Tenure,,blank
+market,"{""Subscribers[Market]"": ""Gotham""}",Subscribers,2548994,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Subscribers at Risk,,blank
+market,"{""Subscribers[Market]"": ""Gotham""}",Survival,,blank
+market,"{""Subscribers[Market]"": ""Gotham""}",Voluntary Stop Share,0.7028380894003668,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Households Before Cutoff,144348,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Invalid Tenure Subscribers,1,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Invalid ZIP Orders,2549,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Leakage Gap Households,2177,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Leakage Gap Share,0.015081608335411644,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Negative Ship Delay Lines,44,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Order-Line Reconciliation Difference,0,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Orders Before Cutoff,177486,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Subscribers Outside Survival Scope,1049598,int
+market,"{""Subscribers[Market]"": ""Gotham""}",Unknown-Customer Orders,3424,int
+market,"{""Subscribers[Market]"": ""Gotham""}",AOV 95% CI Lower,70.2181,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",AOV 95% CI Upper,71.8555,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Median Household Revenue,26.99,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Median Order Value,25.95,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Order Value Std Dev,183.5104,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",P90 Household Revenue,195,decimal
+market,"{""Subscribers[Market]"": ""Gotham""}",Top 20% Household Revenue Share,0.74764040566167,double
+market,"{""Subscribers[Market]"": ""Gotham""}",Colour Decline,#EB9700,text
+market,"{""Subscribers[Market]"": ""Gotham""}",Colour Growth,#007C92,text
+market,"{""Subscribers[Market]"": ""Gotham""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+market,"{""Subscribers[Market]"": ""Metropolis""}",Customers,189559,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",First Order Date,2009-10-04T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Metropolis""}",Households,156258,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Last Data Date,2016-09-20T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Metropolis""}",Last Order Date,2016-09-20T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Metropolis""}",Line Revenue,13708896.3,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Order Lines,286017,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Orders,192983,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Revenue,13708896.3,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Metropolis""}",Units,435384,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+market,"{""Subscribers[Market]"": ""Metropolis""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+market,"{""Subscribers[Market]"": ""Metropolis""}",Headline Subscribers,"774,308 active subscribers; 71.0% of new starts survive their first year; 66% of stops are voluntary.",text
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Order Value,71.0368,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Unit Price,31.4869,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Orders PY,164477,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Orders YoY %,0.17331298601020204,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Revenue PY,10873568.38,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Revenue Rolling 12M,2835327.92,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Revenue YoY %,0.2607541352492051,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Revenue YTD,1754155.89,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Units per Order,2.2560743692449594,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Active Households 12M,27302,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Recency Days,957.7990827721894,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Customers per Household,1.2131154884869895,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Female Share,0.405541282661335,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Male Share,0.5089760971518102,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Multi-member Household Share,0.14056880287729268,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",New Households,156258,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Orders per Household,1.2131154884869895,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Repeat Household Rate,0.14056880287729268,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Repeat Households,21965,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Repeat Within 12M Rate,0.09293738182627072,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Returning Households,0,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Revenue per Household,85.7341,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Unknown Gender Share,0.08548262018685475,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Channel Revenue Share,1.0,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Discounted Order Share,0.4176222776099449,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",First-Order AOV,70.2691,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",First-Order Revenue,10980114.37,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Free-Shipping Order Share,0.016193136182979847,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Households with First-Day Ties,1242,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Payment Mix %,1.0,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Ship Delay Days,7.874615844512738,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Distinct Products per Order,1.4444536565396953,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Lines per Order,1.4820839141271511,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Max Ship Delay Days,625,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Multi-group Household Share,0.2236621484979969,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Orders Containing Products,192983,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Orders over $200,12394,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Product Group Revenue Share,1.0,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Zero-Value Order Share,0.047299503065036816,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Holiday-Window Order Share,0.37293958535207766,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Seasonality Index,12.0,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Weekend Order Share,0.21593103260721763,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Weekend Revenue Share,0.22319123312647715,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Weekend Shopper Score,0.021502151092740725,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Weekend Unit Share,0.2136775033007405,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Active ZIPs,13628,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Neighbourhood Income,83218.1725,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Census Match Rate,0.9791843893422393,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Households per 10k Population,6.659198865619038,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",States Active,91,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Valid ZIP Rate,0.9867915826782669,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Declining ZIPs,5754,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Year 1 Index,1.191370460229647,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Year 1/2 Growth,0.6857487497801121,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Years of Declining Sales,1,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",ZIP Households (Relative Year),,blank
+market,"{""Subscribers[Market]"": ""Metropolis""}",ZIP Slope,3850.5,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Active Subscribers,774308,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Monthly Fee,40.4274,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Average Tenure Days,782.838353430133,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Early Stop Rate 90 Days,0.11009215083151602,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Hazard,,blank
+market,"{""Subscribers[Market]"": ""Metropolis""}",Involuntary Stop Share,0.33698533724340174,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Migration Stop Share,0.007633276740237691,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Retention 365 Days,0.7095690982289209,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Stop Rate,0.5112256601667863,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Stopped Subscribers,809875,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Stops at Tenure,,blank
+market,"{""Subscribers[Market]"": ""Metropolis""}",Subscribers,1584183,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Subscribers at Risk,,blank
+market,"{""Subscribers[Market]"": ""Metropolis""}",Survival,,blank
+market,"{""Subscribers[Market]"": ""Metropolis""}",Voluntary Stop Share,0.6553813860163605,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Households Before Cutoff,144348,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Invalid Tenure Subscribers,,blank
+market,"{""Subscribers[Market]"": ""Metropolis""}",Invalid ZIP Orders,2549,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Leakage Gap Households,2177,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Leakage Gap Share,0.015081608335411644,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Negative Ship Delay Lines,44,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Order-Line Reconciliation Difference,0,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Orders Before Cutoff,177486,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Subscribers Outside Survival Scope,588611,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",Unknown-Customer Orders,3424,int
+market,"{""Subscribers[Market]"": ""Metropolis""}",AOV 95% CI Lower,70.2181,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",AOV 95% CI Upper,71.8555,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Median Household Revenue,26.99,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Median Order Value,25.95,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Order Value Std Dev,183.5104,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",P90 Household Revenue,195,decimal
+market,"{""Subscribers[Market]"": ""Metropolis""}",Top 20% Household Revenue Share,0.74764040566167,double
+market,"{""Subscribers[Market]"": ""Metropolis""}",Colour Decline,#EB9700,text
+market,"{""Subscribers[Market]"": ""Metropolis""}",Colour Growth,#007C92,text
+market,"{""Subscribers[Market]"": ""Metropolis""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+market,"{""Subscribers[Market]"": ""Smallville""}",Customers,189559,int
+market,"{""Subscribers[Market]"": ""Smallville""}",First Order Date,2009-10-04T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Smallville""}",Households,156258,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Last Data Date,2016-09-20T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Smallville""}",Last Order Date,2016-09-20T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Smallville""}",Line Revenue,13708896.3,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Order Lines,286017,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Orders,192983,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Revenue,13708896.3,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+market,"{""Subscribers[Market]"": ""Smallville""}",Units,435384,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+market,"{""Subscribers[Market]"": ""Smallville""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+market,"{""Subscribers[Market]"": ""Smallville""}",Headline Subscribers,"610,984 active subscribers; 82.9% of new starts survive their first year; 79% of stops are voluntary.",text
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Order Value,71.0368,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Unit Price,31.4869,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Orders PY,164477,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Orders YoY %,0.17331298601020204,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Revenue PY,10873568.38,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Revenue Rolling 12M,2835327.92,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Revenue YoY %,0.2607541352492051,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Revenue YTD,1754155.89,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Units per Order,2.2560743692449594,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Active Households 12M,27302,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Recency Days,957.7990827721894,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Customers per Household,1.2131154884869895,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Female Share,0.405541282661335,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Male Share,0.5089760971518102,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Multi-member Household Share,0.14056880287729268,double
+market,"{""Subscribers[Market]"": ""Smallville""}",New Households,156258,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Orders per Household,1.2131154884869895,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Repeat Household Rate,0.14056880287729268,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Repeat Households,21965,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Repeat Within 12M Rate,0.09293738182627072,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Returning Households,0,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Revenue per Household,85.7341,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Unknown Gender Share,0.08548262018685475,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Channel Revenue Share,1.0,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Discounted Order Share,0.4176222776099449,double
+market,"{""Subscribers[Market]"": ""Smallville""}",First-Order AOV,70.2691,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",First-Order Revenue,10980114.37,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Free-Shipping Order Share,0.016193136182979847,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Households with First-Day Ties,1242,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Payment Mix %,1.0,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Ship Delay Days,7.874615844512738,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Distinct Products per Order,1.4444536565396953,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Lines per Order,1.4820839141271511,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Max Ship Delay Days,625,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Multi-group Household Share,0.2236621484979969,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Orders Containing Products,192983,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Orders over $200,12394,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Product Group Revenue Share,1.0,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Ship Delay over 7 Days Order Share,0.3001766995020287,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Zero-Value Order Share,0.047299503065036816,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Holiday-Window Order Share,0.37293958535207766,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Seasonality Index,12.0,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Weekend Order Share,0.21593103260721763,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Weekend Revenue Share,0.22319123312647715,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Weekend Shopper Score,0.021502151092740725,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Weekend Unit Share,0.2136775033007405,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Active ZIPs,13628,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Neighbourhood Income,83218.1725,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Census Match Rate,0.9791843893422393,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Households per 10k Population,6.659198865619038,double
+market,"{""Subscribers[Market]"": ""Smallville""}",States Active,91,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Valid ZIP Rate,0.9867915826782669,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Declining ZIPs,5754,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Year 1 Index,1.191370460229647,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Year 1/2 Growth,0.6857487497801121,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Years of Declining Sales,1,int
+market,"{""Subscribers[Market]"": ""Smallville""}",ZIP Households (Relative Year),,blank
+market,"{""Subscribers[Market]"": ""Smallville""}",ZIP Slope,3850.5,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Active Subscribers,610984,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Monthly Fee,37.8133,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Average Tenure Days,950.5864687471252,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Early Stop Rate 90 Days,0.08152965248909155,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Hazard,,blank
+market,"{""Subscribers[Market]"": ""Smallville""}",Involuntary Stop Share,0.20110598566109042,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Migration Stop Share,0.009621025460518597,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Retention 365 Days,0.829396880074363,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Stop Rate,0.3464419195214674,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Stopped Subscribers,323874,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Stops at Tenure,,blank
+market,"{""Subscribers[Market]"": ""Smallville""}",Subscribers,934858,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Subscribers at Risk,,blank
+market,"{""Subscribers[Market]"": ""Smallville""}",Survival,,blank
+market,"{""Subscribers[Market]"": ""Smallville""}",Voluntary Stop Share,0.7892729888783909,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Households Before Cutoff,144348,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Invalid Tenure Subscribers,,blank
+market,"{""Subscribers[Market]"": ""Smallville""}",Invalid ZIP Orders,2549,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Leakage Gap Households,2177,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Leakage Gap Share,0.015081608335411644,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Negative Ship Delay Lines,44,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Order-Line Reconciliation Difference,0,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Orders Before Cutoff,177486,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Subscribers Outside Survival Scope,485943,int
+market,"{""Subscribers[Market]"": ""Smallville""}",Unknown-Customer Orders,3424,int
+market,"{""Subscribers[Market]"": ""Smallville""}",AOV 95% CI Lower,70.2181,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",AOV 95% CI Upper,71.8555,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Median Household Revenue,26.99,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Median Order Value,25.95,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Order Value Std Dev,183.5104,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",P90 Household Revenue,195,decimal
+market,"{""Subscribers[Market]"": ""Smallville""}",Top 20% Household Revenue Share,0.74764040566167,double
+market,"{""Subscribers[Market]"": ""Smallville""}",Colour Decline,#EB9700,text
+market,"{""Subscribers[Market]"": ""Smallville""}",Colour Growth,#007C92,text
+market,"{""Subscribers[Market]"": ""Smallville""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text

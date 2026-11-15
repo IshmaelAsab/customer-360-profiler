@@ -1,0 +1,47 @@
+result_set,item,item_sort,series,series_sort,x,value,lower,upper,n
+12_leakage_share_by_feature,mean_ship_delay,0,,0,,0.016300883974838584,,,144348.0
+12_leakage_share_by_feature,n_products,1,,0,,0.016009920469975337,,,144348.0
+12_leakage_share_by_feature,n_orders,2,,0,,0.015081608335411644,,,144348.0
+12_leakage_share_by_feature,units,3,,0,,0.015081608335411644,,,144348.0
+12_leakage_share_by_feature,last_order_date,4,,0,,0.015081608335411644,,,144348.0
+12_leakage_share_by_feature,recency_days,5,,0,,0.015081608335411644,,,144348.0
+12_leakage_share_by_feature,members_at_cutoff,6,,0,,0.015081608335411644,,,144348.0
+12_leakage_share_by_feature,orders_per_year,7,,0,,0.015081608335411644,,,144348.0
+12_leakage_share_by_feature,revenue,8,,0,,0.014749078615567932,,,144348.0
+12_leakage_share_by_feature,pos_orders,9,,0,,0.014749078615567932,,,144348.0
+12_leakage_share_by_feature,pos_units,10,,0,,0.014749078615567932,,,144348.0
+12_leakage_share_by_feature,pos_dollars,11,,0,,0.014749078615567932,,,144348.0
+12_leakage_share_by_feature,aov,12,,0,,0.014388838085737246,,,144348.0
+12_leakage_share_by_feature,males_at_cutoff,13,,0,,0.00865270041843323,,,144348.0
+12_leakage_share_by_feature,ca_partner,14,,0,,0.00832017069858952,,,144348.0
+12_leakage_share_by_feature,n_groups,15,,0,,0.008174688946157896,,,144348.0
+12_leakage_share_by_feature,discounted_orders,16,,0,,0.008174688946157896,,,144348.0
+12_leakage_share_by_feature,line_book,17,,0,,0.006879208579266772,,,144348.0
+12_leakage_share_by_feature,max_ship_delay,18,,0,,0.0065882450744035245,,,144348.0
+12_leakage_share_by_feature,orders_with_book,19,,0,,0.006498184941945853,,,144348.0
+12_leakage_share_by_feature,wk_dollar_share,20,,0,,0.006262643057056557,,,144348.0
+12_leakage_share_by_feature,wk_unit_share,21,,0,,0.006255715354559814,,,144348.0
+12_leakage_share_by_feature,wk_order_share,22,,0,,0.00621414913957935,,,144348.0
+12_leakage_share_by_feature,weekend_score,23,,0,,0.00621414913957935,,,144348.0
+12_leakage_share_by_feature,max_order_value,24,,0,,0.0059647518496965665,,,144348.0
+12_auc_naive_vs_cutoff,Cutoff-aware,0,,0,,0.7119739057027499,,,43305.0
+12_auc_naive_vs_cutoff,Naive (lifetime),1,,0,,0.9998797921394974,,,43305.0
+12_auc_naive_vs_cutoff,Cutoff-aware + lifetime Members,2,,0,,1.0,,,43305.0
+12_auc_inflation,AUC inflation,0,,0,,0.2879058864367475,0.26714213887430494,0.30928723507842026,
+12_city_token_qa,Blank / null city,0,,0,,17.0,,,
+12_city_token_qa,Contains a digit,1,,0,,156.0,,,
+12_city_token_qa,"Comma suffix (CITY, STATE or COUNTRY)",2,,0,,185.0,,,
+12_city_token_qa,Other punctuation in base city,3,,0,,28.0,,,
+12_city_token_qa,"Invalid city (blank, digit or punctuation)",4,,0,,197.0,,,
+12_city_token_qa,NYC variants with state NY (Manhattan),5,,0,,18915.0,,,
+12_city_token_qa,Naive 'contains NEW YORK' rule,6,,0,,18225.0,,,
+12_city_token_qa,...naive rule hits that are not Manhattan,7,,0,,74.0,,,
+12_city_token_qa,Brooklyn / Bronx / Staten Island (state NY),8,,0,,6179.0,,,
+12_city_token_qa,Queens postal names (state NY),9,,0,,3035.0,,,
+12_city_token_qa,NEW YORK city but state not NY,10,,0,,13.0,,,
+12_city_token_qa,Saint prefix (ST / SAINT),11,,0,,1683.0,,,
+12_city_token_qa,Direction prefix (NORTH/SOUTH/EAST/WEST),12,,0,,5389.0,,,
+12_city_group_buy_rate,Blank city,0,,0,,0.0,,,10.0
+12_city_group_buy_rate,Manhattan (NEW YORK),1,,0,,0.0132717407244464,,,13638.0
+12_city_group_buy_rate,Other borough,2,,0,,0.01464986815118664,,,6826.0
+12_city_group_buy_rate,Outside NYC,3,,0,,0.015305875324926941,,,123874.0

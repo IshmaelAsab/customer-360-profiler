@@ -1,0 +1,34 @@
+/// Disconnected axis for relative-year pivots (reference patterns 5, 9, 12): Year 1 = the calendar year before the cutoff year, ... Year 7+ = seven or more years before.
+table 'Relative Year'
+	lineageTag: 7d036ccd-1c41-41f1-91c0-3bdb94535548
+
+	column 'Years Before Cutoff'
+		dataType: int64
+		isHidden
+		lineageTag: 63a7601a-f261-457d-84d6-c22840e4bcdb
+		summarizeBy: none
+		sourceColumn: Years Before Cutoff
+
+	/// Year 1 (most recent full year before the cutoff) to Year 7+.
+	column 'Relative Year'
+		dataType: string
+		lineageTag: 77070016-1335-4488-8315-66fb524e4c64
+		sourceColumn: Relative Year
+		sortByColumn: 'Years Before Cutoff'
+
+	/// x value used for slopes: 1 = oldest bucket (Year 7+), 7 = Year 1.
+	column 'Trend X'
+		dataType: int64
+		isHidden
+		lineageTag: 9bcb7f76-c9cd-4793-9e85-ca9efbfe3543
+		summarizeBy: none
+		sourceColumn: Trend X
+
+	partition 'Relative Year' = m
+		mode: import
+		source =
+				let
+				    T = Table.FromRecords(List.Transform({1..7}, each [Years Before Cutoff = _, Relative Year = if _ = 7 then "Year 7+" else "Year " & Text.From(_), Trend X = 8 - _]), type table [Years Before Cutoff = Int64.Type, Relative Year = text, Trend X = Int64.Type])
+				in
+				    T
+

@@ -1,0 +1,295 @@
+result_set,item,item_sort,series,series_sort,x,value,lower,upper,n
+rfm_grid_buy_rate,R1,1,F1,1,,0.005954175459752789,,,26536.0
+rfm_grid_buy_rate,R1,1,F2,2,,0.010050251256281407,,,1990.0
+rfm_grid_buy_rate,R1,1,F3,3,,0.02032520325203252,,,246.0
+rfm_grid_buy_rate,R1,1,F4,4,,0.0196078431372549,,,51.0
+rfm_grid_buy_rate,R1,1,F5,5,,0.0,,,9.0
+rfm_grid_buy_rate,R2,2,F1,1,,0.0076299092442374105,,,24902.0
+rfm_grid_buy_rate,R2,2,F2,2,,0.01899770717327219,,,3053.0
+rfm_grid_buy_rate,R2,2,F3,3,,0.01812688821752266,,,662.0
+rfm_grid_buy_rate,R2,2,F4,4,,0.03305785123966942,,,242.0
+rfm_grid_buy_rate,R2,2,F5,5,,0.03125,,,32.0
+rfm_grid_buy_rate,R3,3,F1,1,,0.00843104191992471,,,25501.0
+rfm_grid_buy_rate,R3,3,F2,2,,0.019058732010890703,,,2571.0
+rfm_grid_buy_rate,R3,3,F3,3,,0.04151624548736462,,,554.0
+rfm_grid_buy_rate,R3,3,F4,4,,0.05405405405405406,,,222.0
+rfm_grid_buy_rate,R3,3,F5,5,,0.07142857142857142,,,42.0
+rfm_grid_buy_rate,R4,4,F1,1,,0.011769940139136062,,,24724.0
+rfm_grid_buy_rate,R4,4,F2,2,,0.029865125240847785,,,3114.0
+rfm_grid_buy_rate,R4,4,F3,3,,0.055793991416309016,,,699.0
+rfm_grid_buy_rate,R4,4,F4,4,,0.08832807570977919,,,317.0
+rfm_grid_buy_rate,R4,4,F5,5,,0.1044776119402985,,,67.0
+rfm_grid_buy_rate,R5,5,F1,1,,0.021724702446794388,,,22601.0
+rfm_grid_buy_rate,R5,5,F2,2,,0.055168986083499,,,4024.0
+rfm_grid_buy_rate,R5,5,F3,3,,0.09359190556492411,,,1186.0
+rfm_grid_buy_rate,R5,5,F4,4,,0.12378303198887343,,,719.0
+rfm_grid_buy_rate,R5,5,F5,5,,0.1795774647887324,,,284.0
+rfm_grid_target_revenue,R1,1,F1,1,,0.5987288965933072,,,26536.0
+rfm_grid_target_revenue,R1,1,F2,2,,0.8673517587939699,,,1990.0
+rfm_grid_target_revenue,R1,1,F3,3,,1.3898373983739836,,,246.0
+rfm_grid_target_revenue,R1,1,F4,4,,0.39215686274509803,,,51.0
+rfm_grid_target_revenue,R1,1,F5,5,,0.0,,,9.0
+rfm_grid_target_revenue,R2,2,F1,1,,1.0228969560677856,,,24902.0
+rfm_grid_target_revenue,R2,2,F2,2,,1.8603963314772356,,,3053.0
+rfm_grid_target_revenue,R2,2,F3,3,,15.18844410876133,,,662.0
+rfm_grid_target_revenue,R2,2,F4,4,,1.9408677685950413,,,242.0
+rfm_grid_target_revenue,R2,2,F5,5,,0.5625,,,32.0
+rfm_grid_target_revenue,R3,3,F1,1,,0.8923830438022038,,,25501.0
+rfm_grid_target_revenue,R3,3,F2,2,,2.7936172695449244,,,2571.0
+rfm_grid_target_revenue,R3,3,F3,3,,9.041137184115524,,,554.0
+rfm_grid_target_revenue,R3,3,F4,4,,9.681531531531533,,,222.0
+rfm_grid_target_revenue,R3,3,F5,5,,1.6880952380952383,,,42.0
+rfm_grid_target_revenue,R4,4,F1,1,,1.3058077171978644,,,24724.0
+rfm_grid_target_revenue,R4,4,F2,2,,4.093522800256904,,,3114.0
+rfm_grid_target_revenue,R4,4,F3,3,,5.883876967095851,,,699.0
+rfm_grid_target_revenue,R4,4,F4,4,,11.086561514195584,,,317.0
+rfm_grid_target_revenue,R4,4,F5,5,,5.363134328358209,,,67.0
+rfm_grid_target_revenue,R5,5,F1,1,,2.500821645059953,,,22601.0
+rfm_grid_target_revenue,R5,5,F2,2,,7.142604373757456,,,4024.0
+rfm_grid_target_revenue,R5,5,F3,3,,9.987006745362564,,,1186.0
+rfm_grid_target_revenue,R5,5,F4,4,,14.298303198887343,,,719.0
+rfm_grid_target_revenue,R5,5,F5,5,,36.23552816901408,,,284.0
+pareto_curve,0%,0,Lifetime,0,0.0,0.0,,,
+pareto_curve,1%,1,Lifetime,0,0.01,0.19503501431055176,,,
+pareto_curve,2%,2,Lifetime,0,0.02,0.280571716984055,,,
+pareto_curve,3%,3,Lifetime,0,0.03,0.34275226625824795,,,
+pareto_curve,4%,4,Lifetime,0,0.04,0.39253513098533704,,,
+pareto_curve,5%,5,Lifetime,0,0.05,0.4346659502064046,,,
+pareto_curve,6%,6,Lifetime,0,0.06,0.47438622626768934,,,
+pareto_curve,7%,7,Lifetime,0,0.07,0.5106768338223022,,,
+pareto_curve,8%,8,Lifetime,0,0.08,0.5396285121238522,,,
+pareto_curve,9%,9,Lifetime,0,0.09,0.5630160640239792,,,
+pareto_curve,10%,10,Lifetime,0,0.1,0.585760805141379,,,
+pareto_curve,11%,11,Lifetime,0,0.11,0.6079312268609168,,,
+pareto_curve,12%,12,Lifetime,0,0.12,0.6284014938665766,,,
+pareto_curve,13%,13,Lifetime,0,0.13,0.6488266898680796,,,
+pareto_curve,14%,14,Lifetime,0,0.14,0.6691032610460507,,,
+pareto_curve,15%,15,Lifetime,0,0.15,0.6864909045004783,,,
+pareto_curve,16%,16,Lifetime,0,0.16,0.7010365974150476,,,
+pareto_curve,17%,17,Lifetime,0,0.17,0.7141652583321663,,,
+pareto_curve,18%,18,Lifetime,0,0.18,0.7260587538294976,,,
+pareto_curve,19%,19,Lifetime,0,0.19,0.7371684698494555,,,
+pareto_curve,20%,20,Lifetime,0,0.2,0.7476183635668846,,,
+pareto_curve,21%,21,Lifetime,0,0.21,0.757231712559848,,,
+pareto_curve,22%,22,Lifetime,0,0.22,0.7660940684466717,,,
+pareto_curve,23%,23,Lifetime,0,0.23,0.7742548158505668,,,
+pareto_curve,24%,24,Lifetime,0,0.24,0.7818566402549489,,,
+pareto_curve,25%,25,Lifetime,0,0.25,0.7890076451873228,,,
+pareto_curve,26%,26,Lifetime,0,0.26,0.7957830690678417,,,
+pareto_curve,27%,27,Lifetime,0,0.27,0.8021997430724908,,,
+pareto_curve,28%,28,Lifetime,0,0.28,0.8084171988795251,,,
+pareto_curve,29%,29,Lifetime,0,0.29,0.8143349390926573,,,
+pareto_curve,30%,30,Lifetime,0,0.3,0.8200967560250497,,,
+pareto_curve,31%,31,Lifetime,0,0.31,0.8255553396007864,,,
+pareto_curve,32%,32,Lifetime,0,0.32,0.8308016956268456,,,
+pareto_curve,33%,33,Lifetime,0,0.33,0.8359553271313283,,,
+pareto_curve,34%,34,Lifetime,0,0.34,0.840791647271136,,,
+pareto_curve,35%,35,Lifetime,0,0.35000000000000003,0.8454732965338156,,,
+pareto_curve,36%,36,Lifetime,0,0.36,0.8500037813211704,,,
+pareto_curve,37%,37,Lifetime,0,0.37,0.8542634099757028,,,
+pareto_curve,38%,38,Lifetime,0,0.38,0.858363335595712,,,
+pareto_curve,39%,39,Lifetime,0,0.39,0.8624417515678523,,,
+pareto_curve,40%,40,Lifetime,0,0.4,0.8665113557779734,,,
+pareto_curve,41%,41,Lifetime,0,0.41000000000000003,0.8704260316584262,,,
+pareto_curve,42%,42,Lifetime,0,0.42,0.8741713102822685,,,
+pareto_curve,43%,43,Lifetime,0,0.43,0.8778439904763635,,,
+pareto_curve,44%,44,Lifetime,0,0.44,0.8814919476048672,,,
+pareto_curve,45%,45,Lifetime,0,0.45,0.8850228703841595,,,
+pareto_curve,46%,46,Lifetime,0,0.46,0.8885201194950245,,,
+pareto_curve,47%,47,Lifetime,0,0.47000000000000003,0.8920134784511742,,,
+pareto_curve,48%,48,Lifetime,0,0.48,0.8954986867066813,,,
+pareto_curve,49%,49,Lifetime,0,0.49,0.8988367126794932,,,
+pareto_curve,50%,50,Lifetime,0,0.5,0.9019996986373164,,,
+pareto_curve,51%,51,Lifetime,0,0.51,0.9051433997589315,,,
+pareto_curve,52%,52,Lifetime,0,0.52,0.9082868396209673,,,
+pareto_curve,53%,53,Lifetime,0,0.53,0.9113807004081179,,,
+pareto_curve,54%,54,Lifetime,0,0.54,0.9144084443162601,,,
+pareto_curve,55%,55,Lifetime,0,0.55,0.9174352444802579,,,
+pareto_curve,56%,56,Lifetime,0,0.56,0.9204345365519356,,,
+pareto_curve,57%,57,Lifetime,0,0.5700000000000001,0.923347221979489,,,
+pareto_curve,58%,58,Lifetime,0,0.58,0.9262129907161626,,,
+pareto_curve,59%,59,Lifetime,0,0.59,0.9289508346860007,,,
+pareto_curve,60%,60,Lifetime,0,0.6,0.9316743716351432,,,
+pareto_curve,61%,61,Lifetime,0,0.61,0.9343725475975184,,,
+pareto_curve,62%,62,Lifetime,0,0.62,0.9370020890347148,,,
+pareto_curve,63%,63,Lifetime,0,0.63,0.9396264822405687,,,
+pareto_curve,64%,64,Lifetime,0,0.64,0.942219960529566,,,
+pareto_curve,65%,65,Lifetime,0,0.65,0.9446293715397652,,,
+pareto_curve,66%,66,Lifetime,0,0.66,0.9469913254250336,,,
+pareto_curve,67%,67,Lifetime,0,0.67,0.9493322497828909,,,
+pareto_curve,68%,68,Lifetime,0,0.68,0.9516650274111962,,,
+pareto_curve,69%,69,Lifetime,0,0.6900000000000001,0.9539749374541125,,,
+pareto_curve,70%,70,Lifetime,0,0.7000000000000001,0.9562539663200224,,,
+pareto_curve,71%,71,Lifetime,0,0.71,0.9584705721735385,,,
+pareto_curve,72%,72,Lifetime,0,0.72,0.9606047744071416,,,
+pareto_curve,73%,73,Lifetime,0,0.73,0.9627023252703961,,,
+pareto_curve,74%,74,Lifetime,0,0.74,0.964791104859386,,,
+pareto_curve,75%,75,Lifetime,0,0.75,0.9668223873579711,,,
+pareto_curve,76%,76,Lifetime,0,0.76,0.9688023783670485,,,
+pareto_curve,77%,77,Lifetime,0,0.77,0.9707458868690508,,,
+pareto_curve,78%,78,Lifetime,0,0.78,0.9726285105505094,,,
+pareto_curve,79%,79,Lifetime,0,0.79,0.9744933878412688,,,
+pareto_curve,80%,80,Lifetime,0,0.8,0.9763271082141501,,,
+pareto_curve,81%,81,Lifetime,0,0.81,0.9780803478821722,,,
+pareto_curve,82%,82,Lifetime,0,0.8200000000000001,0.9798251781278264,,,
+pareto_curve,83%,83,Lifetime,0,0.8300000000000001,0.9815579099663753,,,
+pareto_curve,84%,84,Lifetime,0,0.84,0.983221552090982,,,
+pareto_curve,85%,85,Lifetime,0,0.85,0.9848127951642139,,,
+pareto_curve,86%,86,Lifetime,0,0.86,0.9863835589226176,,,
+pareto_curve,87%,87,Lifetime,0,0.87,0.9879124058260396,,,
+pareto_curve,88%,88,Lifetime,0,0.88,0.9893603406477424,,,
+pareto_curve,89%,89,Lifetime,0,0.89,0.990681340652328,,,
+pareto_curve,90%,90,Lifetime,0,0.9,0.9919577893352736,,,
+pareto_curve,91%,91,Lifetime,0,0.91,0.9932116666863462,,,
+pareto_curve,92%,92,Lifetime,0,0.92,0.9944083910481826,,,
+pareto_curve,93%,93,Lifetime,0,0.93,0.995574788028562,,,
+pareto_curve,94%,94,Lifetime,0,0.9400000000000001,0.9967411850089414,,,
+pareto_curve,95%,95,Lifetime,0,0.9500000000000001,0.9978772351999663,,,
+pareto_curve,96%,96,Lifetime,0,0.96,0.9988049204518245,,,
+pareto_curve,97%,97,Lifetime,0,0.97,0.9996564598918389,,,
+pareto_curve,98%,98,Lifetime,0,0.98,0.9999999999981868,,,
+pareto_curve,99%,99,Lifetime,0,0.99,0.9999999999981868,,,
+pareto_curve,100%,100,Lifetime,0,1.0,0.9999999999981868,,,
+pareto_curve,0%,0,Before 2016 cutoff,1,0.0,0.0,,,
+pareto_curve,1%,1,Before 2016 cutoff,1,0.01,0.1880352445710367,,,
+pareto_curve,2%,2,Before 2016 cutoff,1,0.02,0.27180650375947557,,,
+pareto_curve,3%,3,Before 2016 cutoff,1,0.03,0.33401870772387643,,,
+pareto_curve,4%,4,Before 2016 cutoff,1,0.04,0.38190618536935195,,,
+pareto_curve,5%,5,Before 2016 cutoff,1,0.05,0.42480608008715826,,,
+pareto_curve,6%,6,Before 2016 cutoff,1,0.06,0.4652782853510912,,,
+pareto_curve,7%,7,Before 2016 cutoff,1,0.07,0.500439640506832,,,
+pareto_curve,8%,8,Before 2016 cutoff,1,0.08,0.5270371334176608,,,
+pareto_curve,9%,9,Before 2016 cutoff,1,0.09,0.5510907953121845,,,
+pareto_curve,10%,10,Before 2016 cutoff,1,0.1,0.5751230962392003,,,
+pareto_curve,11%,11,Before 2016 cutoff,1,0.11,0.5972391138159786,,,
+pareto_curve,12%,12,Before 2016 cutoff,1,0.12,0.6188632867968327,,,
+pareto_curve,13%,13,Before 2016 cutoff,1,0.13,0.640437319347603,,,
+pareto_curve,14%,14,Before 2016 cutoff,1,0.14,0.6610300394740599,,,
+pareto_curve,15%,15,Before 2016 cutoff,1,0.15,0.6777123074515401,,,
+pareto_curve,16%,16,Before 2016 cutoff,1,0.16,0.6921510196655783,,,
+pareto_curve,17%,17,Before 2016 cutoff,1,0.17,0.7050667167430812,,,
+pareto_curve,18%,18,Before 2016 cutoff,1,0.18,0.7171860357162763,,,
+pareto_curve,19%,19,Before 2016 cutoff,1,0.19,0.72833003288823,,,
+pareto_curve,20%,20,Before 2016 cutoff,1,0.2,0.7387910127276335,,,
+pareto_curve,21%,21,Before 2016 cutoff,1,0.21,0.7484117112530435,,,
+pareto_curve,22%,22,Before 2016 cutoff,1,0.22,0.7572091602561978,,,
+pareto_curve,23%,23,Before 2016 cutoff,1,0.23,0.7654663031458565,,,
+pareto_curve,24%,24,Before 2016 cutoff,1,0.24,0.7731730596455347,,,
+pareto_curve,25%,25,Before 2016 cutoff,1,0.25,0.7804831279359811,,,
+pareto_curve,26%,26,Before 2016 cutoff,1,0.26,0.7873474853240102,,,
+pareto_curve,27%,27,Before 2016 cutoff,1,0.27,0.7940146528640738,,,
+pareto_curve,28%,28,Before 2016 cutoff,1,0.28,0.8003617080287774,,,
+pareto_curve,29%,29,Before 2016 cutoff,1,0.29,0.8064998331596739,,,
+pareto_curve,30%,30,Before 2016 cutoff,1,0.3,0.8123748059318412,,,
+pareto_curve,31%,31,Before 2016 cutoff,1,0.31,0.817954064014838,,,
+pareto_curve,32%,32,Before 2016 cutoff,1,0.32,0.8234448693645136,,,
+pareto_curve,33%,33,Before 2016 cutoff,1,0.33,0.8286164984858474,,,
+pareto_curve,34%,34,Before 2016 cutoff,1,0.34,0.8335775157215353,,,
+pareto_curve,35%,35,Before 2016 cutoff,1,0.35000000000000003,0.838420962941813,,,
+pareto_curve,36%,36,Before 2016 cutoff,1,0.36,0.8429847645268643,,,
+pareto_curve,37%,37,Before 2016 cutoff,1,0.37,0.8473506081038449,,,
+pareto_curve,38%,38,Before 2016 cutoff,1,0.38,0.8516646853831251,,,
+pareto_curve,39%,39,Before 2016 cutoff,1,0.39,0.8559754070247864,,,
+pareto_curve,40%,40,Before 2016 cutoff,1,0.4,0.8601873632776115,,,
+pareto_curve,41%,41,Before 2016 cutoff,1,0.41000000000000003,0.8642011427804863,,,
+pareto_curve,42%,42,Before 2016 cutoff,1,0.42,0.8680992144793259,,,
+pareto_curve,43%,43,Before 2016 cutoff,1,0.43,0.8719711731793864,,,
+pareto_curve,44%,44,Before 2016 cutoff,1,0.44,0.8757627218418039,,,
+pareto_curve,45%,45,Before 2016 cutoff,1,0.45,0.8794629120922359,,,
+pareto_curve,46%,46,Before 2016 cutoff,1,0.46,0.883157937641095,,,
+pareto_curve,47%,47,Before 2016 cutoff,1,0.47000000000000003,0.8868519535935019,,,
+pareto_curve,48%,48,Before 2016 cutoff,1,0.48,0.8904972252361582,,,
+pareto_curve,49%,49,Before 2016 cutoff,1,0.49,0.8939326994991881,,,
+pareto_curve,50%,50,Before 2016 cutoff,1,0.5,0.8972609678408812,,,
+pareto_curve,51%,51,Before 2016 cutoff,1,0.51,0.9005849720824273,,,
+pareto_curve,52%,52,Before 2016 cutoff,1,0.52,0.9039077153110857,,,
+pareto_curve,53%,53,Before 2016 cutoff,1,0.53,0.9071446789009305,,,
+pareto_curve,54%,54,Before 2016 cutoff,1,0.54,0.9103453434674622,,,
+pareto_curve,55%,55,Before 2016 cutoff,1,0.55,0.9135460080339939,,,
+pareto_curve,56%,56,Before 2016 cutoff,1,0.56,0.9166729693948233,,,
+pareto_curve,57%,57,Before 2016 cutoff,1,0.5700000000000001,0.9197501215485948,,,
+pareto_curve,58%,58,Before 2016 cutoff,1,0.58,0.9227066928755626,,,
+pareto_curve,59%,59,Before 2016 cutoff,1,0.59,0.9255866829684221,,,
+pareto_curve,60%,60,Before 2016 cutoff,1,0.6,0.9284662706445358,,,
+pareto_curve,61%,61,Before 2016 cutoff,1,0.61,0.9312599694817528,,,
+pareto_curve,62%,62,Before 2016 cutoff,1,0.62,0.9340351121695767,,,
+pareto_curve,63%,63,Before 2016 cutoff,1,0.63,0.936806797231407,,,
+pareto_curve,64%,64,Before 2016 cutoff,1,0.64,0.9394158512057198,,,
+pareto_curve,65%,65,Before 2016 cutoff,1,0.65,0.9419134796247612,,,
+pareto_curve,66%,66,Before 2016 cutoff,1,0.66,0.9443984013605895,,,
+pareto_curve,67%,67,Before 2016 cutoff,1,0.67,0.9468651948608774,,,
+pareto_curve,68%,68,Before 2016 cutoff,1,0.68,0.9493229545938104,,,
+pareto_curve,69%,69,Before 2016 cutoff,1,0.6900000000000001,0.9517455889905734,,,
+pareto_curve,70%,70,Before 2016 cutoff,1,0.7000000000000001,0.9541239681740349,,,
+pareto_curve,71%,71,Before 2016 cutoff,1,0.71,0.9564315885545188,,,
+pareto_curve,72%,72,Before 2016 cutoff,1,0.72,0.9586601515425774,,,
+pareto_curve,73%,73,Before 2016 cutoff,1,0.73,0.9608758394161051,,,
+pareto_curve,74%,74,Before 2016 cutoff,1,0.74,0.9630680075104114,,,
+pareto_curve,75%,75,Before 2016 cutoff,1,0.75,0.9651912722116551,,,
+pareto_curve,76%,76,Before 2016 cutoff,1,0.76,0.9672828785674861,,,
+pareto_curve,77%,77,Before 2016 cutoff,1,0.77,0.9693047363320688,,,
+pareto_curve,78%,78,Before 2016 cutoff,1,0.78,0.9712908407319479,,,
+pareto_curve,79%,79,Before 2016 cutoff,1,0.79,0.9732611716186573,,,
+pareto_curve,80%,80,Before 2016 cutoff,1,0.8,0.9751811065915743,,,
+pareto_curve,81%,81,Before 2016 cutoff,1,0.81,0.9770308544640116,,,
+pareto_curve,82%,82,Before 2016 cutoff,1,0.8200000000000001,0.978874782605385,,,
+pareto_curve,83%,83,Before 2016 cutoff,1,0.8300000000000001,0.9806974148550103,,,
+pareto_curve,84%,84,Before 2016 cutoff,1,0.84,0.9824516974020049,,,
+pareto_curve,85%,85,Before 2016 cutoff,1,0.85,0.9841267235014098,,,
+pareto_curve,86%,86,Before 2016 cutoff,1,0.86,0.9857865888726148,,,
+pareto_curve,87%,87,Before 2016 cutoff,1,0.87,0.9873948362805127,,,
+pareto_curve,88%,88,Before 2016 cutoff,1,0.88,0.988907446274637,,,
+pareto_curve,89%,89,Before 2016 cutoff,1,0.89,0.9902877032992748,,,
+pareto_curve,90%,90,Before 2016 cutoff,1,0.9,0.9916364091620822,,,
+pareto_curve,91%,91,Before 2016 cutoff,1,0.91,0.9929599506483798,,,
+pareto_curve,92%,92,Before 2016 cutoff,1,0.92,0.9941933473985238,,,
+pareto_curve,93%,93,Before 2016 cutoff,1,0.93,0.9954267441486677,,,
+pareto_curve,94%,94,Before 2016 cutoff,1,0.9400000000000001,0.9966601313972103,,,
+pareto_curve,95%,95,Before 2016 cutoff,1,0.9500000000000001,0.9978355155035916,,,
+pareto_curve,96%,96,Before 2016 cutoff,1,0.96,0.9987987335289846,,,
+pareto_curve,97%,97,Before 2016 cutoff,1,0.97,0.9996952978192403,,,
+pareto_curve,98%,98,Before 2016 cutoff,1,0.98,0.9999999999981318,,,
+pareto_curve,99%,99,Before 2016 cutoff,1,0.99,0.9999999999981318,,,
+pareto_curve,100%,100,Before 2016 cutoff,1,1.0,0.9999999999981318,,,
+pivot_buy_rate,ae,0,Payment type,0,,0.01890552623074437,,,37132.0
+pivot_buy_rate,db,1,Payment type,0,,0.014887838245649331,,,9941.0
+pivot_buy_rate,mc,2,Payment type,0,,0.01755690722197137,,,37649.0
+pivot_buy_rate,other,3,Payment type,0,,0.012145214521452145,,,7575.0
+pivot_buy_rate,vi,4,Payment type,0,,0.01556778060596108,,,60895.0
+pivot_buy_rate,ad,5,Campaign channel,0,,0.01504297994269341,,,33504.0
+pivot_buy_rate,insert_email,6,Campaign channel,0,,0.010722740565380867,,,7181.0
+pivot_buy_rate,mail,7,Campaign channel,0,,0.01483924154987634,,,1213.0
+pivot_buy_rate,other,8,Campaign channel,0,,0.019295558958652374,,,3265.0
+pivot_buy_rate,partner,9,Campaign channel,0,,0.02046445006552281,,,65626.0
+pivot_buy_rate,web,10,Campaign channel,0,,0.014708344294836534,,,41813.0
+pivot_buy_rate,1,11,Relative year,0,,0.0342099479891583,,,27302.0
+pivot_buy_rate,2,12,Relative year,0,,0.019867383332496106,,,39814.0
+pivot_buy_rate,3,13,Relative year,0,,0.015778790548044885,,,26111.0
+pivot_buy_rate,4,14,Relative year,0,,0.0180281388755149,,,18693.0
+pivot_buy_rate,5,15,Relative year,0,,0.013806706114398421,,,24336.0
+pivot_buy_rate,6,16,Relative year,0,,0.01358154782812317,,,17082.0
+pivot_buy_rate,7_plus,17,Relative year,0,,0.01271725307333616,,,7077.0
+pivot_buy_rate,apparel,18,Product group,0,,0.02097679838965992,,,9439.0
+pivot_buy_rate,artwork,19,Product group,0,,0.019310501505083205,,,35214.0
+pivot_buy_rate,book,20,Product group,0,,0.015447177836532934,,,69592.0
+pivot_buy_rate,calendar,21,Product group,0,,0.029675525843795857,,,6133.0
+pivot_buy_rate,freebie,22,Product group,0,,0.02840762357316254,,,19361.0
+pivot_buy_rate,game,23,Product group,0,,0.025632911392405065,,,9480.0
+pivot_buy_rate,occasion,24,Product group,0,,0.017700842742329092,,,30733.0
+pivot_buy_rate,other,25,Product group,0,,0.033420241763451056,,,4219.0
+value_by_groups,1 groups,0,,0,,71.50500206503978,,,111378.0
+value_by_groups,2 groups,1,,0,,96.75939767967678,,,26979.0
+value_by_groups,3+ groups,2,,0,,188.28400346921077,,,5765.0
+buy_rate_by_groups,1 groups,0,,0,,0.011025516708865306,,,111378.0
+buy_rate_by_groups,2 groups,1,,0,,0.02246191482263983,,,26979.0
+buy_rate_by_groups,3+ groups,2,,0,,0.058282740676496095,,,5765.0
+buy_rate_by_ship_delay,0-3 days,0,All households,0,,0.015511065626199309,,,62536.0
+buy_rate_by_ship_delay,4-7 days,1,All households,0,,0.016450880026277613,,,36533.0
+buy_rate_by_ship_delay,8-14 days,2,All households,0,,0.013949433304272014,,,21793.0
+buy_rate_by_ship_delay,15-30 days,3,All households,0,,0.01451756488392796,,,14603.0
+buy_rate_by_ship_delay,31+ days,4,All households,0,,0.009494037281463471,,,8637.0
+buy_rate_by_ship_delay,0-3 days,0,Ordered in 2015,1,,0.029526676487542432,,,15613.0
+buy_rate_by_ship_delay,4-7 days,1,Ordered in 2015,1,,0.04478389168547127,,,5761.0
+buy_rate_by_ship_delay,8-14 days,2,Ordered in 2015,1,,0.044985555096987206,,,2423.0
+buy_rate_by_ship_delay,15-30 days,3,Ordered in 2015,1,,0.042317708333333336,,,1536.0
+buy_rate_by_ship_delay,31+ days,4,Ordered in 2015,1,,0.019130434782608695,,,1725.0

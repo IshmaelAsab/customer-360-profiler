@@ -1,0 +1,244 @@
+grain,key,measure,value,value_type
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Customers,70648,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",First Order Date,2009-10-05T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Households,63755,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Last Data Date,2016-09-20T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Last Order Date,2016-09-12T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Line Revenue,4899896.11,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Order Lines,106460,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Orders,71971,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Revenue,4899896.11,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Units,150028,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Average Order Value,68.0815,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Average Unit Price,32.6599,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Orders PY,61402,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Orders YoY %,0.17212794371518844,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Revenue PY,3871744.37,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Revenue Rolling 12M,2835327.92,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Revenue YoY %,0.2655525886384901,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Revenue YTD,1754155.89,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Units per Order,2.084561837406733,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Active Households 12M,27302,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Average Recency Days,957.7990827721894,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Customers per Household,1.1081170104305544,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Female Share,0.4037906239383988,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Male Share,0.5109698788359189,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Multi-member Household Share,0.22545682691553603,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",New Households,57664,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Orders per Household,1.1081170104305544,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Repeat Household Rate,0.08159360050192142,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Repeat Households,5202,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Repeat Within 12M Rate,0.09696450282024197,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Returning Households,6091,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Revenue per Household,75.5081,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Unknown Gender Share,0.08523949722568226,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Channel Revenue Share,1.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Discounted Order Share,0.42221172416667824,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",First-Order AOV,68.3076,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",First-Order Revenue,3938890.25,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Free-Shipping Order Share,0.021355823873504605,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Households with First-Day Ties,517,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Payment Mix %,1.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Average Ship Delay Days,7.932819838436972,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Distinct Products per Order,1.4439843825985466,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Lines per Order,1.4792069027802865,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Max Ship Delay Days,625,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Multi-group Household Share,0.18916163438161712,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Orders Containing Products,71971,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Orders over $200,4337,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Product Group Revenue Share,1.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Ship Delay over 7 Days Order Share,0.30655402870600656,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Zero-Value Order Share,0.04011337899987495,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Holiday-Window Order Share,1.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Seasonality Index,10.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Weekend Order Share,0.18649759712813388,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Weekend Revenue Share,0.19008901598936145,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Weekend Shopper Score,0.011581930942048662,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Weekend Unit Share,0.17712528249307574,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Active ZIPs,9746,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Average Neighbourhood Bachelors Share,0.5183,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Average Neighbourhood Income,83312.5363,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Census Match Rate,0.9790395965685791,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Households per 10k Population,3.288427688541523,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",States Active,77,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Valid ZIP Rate,0.986383404426783,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Households Before Cutoff,144348,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Invalid Tenure Subscribers,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Invalid ZIP Orders,980,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Leakage Gap Households,2177,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Leakage Gap Share,0.015081608335411644,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Negative Ship Delay Lines,4,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Order-Line Reconciliation Difference,0,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Orders Before Cutoff,177486,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Subscribers Outside Survival Scope,766741,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Unknown-Customer Orders,1323,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",AOV 95% CI Lower,66.8251,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",AOV 95% CI Upper,69.3379,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Median Household Revenue,26,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Median Order Value,25.15,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Order Value Std Dev,171.9557,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",P90 Household Revenue,175.5,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""Yes""}",Top 20% Household Revenue Share,0.7382260318601825,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Customers,118911,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",First Order Date,2009-10-04T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Households,103936,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Last Data Date,2016-09-20T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Last Order Date,2016-09-20T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Line Revenue,8809000.19,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Order Lines,179557,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Orders,121012,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Revenue,8809000.19,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Units,285356,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Average Order Value,72.7944,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Average Unit Price,30.8702,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Orders PY,103075,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Orders YoY %,0.17401891826340044,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Revenue PY,7001824.01,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Revenue Rolling 12M,2835327.92,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Revenue YoY %,0.2581007716587838,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Revenue YTD,1754155.89,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Units per Order,2.358080190394341,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Active Households 12M,27302,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Average Recency Days,957.7990827721894,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Customers per Household,1.1440790486453203,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Female Share,0.4065813928063846,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Male Share,0.5077915415731094,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Multi-member Household Share,0.18303571428571427,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",New Households,98594,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Orders per Household,1.1440790486453203,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Repeat Household Rate,0.10373691502463055,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Repeat Households,10782,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Repeat Within 12M Rate,0.09055164596419969,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Returning Households,5342,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Revenue per Household,82.576,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Unknown Gender Share,0.0856270656205061,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Channel Revenue Share,1.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Discounted Order Share,0.4148927379102899,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",First-Order AOV,71.4164,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",First-Order Revenue,7041224.12,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Free-Shipping Order Share,0.013122665520774799,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Households with First-Day Ties,848,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Payment Mix %,1.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Average Ship Delay Days,7.840106484291896,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Distinct Products per Order,1.444732753776485,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Lines per Order,1.4837949955376326,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Max Ship Delay Days,618,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Multi-group Household Share,0.21522860221674878,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Orders Containing Products,121012,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Orders over $200,8057,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Product Group Revenue Share,1.0,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Ship Delay over 7 Days Order Share,0.2963838297028394,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Zero-Value Order Share,0.05157339767956897,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Holiday-Window Order Share,0.5947426701484151,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Seasonality Index,11.999999999455103,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Weekend Order Share,0.23364787272046075,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Weekend Revenue Share,0.24160392713080417,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Weekend Shopper Score,0.029943317347760023,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Weekend Unit Share,0.23564309929338725,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Active ZIPs,11575,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Average Neighbourhood Bachelors Share,0.5203,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Average Neighbourhood Income,83478.2096,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Census Match Rate,0.9792704469914519,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Households per 10k Population,4.830161289669384,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",States Active,84,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Valid ZIP Rate,0.987034343701451,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Households Before Cutoff,144348,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Invalid Tenure Subscribers,1,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Invalid ZIP Orders,1569,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Leakage Gap Households,2177,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Leakage Gap Share,0.015081608335411644,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Negative Ship Delay Lines,40,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Order-Line Reconciliation Difference,0,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Orders Before Cutoff,177486,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Subscribers Outside Survival Scope,1357230,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Unknown-Customer Orders,2101,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",AOV 95% CI Lower,71.7237,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",AOV 95% CI Upper,73.8651,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Median Household Revenue,26.95,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Median Order Value,25.95,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Order Value Std Dev,190.0285,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",P90 Household Revenue,195,decimal
+holiday_window,"{""Calendar[IsHolidayWindow]"": ""No""}",Top 20% Household Revenue Share,0.7485714460685803,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Customers,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",First Order Date,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Households,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Last Data Date,2016-09-20T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Last Order Date,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Line Revenue,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Order Lines,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Orders,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Revenue,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Selected Cutoff,2016-01-01T00:00:00,datetime
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Units,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Average Order Value,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Average Unit Price,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Orders PY,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Orders YoY %,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Revenue PY,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Revenue Rolling 12M,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Revenue YoY %,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Revenue YTD,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Units per Order,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Active Households 12M,27302,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Average Recency Days,957.7990827721894,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Customers per Household,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Female Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Male Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Multi-member Household Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",New Households,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Orders per Household,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Repeat Household Rate,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Repeat Households,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Repeat Within 12M Rate,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Returning Households,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Revenue per Household,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Unknown Gender Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Channel Revenue Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Discounted Order Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",First-Order AOV,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",First-Order Revenue,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Free-Shipping Order Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Households with First-Day Ties,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Payment Mix %,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Average Ship Delay Days,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Distinct Products per Order,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Lines per Order,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Max Ship Delay Days,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Multi-group Household Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Orders Containing Products,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Orders over $200,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Product Group Revenue Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Ship Delay over 7 Days Order Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Zero-Value Order Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Holiday-Window Order Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Seasonality Index,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Weekend Order Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Weekend Revenue Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Weekend Shopper Score,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Weekend Unit Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Active ZIPs,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Average Neighbourhood Bachelors Share,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Average Neighbourhood Income,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Census Match Rate,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Households per 10k Population,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",States Active,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Valid ZIP Rate,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Households Before Cutoff,144348,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Invalid Tenure Subscribers,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Invalid ZIP Orders,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Leakage Gap Households,2177,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Leakage Gap Share,0.015081608335411644,double
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Negative Ship Delay Lines,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Order-Line Reconciliation Difference,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Orders Before Cutoff,177486,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Subscribers Outside Survival Scope,181,int
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Unknown-Customer Orders,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",AOV 95% CI Lower,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",AOV 95% CI Upper,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Median Household Revenue,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Median Order Value,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Order Value Std Dev,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",P90 Household Revenue,,blank
+holiday_window,"{""Calendar[IsHolidayWindow]"": null}",Top 20% Household Revenue Share,,blank

@@ -1,0 +1,208 @@
+/// Python analytics per household at the 2016-01-01 cutoff (one row per household with an order before the cutoff; 144,348 rows): segment, propensity score and decile, expected next-year value, value tier, RFM scores and selected signature features. Related 1:1 (both directions) to Households. Source: _PythonNotebook\outputs\customer_analytics.csv (notebooks 05, 06, 11, 13, 14).
+table 'Customer Analytics'
+	lineageTag: e5081b6b-04b4-428f-9f62-4878c662b37d
+
+	column HouseholdId
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 185739df-538a-4841-9440-1ae4f1916115
+		summarizeBy: none
+		sourceColumn: HouseholdId
+
+	/// Behavioural segment (k-means on cutoff-aware signature pivots, notebook 11), named from its centre.
+	column Segment
+		dataType: string
+		lineageTag: 1650d215-66ab-40d0-bfdd-64625765f8b5
+		sourceColumn: Segment
+		sortByColumn: SegmentSort
+
+	column SegmentSort
+		dataType: int64
+		isHidden
+		lineageTag: 076ae4ae-e866-42a3-b875-084603b5754c
+		summarizeBy: none
+		sourceColumn: SegmentSort
+
+	/// Calibrated probability of ordering in the 12 months after the cutoff (notebook 13; out-of-time AUC 0.721).
+	column PropensityScore
+		dataType: double
+		isHidden
+		lineageTag: 42a06f9a-b844-48bb-a56a-b4533ef669ad
+		sourceColumn: PropensityScore
+
+	column PropensityDecile
+		dataType: int64
+		isHidden
+		lineageTag: 158d105c-efe9-47e4-b42f-0ec811e80644
+		summarizeBy: none
+		sourceColumn: PropensityDecile
+
+	/// Expected next-12-month revenue = propensity x expected spend given purchase (notebook 13). Upper bound: the 2015 back-test realised 79-89% of expected.
+	column ExpectedValue
+		dataType: double
+		isHidden
+		lineageTag: 21ce5977-1187-471c-afc1-cde7f4df861f
+		sourceColumn: ExpectedValue
+
+	/// High (top 10% by expected value), Medium (next 30%), Low (remaining 60%).
+	column ValueTier
+		dataType: string
+		lineageTag: aac31f1b-6d01-43cb-bd8a-83ff09e21f89
+		sourceColumn: ValueTier
+		sortByColumn: ValueTierSort
+
+	column ValueTierSort
+		dataType: int64
+		isHidden
+		lineageTag: 93835b5b-5211-4478-88e0-9382b6458bda
+		summarizeBy: none
+		sourceColumn: ValueTierSort
+
+	/// RFM recency quintile score at the cutoff (5 = most recent).
+	column RecencyScore
+		dataType: int64
+		lineageTag: 3beedd4c-caa0-475e-b7c2-af60c98f536e
+		summarizeBy: none
+		sourceColumn: RecencyScore
+
+	/// RFM frequency score (fixed breaks 1, 2, 3, 4-5, 6+ orders; 86% of households have one order).
+	column FrequencyScore
+		dataType: int64
+		lineageTag: 6827aa2c-b6b3-45e7-baa7-a2bc93fe5240
+		summarizeBy: none
+		sourceColumn: FrequencyScore
+
+	/// RFM monetary quintile score (5 = highest pre-cutoff revenue).
+	column MonetaryScore
+		dataType: int64
+		lineageTag: 879cc303-0140-43a8-b1a7-96951901f948
+		summarizeBy: none
+		sourceColumn: MonetaryScore
+
+	/// Pre-cutoff revenue tier: Top 20%, Next 30%, Bottom 50% of households.
+	column RevenueTier
+		dataType: string
+		lineageTag: af8c6e35-d894-499d-8c97-48ba603e1aa0
+		sourceColumn: RevenueTier
+		sortByColumn: RevenueTierSort
+
+	column RecencyDays
+		dataType: int64
+		isHidden
+		lineageTag: 26f5a30c-63d7-4309-8cf5-e28ed4b95830
+		sourceColumn: RecencyDays
+
+	column OrdersBeforeCutoff
+		dataType: int64
+		isHidden
+		lineageTag: 151ca88b-7e13-430f-af29-9dd151bc1bbb
+		sourceColumn: OrdersBeforeCutoff
+
+	column RevenueBeforeCutoff
+		dataType: double
+		isHidden
+		lineageTag: 75a1a2d6-e8d4-46bd-bb42-23e889d105fa
+		sourceColumn: RevenueBeforeCutoff
+
+	column AovBeforeCutoff
+		dataType: double
+		isHidden
+		lineageTag: 26fed585-e3d3-491e-88e1-c2cd98952ee6
+		sourceColumn: AovBeforeCutoff
+
+	column OrdersPerYear
+		dataType: double
+		isHidden
+		lineageTag: d595c5d3-1c7c-4811-986b-74f410e888b4
+		sourceColumn: OrdersPerYear
+
+	column ProductGroups
+		dataType: double
+		isHidden
+		lineageTag: ddb4ee01-ffa2-41e0-8f37-6a88059d9e46
+		summarizeBy: none
+		sourceColumn: ProductGroups
+
+	column WeekendShareRaw
+		dataType: double
+		isHidden
+		lineageTag: f7e97c9f-7ac1-4ccc-93eb-11bd8d4573f3
+		sourceColumn: WeekendShareRaw
+
+	/// Weekend order share shrunk to the base rate with an empirical-Bayes prior (k ~ 9.7; notebook 06).
+	column WeekendShareShrunk
+		dataType: double
+		isHidden
+		lineageTag: 28e950f1-eed3-446e-8f51-737c0dd4758c
+		sourceColumn: WeekendShareShrunk
+
+	column MilesFromCentroid
+		dataType: double
+		isHidden
+		lineageTag: 33a09b1b-0709-47eb-bc04-50cfd62862c2
+		sourceColumn: MilesFromCentroid
+
+	column NeighbourhoodIncome
+		dataType: double
+		isHidden
+		lineageTag: 55fc89cf-baf2-4cbe-a168-66f9fc89e131
+		sourceColumn: NeighbourhoodIncome
+
+	/// Yes for the single household with 746 customer records (flagged, not removed).
+	column IsOutlierHousehold
+		dataType: string
+		lineageTag: 5f9a7448-7855-42a0-ad08-d52b74957e10
+		sourceColumn: IsOutlierHousehold
+
+	column Cutoff
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: a272587a-1f8e-427b-9b4c-f02d80195433
+		summarizeBy: none
+		sourceColumn: Cutoff
+
+	column RevenueTierSort
+		dataType: int64
+		isHidden
+		lineageTag: d478f3bd-ae64-49c9-9561-db6e7f187e70
+		summarizeBy: none
+		sourceColumn: RevenueTierSort
+
+	/// Propensity decile (Decile 01 = highest scores).
+	column PropensityDecileLabel
+		dataType: string
+		lineageTag: 7b48f6ed-be1a-4109-953c-d225607d71f5
+		sourceColumn: PropensityDecileLabel
+		sortByColumn: PropensityDecile
+
+	/// RFM cell, e.g. R5 F2 M4.
+	column RFMCell
+		dataType: string
+		lineageTag: 5c94b2a4-2bdc-4b84-88fb-775633789377
+		sourceColumn: RFMCell
+		sortByColumn: RFMCellSort
+
+	column RFMCellSort
+		dataType: int64
+		isHidden
+		lineageTag: 0a4d70e2-7d2b-4061-b2f7-b981d7603766
+		summarizeBy: none
+		sourceColumn: RFMCellSort
+
+	partition 'Customer Analytics' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("customer_analytics", {"HouseholdId", "Segment", "SegmentSort", "PropensityScore", "PropensityDecile", "ExpectedValue", "ValueTier", "ValueTierSort", "R", "F", "M", "value_tier", "recency_days", "n_orders", "revenue", "aov", "orders_per_year", "n_groups", "wk_order_share", "wk_order_share_shrunk_eb", "miles_from_centroid", "MedianHHInc", "is_outlier_household", "Cutoff"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"HouseholdId", Int64.Type}, {"Segment", type text}, {"SegmentSort", Int64.Type}, {"PropensityScore", type number}, {"PropensityDecile", Int64.Type}, {"ExpectedValue", type number}, {"ValueTier", type text}, {"ValueTierSort", Int64.Type}, {"R", Int64.Type}, {"F", Int64.Type}, {"M", Int64.Type}, {"value_tier", type text}, {"recency_days", Int64.Type}, {"n_orders", Int64.Type}, {"revenue", type number}, {"aov", type number}, {"orders_per_year", type number}, {"n_groups", type number}, {"wk_order_share", type number}, {"wk_order_share_shrunk_eb", type number}, {"miles_from_centroid", type number}, {"MedianHHInc", type number}, {"is_outlier_household", type text}, {"Cutoff", type date}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"R", "RecencyScore"}, {"F", "FrequencyScore"}, {"M", "MonetaryScore"}, {"value_tier", "RevenueTier"}, {"recency_days", "RecencyDays"}, {"n_orders", "OrdersBeforeCutoff"}, {"revenue", "RevenueBeforeCutoff"}, {"aov", "AovBeforeCutoff"}, {"orders_per_year", "OrdersPerYear"}, {"n_groups", "ProductGroups"}, {"wk_order_share", "WeekendShareRaw"}, {"wk_order_share_shrunk_eb", "WeekendShareShrunk"}, {"miles_from_centroid", "MilesFromCentroid"}, {"MedianHHInc", "NeighbourhoodIncome"}, {"is_outlier_household", "IsOutlierHousehold"}}),
+				    Outlier = Table.TransformColumns(Renamed, {{"IsOutlierHousehold", each if _ = "True" then "Yes" else "No", type text}}),
+				    TierSort = Table.AddColumn(Outlier, "RevenueTierSort", each if [RevenueTier] = "Top 20%" then 1 else if [RevenueTier] = "Next 30%" then 2 else 3, Int64.Type),
+				    DecileLabel = Table.AddColumn(TierSort, "PropensityDecileLabel", each "Decile " & Text.PadStart(Text.From([PropensityDecile]), 2, "0"), type text),
+				    RfmCell = Table.AddColumn(DecileLabel, "RFMCell", each "R" & Text.From([RecencyScore]) & " F" & Text.From([FrequencyScore]) & " M" & Text.From([MonetaryScore]), type text),
+				    RfmSort = Table.AddColumn(RfmCell, "RFMCellSort", each [RecencyScore] * 100 + [FrequencyScore] * 10 + [MonetaryScore], Int64.Type)
+				in
+				    RfmSort
+

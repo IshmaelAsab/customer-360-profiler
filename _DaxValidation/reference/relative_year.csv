@@ -1,0 +1,43 @@
+grain,key,measure,value,value_type
+relative_year,"{""Relative Year[Relative Year]"": ""Year 1""}",Declining ZIPs,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 1""}",Year 1 Index,1.191370460229647,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 1""}",Year 1/2 Growth,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 1""}",Years of Declining Sales,0,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 1""}",ZIP Households (Relative Year),27288,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 1""}",ZIP Slope,3850.5,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 2""}",Declining ZIPs,8031,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 2""}",Year 1 Index,1.191370460229647,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 2""}",Year 1/2 Growth,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 2""}",Years of Declining Sales,1,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 2""}",ZIP Households (Relative Year),39793,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 2""}",ZIP Slope,3850.5,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 3""}",Declining ZIPs,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 3""}",Year 1 Index,1.191370460229647,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 3""}",Year 1/2 Growth,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 3""}",Years of Declining Sales,0,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 3""}",ZIP Households (Relative Year),26085,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 3""}",ZIP Slope,3850.5,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 4""}",Declining ZIPs,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 4""}",Year 1 Index,1.191370460229647,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 4""}",Year 1/2 Growth,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 4""}",Years of Declining Sales,0,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 4""}",ZIP Households (Relative Year),18682,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 4""}",ZIP Slope,3850.5,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 5""}",Declining ZIPs,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 5""}",Year 1 Index,1.191370460229647,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 5""}",Year 1/2 Growth,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 5""}",Years of Declining Sales,0,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 5""}",ZIP Households (Relative Year),24326,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 5""}",ZIP Slope,3850.5,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 6""}",Declining ZIPs,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 6""}",Year 1 Index,1.191370460229647,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 6""}",Year 1/2 Growth,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 6""}",Years of Declining Sales,0,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 6""}",ZIP Households (Relative Year),17082,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 6""}",ZIP Slope,3850.5,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 7+""}",Declining ZIPs,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 7+""}",Year 1 Index,1.191370460229647,double
+relative_year,"{""Relative Year[Relative Year]"": ""Year 7+""}",Year 1/2 Growth,,blank
+relative_year,"{""Relative Year[Relative Year]"": ""Year 7+""}",Years of Declining Sales,0,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Households (Relative Year),7077,int
+relative_year,"{""Relative Year[Relative Year]"": ""Year 7+""}",ZIP Slope,3850.5,double

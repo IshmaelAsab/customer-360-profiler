@@ -1,0 +1,100 @@
+/// Long table of notebook results: one row per plotted point or table cell, keyed by ResultSet, Item and Series (873 rows, 59 result sets). Disconnected: filter each visual to one ResultSet. Source: _PythonNotebook\outputs\c360_results.csv.
+table 'C360 Results'
+	lineageTag: ee77c3b4-af57-46b1-b4e5-e9a2cab27cff
+
+	/// Result set name (one chart or table), e.g. repeat_by_spend_band, 13_decile_lift.
+	column ResultSet
+		dataType: string
+		lineageTag: bd540fbd-0923-4898-a343-b9e669860a23
+		sourceColumn: ResultSet
+
+	column ItemRaw
+		dataType: string
+		isHidden
+		lineageTag: 3fe55d60-37bb-47df-b9b9-3ec9e3f8ecbb
+		sourceColumn: ItemRaw
+
+	column ItemSortLocal
+		dataType: double
+		isHidden
+		lineageTag: 52e1db5c-32b0-417b-9e35-dc84e7fb6555
+		summarizeBy: none
+		sourceColumn: ItemSortLocal
+
+	/// Series within the result set ((all) when single-series).
+	column Series
+		dataType: string
+		lineageTag: 00b594dd-63d8-4058-aad7-4ce8186e0b77
+		sourceColumn: Series
+		sortByColumn: SeriesSort
+
+	column SeriesSort
+		dataType: int64
+		isHidden
+		lineageTag: 01394c25-c4e4-42ab-afd6-d06fcd2e648c
+		summarizeBy: none
+		sourceColumn: SeriesSort
+
+	column X
+		dataType: double
+		isHidden
+		lineageTag: 677e1e8d-a547-4175-a64c-b27079a641cc
+		summarizeBy: none
+		sourceColumn: X
+
+	column Value
+		dataType: double
+		isHidden
+		lineageTag: b75391ac-a4ac-4f25-b78b-fa5d944f74c9
+		sourceColumn: Value
+
+	column Lower
+		dataType: double
+		isHidden
+		lineageTag: 6c7ab035-bc10-47c8-8a2d-1b0185abc978
+		sourceColumn: Lower
+
+	column Upper
+		dataType: double
+		isHidden
+		lineageTag: 0765f892-ca63-4050-8d5f-10b7c366e95f
+		sourceColumn: Upper
+
+	column N
+		dataType: double
+		isHidden
+		lineageTag: cf1abf2f-5287-48f2-a303-7f4af67b639b
+		sourceColumn: N
+
+	/// Notebook that produced the result.
+	column Notebook
+		dataType: int64
+		lineageTag: f51192cd-9dc5-4813-b1fc-c64af51386c0
+		summarizeBy: none
+		sourceColumn: Notebook
+
+	/// Category on the chart axis. Some labels carry invisible zero-width suffixes so each result set keeps its own order.
+	column Item
+		dataType: string
+		lineageTag: 5b02c89c-fbd0-4fe4-9e5a-70821365c238
+		sourceColumn: Item
+		sortByColumn: ItemSort
+
+	column ItemSort
+		dataType: double
+		isHidden
+		lineageTag: 1d2dd0cf-16f9-4708-8ebe-a877e15be6ee
+		summarizeBy: none
+		sourceColumn: ItemSort
+
+	partition 'C360 Results' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("c360_results"),
+				    Typed = Table.TransformColumnTypes(Source, {{"result_set", type text}, {"item", type text}, {"item_sort", type number}, {"series", type text}, {"series_sort", Int64.Type}, {"x", type number}, {"value", type number}, {"lower", type number}, {"upper", type number}, {"n", type number}, {"notebook", Int64.Type}, {"item_label", type text}, {"item_label_sort", type number}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"result_set", "ResultSet"}, {"item", "ItemRaw"}, {"item_sort", "ItemSortLocal"}, {"series", "Series"}, {"series_sort", "SeriesSort"}, {"x", "X"}, {"value", "Value"}, {"lower", "Lower"}, {"upper", "Upper"}, {"n", "N"}, {"notebook", "Notebook"}, {"item_label", "Item"}, {"item_label_sort", "ItemSort"}}),
+				    Series = Table.TransformColumns(Renamed, {{"Series", each if _ = null then "(all)" else _, type text}})
+				in
+				    Series
+

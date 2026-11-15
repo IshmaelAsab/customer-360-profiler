@@ -1,0 +1,11 @@
+quintile,households,mean_aov,median_aov,lo,hi,measure,q_sort
+Q1,28170,58.19990474471032,24.9,2499.0,53454.0,Median household income,0
+Q2,28172,58.101259502915234,25.0,53455.0,70438.0,Median household income,1
+Q3,28143,64.1158378732785,25.95,70441.0,89105.0,Median household income,2
+Q4,28598,70.37102121491175,25.95,89133.0,107976.0,Median household income,3
+Q5,27709,77.37590142854748,26.95,107984.0,250001.0,Median household income,4
+Q1,28235,52.8175350043905,24.95,0.0,0.33,Bachelor's degree or more,0
+Q2,28220,55.48605596724816,24.95,0.331,0.467,Bachelor's degree or more,1
+Q3,28412,64.27973453126995,25.95,0.468,0.59,Bachelor's degree or more,2
+Q4,28235,72.27002367895017,25.95,0.591,0.716,Bachelor's degree or more,3
+Q5,27866,83.47605204560725,26.95,0.717,1.0,Bachelor's degree or more,4

@@ -1,0 +1,73 @@
+grain,key,measure,value,value_type
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Active Subscribers,1172022,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Average Monthly Fee,39.3571,decimal
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Average Tenure Days,797.7103830630215,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Early Stop Rate 90 Days,0.08387981697562874,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Hazard,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Involuntary Stop Share,0.26440950495745463,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Migration Stop Share,0.004985069268802115,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Retention 365 Days,0.7275894562075393,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Stop Rate,0.5761804887574221,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Stopped Subscribers,1593358,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Stops at Tenure,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Subscribers,2765380,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Subscribers at Risk,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Survival,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Voluntary Stop Share,0.7306054257737432,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Subscribers Outside Survival Scope,1183692,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Invalid Tenure Subscribers,1,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Dealer""}",Headline Subscribers,"1,172,022 active subscribers; 72.8% of new starts survive their first year; 73% of stops are voluntary.",text
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Active Subscribers,387095,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Average Monthly Fee,38.7445,decimal
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Average Tenure Days,659.3015526440329,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Early Stop Rate 90 Days,0.18379023226371913,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Hazard,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Involuntary Stop Share,0.40316207591272796,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Migration Stop Share,0.006353825570438703,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Retention 365 Days,0.617100422236466,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Stop Rate,0.49810897049423486,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Stopped Subscribers,384178,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Stops at Tenure,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Subscribers,771273,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Subscribers at Risk,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Survival,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Voluntary Stop Share,0.5904840985168334,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Subscribers Outside Survival Scope,253690,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Invalid Tenure Subscribers,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Mail""}",Headline Subscribers,"387,095 active subscribers; 61.7% of new starts survive their first year; 59% of stops are voluntary.",text
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Active Subscribers,314657,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Average Monthly Fee,38.2674,decimal
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Average Tenure Days,892.7941582113599,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Early Stop Rate 90 Days,0.13730863536150661,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Hazard,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Involuntary Stop Share,0.3533195005054949,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Migration Stop Share,0.005470942237438893,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Retention 365 Days,0.6450442673405318,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Stop Rate,0.5576298541539552,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Stopped Subscribers,396641,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Stops at Tenure,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Subscribers,711298,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Subscribers at Risk,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Survival,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Voluntary Stop Share,0.6412095572570662,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Subscribers Outside Survival Scope,360157,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Invalid Tenure Subscribers,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Chain""}",Headline Subscribers,"314,657 active subscribers; 64.5% of new starts survive their first year; 64% of stops are voluntary.",text
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Active Subscribers,517185,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Average Monthly Fee,40.4775,decimal
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Average Tenure Days,804.6791858773548,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Early Stop Rate 90 Days,0.06983183913622337,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Hazard,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Involuntary Stop Share,0.24473834512494264,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Migration Stop Share,0.009752425726067104,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Retention 365 Days,0.8186230340158946,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Stop Rate,0.3693511884148453,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Stopped Subscribers,302899,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Stops at Tenure,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Subscribers,820084,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Subscribers at Risk,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Survival,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Voluntary Stop Share,0.7455092291489902,double
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Subscribers Outside Survival Scope,326613,int
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Invalid Tenure Subscribers,,blank
+subscriber_channel,"{""Subscribers[Channel]"": ""Store""}",Headline Subscribers,"517,185 active subscribers; 81.9% of new starts survive their first year; 75% of stops are voluntary.",text

@@ -1,0 +1,48 @@
+relationship Orders_CustomerId_Customers
+	fromColumn: Orders.CustomerId
+	toColumn: Customers.CustomerId
+
+relationship Customers_HouseholdId_Households
+	fromColumn: Customers.HouseholdId
+	toColumn: Households.HouseholdId
+
+relationship Orders_OrderDate_Calendar
+	fromColumn: Orders.OrderDate
+	toColumn: Calendar.Date
+
+relationship OrderLines_ShipDate_Calendar
+	isActive: false
+	fromColumn: OrderLines.ShipDate
+	toColumn: Calendar.Date
+
+relationship Orders_ZipKey_ZipCensus
+	fromColumn: Orders.ZipKey
+	toColumn: ZipCensus.zcta5
+
+relationship Orders_CampaignId_Campaigns
+	fromColumn: Orders.CampaignId
+	toColumn: Campaigns.CampaignId
+
+relationship OrderLines_OrderId_Orders
+	fromColumn: OrderLines.OrderId
+	toColumn: Orders.OrderId
+
+relationship OrderLines_ProductId_Products
+	fromColumn: OrderLines.ProductId
+	toColumn: Products.ProductId
+
+relationship Subscribers_StartDate_Calendar
+	fromColumn: Subscribers.StartDate
+	toColumn: Calendar.Date
+
+relationship Subscribers_StopDate_Calendar
+	isActive: false
+	fromColumn: Subscribers.StopDate
+	toColumn: Calendar.Date
+
+relationship CustomerAnalytics_HouseholdId_Households
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Customer Analytics'.HouseholdId
+	toColumn: Households.HouseholdId
+

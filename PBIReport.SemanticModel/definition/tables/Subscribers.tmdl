@@ -1,0 +1,114 @@
+/// Subscription business (5,068,035 subscribers). Grain: one subscriber. Stops are recorded only from 2004-01-01, so survival measures use the reference left-truncation rule: InSurvivalScope = Yes when StartDate >= 2004-01-01 (Smallville >= 2004-10-27) and Tenure >= 0. SubscriberId is not loaded.
+table Subscribers
+	lineageTag: 3bce231f-a4b4-4d01-96d6-d05e997d851d
+
+	column RatePlanSort
+		dataType: int64
+		isHidden
+		lineageTag: 55f28ade-bebb-463a-b134-8f7eec73002f
+		summarizeBy: none
+		sourceColumn: RatePlanSort
+
+	/// Rate plan: Bottom, Middle, Top.
+	column RatePlan
+		dataType: string
+		lineageTag: 142a960f-5dbf-4a77-bd16-643ae526a41d
+		sourceColumn: RatePlan
+		sortByColumn: RatePlanSort
+
+	column MonthlyFee
+		dataType: decimal
+		isHidden
+		formatString: \$#,0.00
+		lineageTag: 12071377-8442-4254-8541-961cd08a756c
+		sourceColumn: MonthlyFee
+
+	/// Market: Gotham, Metropolis, Smallville.
+	column Market
+		dataType: string
+		lineageTag: 73f3aa28-a5f5-44ec-8a53-65177515b701
+		sourceColumn: Market
+
+	/// Acquisition channel: Dealer, Store, Mail, Chain.
+	column Channel
+		dataType: string
+		lineageTag: 6dcd36cd-7198-43f1-bf64-2076815db379
+		sourceColumn: Channel
+
+	column StartDate
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 0e272503-03f8-4766-8632-6ef62f2302d0
+		summarizeBy: none
+		sourceColumn: StartDate
+
+	column StopDate
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: 50363bcd-c3ed-48cc-b142-d3f15957da6a
+		summarizeBy: none
+		sourceColumn: StopDate
+
+	column StopType
+		dataType: string
+		isHidden
+		lineageTag: af7400e5-0255-4146-b9f7-f914d69892c6
+		sourceColumn: StopType
+
+	/// Days from start to stop (stopped) or to the extract date (active).
+	column Tenure
+		dataType: int64
+		isHidden
+		lineageTag: b44d9642-2ed2-4029-bfb0-73e48bbb34e6
+		summarizeBy: none
+		sourceColumn: Tenure
+
+	column IsActive
+		dataType: int64
+		isHidden
+		lineageTag: bd02440b-479c-4d3b-b286-7ee209924f08
+		summarizeBy: none
+		sourceColumn: IsActive
+
+	/// Voluntary, Involuntary, Migration, or Active (not stopped).
+	column StopTypeName
+		dataType: string
+		lineageTag: 5ef6f438-892e-4dff-8f60-725ccf887060
+		sourceColumn: StopTypeName
+
+	/// Yes when the subscriber enters the survival analysis under the left-truncation rule (start on/after 2004-01-01; Smallville on/after 2004-10-27; tenure >= 0). No otherwise, including the 144 subscribers with no start date or tenure.
+	column InSurvivalScope
+		dataType: string
+		lineageTag: f32e0f2e-0495-4550-8aa5-d1b2f5792314
+		sourceColumn: InSurvivalScope
+
+	column TenureBandSort
+		dataType: int64
+		isHidden
+		lineageTag: 4194d1c7-308a-411b-acd3-7d62386b6a9a
+		summarizeBy: none
+		sourceColumn: TenureBandSort
+
+	/// Tenure window: 0-30, 31-90, 91-180, 181-365 days, 1-2 years, 2+ years; Invalid for negative or missing tenure.
+	column TenureBand
+		dataType: string
+		lineageTag: 0fb20944-5432-4aca-8d7a-75b3eb2cc4a2
+		sourceColumn: TenureBand
+		sortByColumn: TenureBandSort
+
+	partition Subscribers = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("Subscribers", {"RatePlan", "MonthlyFee", "Market", "Channel", "StartDate", "StopDate", "StopType", "Tenure", "IsActive"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"RatePlan", type text}, {"MonthlyFee", Currency.Type}, {"Market", type text}, {"Channel", type text}, {"StartDate", type date}, {"StopDate", type date}, {"StopType", type text}, {"Tenure", Int64.Type}, {"IsActive", Int64.Type}}, "en-US"),
+				    StopName = Table.AddColumn(Typed, "StopTypeName", each if [StopType] = "V" then "Voluntary" else if [StopType] = "I" then "Involuntary" else if [StopType] = "M" then "Migration" else "Active", type text),
+				    Scope = Table.AddColumn(StopName, "InSurvivalScope", each if [Tenure] = null or [StartDate] = null then "No" else if [Tenure] >= 0 and [StartDate] >= (if [Market] = "Smallville" then #date(2004, 10, 27) else #date(2004, 1, 1)) then "Yes" else "No", type text),
+				    BandSort = Table.AddColumn(Scope, "TenureBandSort", each let t = [Tenure] in if t = null or t < 0 then 7 else if t <= 30 then 1 else if t <= 90 then 2 else if t <= 180 then 3 else if t <= 365 then 4 else if t <= 730 then 5 else 6, Int64.Type),
+				    Band = Table.AddColumn(BandSort, "TenureBand", each {"0-30 days", "31-90 days", "91-180 days", "181-365 days", "1-2 years", "2+ years", "Invalid"}{[TenureBandSort] - 1}, type text),
+				    PlanSort = Table.AddColumn(Band, "RatePlanSort", each if [RatePlan] = "Bottom" then 1 else if [RatePlan] = "Middle" then 2 else 3, Int64.Type)
+				in
+				    PlanSort
+

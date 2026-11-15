@@ -1,0 +1,55 @@
+grain,key,measure,value,value_type
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Active Subscribers,143269,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Average Monthly Fee,99.7035,decimal
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Average Tenure Days,988.6159985356031,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Early Stop Rate 90 Days,0.16779423598485976,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Hazard,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Involuntary Stop Share,0.46636720273960725,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Migration Stop Share,0.008496250379296891,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Retention 365 Days,0.5558698160579923,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Stop Rate,0.5629657648533803,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Stopped Subscribers,184552,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Stops at Tenure,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Subscribers,327821,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Subscribers at Risk,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Survival,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Voluntary Stop Share,0.5251365468810958,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Subscribers Outside Survival Scope,191349,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Invalid Tenure Subscribers,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Top""}",Headline Subscribers,"143,269 active subscribers; 55.6% of new starts survive their first year; 53% of stops are voluntary.",text
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Active Subscribers,1956920,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Average Monthly Fee,32.6462,decimal
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Average Tenure Days,773.1659109506712,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Early Stop Rate 90 Days,0.09974922238509432,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Hazard,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Involuntary Stop Share,0.2656338082658148,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Migration Stop Share,0.005353583363730486,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Retention 365 Days,0.7267513628789608,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Stop Rate,0.525960133482681,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Stopped Subscribers,2171256,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Stops at Tenure,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Subscribers,4128176,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Subscribers at Risk,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Survival,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Voluntary Stop Share,0.7290126083704547,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Subscribers Outside Survival Scope,1658837,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Invalid Tenure Subscribers,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Bottom""}",Headline Subscribers,"1,956,920 active subscribers; 72.7% of new starts survive their first year; 73% of stops are voluntary.",text
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Active Subscribers,290770,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Average Monthly Fee,51.7623,decimal
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Average Tenure Days,806.4420652401244,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Early Stop Rate 90 Days,0.12273746869893187,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Hazard,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Involuntary Stop Share,0.3972664566654631,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Migration Stop Share,0.007208934596660732,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Retention 365 Days,0.6752328951476991,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Stop Rate,0.5249151196494335,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Stopped Subscribers,321268,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Stops at Tenure,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Subscribers,612038,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Subscribers at Risk,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Survival,,blank
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Voluntary Stop Share,0.5955246087378762,double
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Subscribers Outside Survival Scope,273966,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Invalid Tenure Subscribers,1,int
+rate_plan,"{""Subscribers[RatePlan]"": ""Middle""}",Headline Subscribers,"290,770 active subscribers; 67.5% of new starts survive their first year; 60% of stops are voluntary.",text

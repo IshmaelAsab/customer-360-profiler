@@ -1,0 +1,191 @@
+/// Order header fact (192,983 rows). Grain: OrderId. HouseholdId is merged from Customers (0 = no customer record). HouseholdOrderSeq numbers each household's orders by OrderDate then OrderId (the reference tie-break).
+table Orders
+	lineageTag: c1f48d7f-2c66-49b9-81fd-79ba1f2efb2f
+
+	column OrderId
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: 2b34f872-47e7-4e44-a412-046f9445380a
+		summarizeBy: none
+		sourceColumn: OrderId
+
+	column CustomerId
+		dataType: int64
+		isHidden
+		lineageTag: 633aef11-5c87-475d-9ab3-69660437978d
+		summarizeBy: none
+		sourceColumn: CustomerId
+
+	column CampaignId
+		dataType: int64
+		isHidden
+		lineageTag: 8f21ef46-9f12-49e8-8333-b92bd4e9772c
+		summarizeBy: none
+		sourceColumn: CampaignId
+
+	column OrderDate
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: c25ed600-7c28-449a-bb73-b55d00250944
+		summarizeBy: none
+		sourceColumn: OrderDate
+
+	/// Ship-to city as captured on the order.
+	column City
+		dataType: string
+		lineageTag: 25dbb687-9812-4bb7-bb0e-be5c602f2060
+		dataCategory: City
+		sourceColumn: City
+
+	/// Ship-to state code.
+	column State
+		dataType: string
+		lineageTag: 031f49db-bfb1-4095-ac66-95d9234e59b1
+		dataCategory: StateOrProvince
+		sourceColumn: State
+
+	/// ZIP code as captured (may be invalid; see IsValidZip).
+	column ZipCode
+		dataType: string
+		lineageTag: 8de927d6-4d11-4fec-8ace-a0c0e58056fa
+		dataCategory: PostalCode
+		sourceColumn: ZipCode
+
+	/// Payment code: VI, MC, AE, DB, OC, ?? (see PaymentMethod).
+	column PaymentType
+		dataType: string
+		lineageTag: 898bb2f5-90af-4302-ac36-1b122359d385
+		sourceColumn: PaymentType
+
+	column TotalPrice
+		dataType: decimal
+		isHidden
+		formatString: \$#,0.00
+		lineageTag: 732fb480-4a2c-4cda-92b7-8e09f3e4dded
+		sourceColumn: TotalPrice
+
+	column NumOrderLines
+		dataType: int64
+		isHidden
+		lineageTag: 9fd2d9fc-6225-44ce-b8e3-ef20cad57110
+		sourceColumn: NumOrderLines
+
+	column NumUnits
+		dataType: int64
+		isHidden
+		lineageTag: 56507d73-ebc9-49e4-bfcb-462815d6cee9
+		sourceColumn: NumUnits
+
+	column HouseholdId
+		dataType: int64
+		isHidden
+		lineageTag: f5a64db0-c585-4d8e-bfa8-852faab14610
+		summarizeBy: none
+		sourceColumn: HouseholdId
+
+	/// ZipCode when it is exactly five digits, else blank. Relates to ZipCensus.
+	column ZipKey
+		dataType: string
+		isHidden
+		lineageTag: 994ed372-07a6-482c-83a0-6d626d9fd70e
+		sourceColumn: ZipKey
+
+	/// Yes when ZipCode is exactly five digits.
+	column IsValidZip
+		dataType: string
+		lineageTag: d03cdeb5-338f-45f7-9d64-e9d60abe094b
+		sourceColumn: IsValidZip
+
+	/// Yes when the order was placed on Saturday or Sunday.
+	column IsWeekend
+		dataType: string
+		lineageTag: 2922c882-68e8-4f19-a0da-5d29d838e248
+		sourceColumn: IsWeekend
+
+	column SpendBandSort
+		dataType: int64
+		isHidden
+		lineageTag: 74e36294-e551-487b-9966-be155c4590d8
+		summarizeBy: none
+		sourceColumn: SpendBandSort
+
+	/// Order value band: $0, Under $25, $25-49, $50-99, $100-199, $200+.
+	column SpendBand
+		dataType: string
+		lineageTag: 00a4f13d-e657-4f76-9181-0bccac5c089c
+		sourceColumn: SpendBand
+		sortByColumn: SpendBandSort
+
+	/// Payment type name: Visa, MasterCard, American Express, Debit card, Other card, Unknown.
+	column PaymentMethod
+		dataType: string
+		lineageTag: b401466e-25e6-4de7-989f-6b10752b444b
+		sourceColumn: PaymentMethod
+
+	/// Order number within the household: orders ranked by OrderDate then OrderId (the reference's ROW_NUMBER tie-break). 1 = first order. Blank for the Unknown household (0).
+	column HouseholdOrderSeq =
+			VAR _hh = Orders[HouseholdId]
+			VAR _date = Orders[OrderDate]
+			VAR _id = Orders[OrderId]
+			VAR _householdOrders =
+			    CALCULATETABLE (
+			        SELECTCOLUMNS ( Orders, "@d", Orders[OrderDate], "@i", Orders[OrderId] ),
+			        REMOVEFILTERS ( Orders ),
+			        Orders[HouseholdId] = _hh
+			    )
+			RETURN
+			    IF (
+			        _hh <> 0,
+			        COUNTROWS ( FILTER ( _householdOrders, [@d] < _date || ( [@d] = _date && [@i] <= _id ) ) )
+			    )
+		lineageTag: 0442409e-87c9-44b0-941d-88a628e15135
+		summarizeBy: none
+
+	/// Yes for the household's first order (HouseholdOrderSeq = 1); drives initial-transaction measures.
+	column IsFirstHouseholdOrder = IF ( Orders[HouseholdOrderSeq] = 1, "Yes", "No" )
+		lineageTag: 4f9d65ed-557d-46da-b766-f74b7fc06bc3
+
+	/// On a household's first order only: 'Not observable' when fewer than 365 days of data follow the first order (avoids right-censoring bias); otherwise Yes if the second order came within 365 days, else No. Blank on all other orders. A leakage-free acquisition outcome label.
+	column RepeatWithin12M =
+			VAR _hh = Orders[HouseholdId]
+			VAR _first = Orders[OrderDate]
+			VAR _lastData = CALCULATE ( MAX ( Orders[OrderDate] ), REMOVEFILTERS ( Orders ) )
+			VAR _second =
+			    CALCULATE (
+			        MIN ( Orders[OrderDate] ),
+			        REMOVEFILTERS ( Orders ),
+			        Orders[HouseholdId] = _hh,
+			        Orders[HouseholdOrderSeq] = 2
+			    )
+			RETURN
+			    IF (
+			        Orders[HouseholdOrderSeq] = 1,
+			        IF (
+			            _first + 365 > _lastData,
+			            "Not observable",
+			            IF ( NOT ISBLANK ( _second ) && _second <= _first + 365, "Yes", "No" )
+			        )
+			    )
+		lineageTag: 4f0bc6cd-d967-4b2d-9753-7103a6920162
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("Orders"),
+				    Typed = Table.TransformColumnTypes(Source, {{"OrderId", Int64.Type}, {"CustomerId", Int64.Type}, {"CampaignId", Int64.Type}, {"OrderDate", type date}, {"City", type text}, {"State", type text}, {"ZipCode", type text}, {"PaymentType", type text}, {"TotalPrice", Currency.Type}, {"NumOrderLines", Int64.Type}, {"NumUnits", Int64.Type}}, "en-US"),
+				    Cust = Table.Buffer(Table.TransformColumnTypes(ReadTsv("Customers", {"CustomerId", "HouseholdId"}), {{"CustomerId", Int64.Type}, {"HouseholdId", Int64.Type}}, "en-US")),
+				    Joined = Table.NestedJoin(Typed, {"CustomerId"}, Cust, {"CustomerId"}, "C", JoinKind.LeftOuter),
+				    Expanded = Table.ExpandTableColumn(Joined, "C", {"HouseholdId"}),
+				    Household = Table.TransformColumnTypes(Table.ReplaceValue(Expanded, null, 0, Replacer.ReplaceValue, {"HouseholdId"}), {{"HouseholdId", Int64.Type}}),
+				    ZipKey = Table.AddColumn(Household, "ZipKey", each if [ZipCode] <> null and Text.Length([ZipCode]) = 5 and Text.Select([ZipCode], {"0".."9"}) = [ZipCode] then [ZipCode] else null, type text),
+				    ValidZip = Table.AddColumn(ZipKey, "IsValidZip", each if [ZipKey] = null then "No" else "Yes", type text),
+				    Weekend = Table.AddColumn(ValidZip, "IsWeekend", each if Date.DayOfWeek([OrderDate], Day.Monday) >= 5 then "Yes" else "No", type text),
+				    BandSort = Table.AddColumn(Weekend, "SpendBandSort", each SpendBandSort([TotalPrice]), Int64.Type),
+				    Band = Table.AddColumn(BandSort, "SpendBand", each SpendBandLabels{[SpendBandSort] - 1}, type text),
+				    Payment = Table.AddColumn(Band, "PaymentMethod", each if [PaymentType] = "VI" then "Visa" else if [PaymentType] = "MC" then "MasterCard" else if [PaymentType] = "AE" then "American Express" else if [PaymentType] = "DB" then "Debit card" else if [PaymentType] = "OC" then "Other card" else "Unknown", type text)
+				in
+				    Payment
+

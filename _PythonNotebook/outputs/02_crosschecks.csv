@@ -1,0 +1,21 @@
+statistic,route_a,value_a,route_b,value_b,match
+Revenue,order headers,13708896.3,order lines,13708896.3,True
+Revenue,Python,13708896.3,Power BI,13708896.3,True
+Households,orders groupby,156258.0,households table,156258.0,True
+Households,Python,156258.0,Power BI,156258.0,True
+Repeat household rate,households with 2+ orders,0.14056880287729268,multi-member households,0.14056880287729268,True
+Repeat household rate,Python,0.14056880287729268,Power BI,0.14056880287729268,True
+Top 20% household revenue share,Python (ties included),0.7476404056616701,Power BI,0.74764040566167,True
+Median household revenue,numpy median,26.99,Power BI,26.99,True
+P90 household revenue,numpy percentile,195.0,Power BI,195.0,True
+Weekend order share,orders x calendar,0.21593103260721763,Power BI,0.21593103260721763,True
+Weekend order share,date arithmetic,0.21593103260721763,calendar table,0.21593103260721763,True
+KM survival day 90,cumulative product (k < t),0.8977577483366459,Power BI,0.8977577483366459,True
+KM survival day 90,cumulative product (k < t),0.8977577483366459,lifelines S(t-1),0.8977577483366473,True
+KM survival day 365,cumulative product (k < t),0.7125717564569706,Power BI,0.7125717564569695,True
+KM survival day 365,cumulative product (k < t),0.7125717564569706,lifelines S(t-1),0.7125717564569636,True
+KM survival day 730,cumulative product (k < t),0.4105177699320762,Power BI,0.41051776993207617,True
+KM survival day 730,cumulative product (k < t),0.4105177699320762,lifelines S(t-1),0.4105177699320723,True
+ZIP slope (10021),intermediate sums,41.535714285714285,expanded formula,41.535714285714285,True
+ZIP slope (10021),intermediate sums,41.535714285714285,numpy least squares,41.535714285714285,True
+"Relative-year households, Year 1",Python,27288.0,Power BI,27288.0,True

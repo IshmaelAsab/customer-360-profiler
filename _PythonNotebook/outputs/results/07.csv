@@ -1,0 +1,44 @@
+result_set,item,item_sort,series,series_sort,x,value,lower,upper,n
+income_band_index,Under $40K,1.0,,0,,0.30684145671617874,,,9569
+income_band_index,$40K-60K,2.0,,0,,0.492156818625135,,,29283
+income_band_index,$60K-80K,3.0,,0,,1.1370679389886047,,,33861
+income_band_index,$80K-100K,4.0,,0,,2.02844612519395,,,26308
+income_band_index,$100K+,5.0,,0,,5.676619254916946,,,41771
+zip_penetration_leakage,"Last 365 days before cutoff
+(cutoff-aware)",0.0,,0,,0.17442973055725658,,,27345
+zip_penetration_leakage,"Older history
+before cutoff",1.0,,0,,0.7489730046948356,,,117415
+zip_penetration_leakage,"Seen only after cutoff
+(leaked future)",2.0,,0,,0.07659726474790773,,,12008
+local_penetration_repeat,1 (self only),0.0,,0,,0.07612456747404844,,,289
+local_penetration_repeat,2-3,1.0,,0,,0.11221945137157108,,,401
+local_penetration_repeat,4-10,2.0,,0,,0.0784313725490196,,,765
+local_penetration_repeat,11+,3.0,,0,,0.08941755537325677,,,1219
+aov_by_census_quintile,Q1,0.0,Median household income,0,,58.19990474471032,,,28170
+aov_by_census_quintile,Q2,1.0,Median household income,0,,58.101259502915234,,,28172
+aov_by_census_quintile,Q3,2.0,Median household income,0,,64.1158378732785,,,28143
+aov_by_census_quintile,Q4,3.0,Median household income,0,,70.37102121491175,,,28598
+aov_by_census_quintile,Q5,4.0,Median household income,0,,77.37590142854748,,,27709
+aov_by_census_quintile,Q1,0.0,Bachelor's degree or more,0,,52.8175350043905,,,28235
+aov_by_census_quintile,Q2,1.0,Bachelor's degree or more,0,,55.48605596724816,,,28220
+aov_by_census_quintile,Q3,2.0,Bachelor's degree or more,0,,64.27973453126995,,,28412
+aov_by_census_quintile,Q4,3.0,Bachelor's degree or more,0,,72.27002367895017,,,28235
+aov_by_census_quintile,Q5,4.0,Bachelor's degree or more,0,,83.47605204560725,,,27866
+distance_band_odds_ratio,Q1,0.0,primary: target_buy 2015 (out-of-time),0,,1.0,1.0,1.0,23791
+distance_band_odds_ratio,Q2,1.0,primary: target_buy 2015 (out-of-time),0,,0.9065090333633412,0.8221313522082568,0.9995466361452869,23891
+distance_band_odds_ratio,Q3,2.0,primary: target_buy 2015 (out-of-time),0,,0.9566885959326314,0.8680723658941593,1.0543511181176606,23692
+distance_band_odds_ratio,Q4,3.0,primary: target_buy 2015 (out-of-time),0,,0.9220364927071476,0.8366046175232541,1.0161924475154682,23764
+distance_band_odds_ratio,Q5,4.0,primary: target_buy 2015 (out-of-time),0,,0.8976875002850512,0.8144685671326958,0.9894093899841482,23785
+distance_band_odds_ratio,Q1,0.0,secondary: 2+ orders before 2016,0,,1.0,1.0,1.0,28263
+distance_band_odds_ratio,Q2,1.0,secondary: 2+ orders before 2016,0,,1.0327435070622542,0.9841948411024389,1.083686996555017,28528
+distance_band_odds_ratio,Q3,2.0,secondary: 2+ orders before 2016,0,,1.029098305229347,0.9806559287292638,1.0799336350295918,28018
+distance_band_odds_ratio,Q4,3.0,secondary: 2+ orders before 2016,0,,0.9766566192483995,0.929952624957815,1.0257061771990617,28277
+distance_band_odds_ratio,Q5,4.0,secondary: 2+ orders before 2016,0,,0.9621598907535446,0.915722571830462,1.010952098215034,28220
+bearing_share,E,0.0,,0,,0.5613420520006228,,,79321
+bearing_share,NE,1.0,,0,,0.04318995654820036,,,6103
+bearing_share,N,2.0,,0,,0.02323326681103421,,,3283
+bearing_share,NW,3.0,,0,,0.05803716756542539,,,8201
+bearing_share,W,4.0,,0,,0.17607178746833113,,,24880
+bearing_share,SW,5.0,,0,,0.04671422303369992,,,6601
+bearing_share,S,6.0,,0,,0.07542496426195631,,,10658
+bearing_share,SE,7.0,,0,,0.015986582310729906,,,2259

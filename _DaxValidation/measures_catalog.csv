@@ -1,0 +1,251 @@
+Table,Name,DisplayFolder,FormatString,Description,Expression
+_Measures,Customers,00 Base,"""#,0""","Distinct customers with orders in context, excluding the Unknown customer (0). Each customer has exactly one order.","CALCULATE ( DISTINCTCOUNT ( Orders[CustomerId] ), Orders[CustomerId] <> 0 )"
+_Measures,First Order Date,00 Base,"""yyyy-mm-dd""",Earliest order date in context.,MIN ( Orders[OrderDate] )
+_Measures,Households,00 Base,"""#,0""","Distinct households with orders in context, excluding the Unknown household (0). The household is the customer unit of the solution.","CALCULATE ( DISTINCTCOUNT ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 )"
+_Measures,Last Data Date,00 Base,"""yyyy-mm-dd""","Latest order date in the whole data set, ignoring all filters (2016-09-20). Guards time intelligence against empty future dates.","CALCULATE ( MAX ( Orders[OrderDate] ), REMOVEFILTERS () )"
+_Measures,Last Order Date,00 Base,"""yyyy-mm-dd""",Latest order date in context.,MAX ( Orders[OrderDate] )
+_Measures,Line Revenue,00 Base,"""\$#,0""","Revenue from order lines; use with product filters (Products filter order lines, not order headers).",SUM ( OrderLines[TotalPrice] )
+_Measures,Order Lines,00 Base,"""#,0""",Number of order lines.,COUNTROWS ( OrderLines )
+_Measures,Orders,00 Base,"""#,0""",Number of orders.,COUNTROWS ( Orders )
+_Measures,Revenue,00 Base,"""\$#,0""",Order revenue: sum of Orders[TotalPrice]. Equals line revenue when no product filter is applied.,SUM ( Orders[TotalPrice] )
+_Measures,Selected Cutoff,00 Base,"""yyyy-mm-dd""",Signature cutoff date chosen in 'Cutoff Date' (default 2016-01-01). Inputs use facts dated strictly before it.,"SELECTEDVALUE ( 'Cutoff Date'[Cutoff Date], DATE ( 2016, 1, 1 ) )"
+_Measures,Units,00 Base,"""#,0""",Units ordered (Orders[NumUnits]).,SUM ( Orders[NumUnits] )
+_Measures,Headline Acquisition,01 Narrative,,"Acquisition headline: new households, first-order value and 12-month repeat rate.","FORMAT ( [New Households], ""#,0"" ) & "" new households, first order "" & FORMAT ( [First-Order AOV], ""$#,0.00"" )
+    & "" on average; "" & FORMAT ( [Repeat Within 12M Rate], ""0.0%"" ) & "" ordered again within 12 months."""
+_Measures,Headline Executive,01 Narrative,,"Executive headline for the current filter: revenue, households, repeat rate and growth.","VAR _g = [Revenue YoY %]
+RETURN
+    FORMAT ( [Revenue], ""$#,0"" ) & "" from "" & FORMAT ( [Households], ""#,0"" ) & "" households; ""
+        & FORMAT ( [Repeat Household Rate], ""0.0%"" ) & "" ordered more than once""
+        & IF ( NOT ISBLANK ( _g ), ""; revenue "" & IF ( _g >= 0, ""up "", ""down "" ) & FORMAT ( ABS ( _g ), ""0.0%"" ) & "" like-for-like."", ""."" )"
+_Measures,Headline Subscribers,01 Narrative,,"Subscriber headline: active base, 365-day retention and voluntary stop share.","FORMAT ( [Active Subscribers], ""#,0"" ) & "" active subscribers; "" & FORMAT ( [Retention 365 Days], ""0.0%"" )
+    & "" of new starts survive their first year; "" & FORMAT ( [Voluntary Stop Share], ""0%"" ) & "" of stops are voluntary."""
+_Measures,Average Order Value,02 Performance,"""\$#,0.00""",Revenue per order (AOV).,"DIVIDE ( [Revenue], [Orders] )"
+_Measures,Average Unit Price,02 Performance,"""\$#,0.00""",Revenue per unit.,"DIVIDE ( [Revenue], [Units] )"
+_Measures,Orders PY,02 Performance,"""#,0""","Orders in the same period one year earlier, like-for-like (see Revenue PY).","VAR _last = [Last Data Date]
+VAR _dates = FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] <= _last )
+RETURN
+    IF ( MIN ( 'Calendar'[Date] ) <= _last, CALCULATE ( [Orders], SAMEPERIODLASTYEAR ( _dates ) ) )"
+_Measures,Orders YoY %,02 Performance,"""+0.0%;-0.0%;0.0%""",Like-for-like order growth versus the prior year.,"VAR _py = [Orders PY]
+RETURN DIVIDE ( [Orders] - _py, _py )"
+_Measures,Revenue PY,02 Performance,"""\$#,0""","Revenue in the same period one year earlier, like-for-like: only dates up to [Last Data Date] are shifted, so the partial year 2016 compares with 2015 to 20 September.","VAR _last = [Last Data Date]
+VAR _dates = FILTER ( VALUES ( 'Calendar'[Date] ), 'Calendar'[Date] <= _last )
+RETURN
+    IF ( MIN ( 'Calendar'[Date] ) <= _last, CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( _dates ) ) )"
+_Measures,Revenue Rolling 12M,02 Performance,"""\$#,0""",Revenue in the 12 months ending at the last date in context (capped at [Last Data Date]).,"VAR _last = [Last Data Date]
+VAR _end = MIN ( MAX ( 'Calendar'[Date] ), _last )
+RETURN
+    IF ( MIN ( 'Calendar'[Date] ) <= _last, CALCULATE ( [Revenue], DATESINPERIOD ( 'Calendar'[Date], _end, -12, MONTH ) ) )"
+_Measures,Revenue YoY %,02 Performance,"""+0.0%;-0.0%;0.0%""",Like-for-like revenue growth versus the prior year.,"VAR _py = [Revenue PY]
+RETURN DIVIDE ( [Revenue] - _py, _py )"
+_Measures,Revenue YTD,02 Performance,"""\$#,0""",Calendar year-to-date revenue; blank for dates after [Last Data Date].,"IF ( MIN ( 'Calendar'[Date] ) <= [Last Data Date], TOTALYTD ( [Revenue], 'Calendar'[Date] ) )"
+_Measures,Units per Order,02 Performance,"""#,0.00""",Average units per order.,"DIVIDE ( [Units], [Orders] )"
+_Measures,Active Households 12M,03 Customers,"""#,0""",Households that ordered in the 12 months before the selected cutoff (cutoff excluded).,"VAR _cut = [Selected Cutoff]
+RETURN CALCULATE ( [Households], DATESBETWEEN ( 'Calendar'[Date], EDATE ( _cut, -12 ), _cut - 1 ) )"
+_Measures,Average Recency Days,03 Customers,"""#,0""",Average days from each household's last order before the cutoff to the cutoff date (recency in RFM).,"VAR _cut = [Selected Cutoff]
+VAR _households =
+    CALCULATETABLE (
+        ADDCOLUMNS ( VALUES ( Orders[HouseholdId] ), ""@last"", CALCULATE ( MAX ( Orders[OrderDate] ) ) ),
+        DATESBETWEEN ( 'Calendar'[Date], BLANK (), _cut - 1 ),
+        Orders[HouseholdId] <> 0
+    )
+RETURN AVERAGEX ( _households, INT ( _cut - [@last] ) )"
+_Measures,Customers per Household,03 Customers,"""#,0.00""",Customer records per household with orders in context.,"DIVIDE ( [Customers], [Households] )"
+_Measures,Female Share,03 Customers,"""0.0%""",Share of customers recorded as female.,"DIVIDE ( CALCULATE ( [Customers], Customers[Gender] = ""Female"" ), [Customers] )"
+_Measures,Male Share,03 Customers,"""0.0%""",Share of customers recorded as male.,"DIVIDE ( CALCULATE ( [Customers], Customers[Gender] = ""Male"" ), [Customers] )"
+_Measures,Multi-member Household Share,03 Customers,"""0.0%""",Share of households in context with two or more customer records.,"DIVIDE ( CALCULATE ( [Households], Households[Members] >= 2 ), [Households] )"
+_Measures,New Households,03 Customers,"""#,0""",Households whose first order falls in the current context (acquired in the period).,"CALCULATE ( [Households], Orders[IsFirstHouseholdOrder] = ""Yes"" )"
+_Measures,Orders per Household,03 Customers,"""#,0.00""",Orders of known households divided by households.,"DIVIDE ( CALCULATE ( [Orders], Orders[HouseholdId] <> 0 ), [Households] )"
+_Measures,Repeat Household Rate,03 Customers,"""0.0%""",Share of households in context with two or more orders in context (lifetime 14.1%).,"DIVIDE ( [Repeat Households], [Households] )"
+_Measures,Repeat Households,03 Customers,"""#,0""",Households with two or more orders within the current context.,"COUNTROWS (
+    FILTER (
+        VALUES ( Orders[HouseholdId] ),
+        Orders[HouseholdId] <> 0 && CALCULATE ( COUNTROWS ( Orders ) ) >= 2
+    )
+)"
+_Measures,Repeat Within 12M Rate,03 Customers,"""0.0%""","Leakage-free acquisition outcome: of households whose first order is in context and has 365 days of follow-up data, the share that placed a second order within 365 days. Slice by Households first-order attributes (channel, spend band, payment, season).","VAR _yes = CALCULATE ( [Households], Orders[RepeatWithin12M] = ""Yes"" )
+VAR _observable = CALCULATE ( [Households], Orders[RepeatWithin12M] IN { ""Yes"", ""No"" } )
+RETURN DIVIDE ( _yes, _observable )"
+_Measures,Returning Households,03 Customers,"""#,0""",Households ordering in the context whose first order was earlier (active households minus new households).,[Households] - [New Households]
+_Measures,Revenue per Household,03 Customers,"""\$#,0.00""",Revenue of known households divided by households.,"DIVIDE ( CALCULATE ( [Revenue], Orders[HouseholdId] <> 0 ), [Households] )"
+_Measures,Unknown Gender Share,03 Customers,"""0.0%""",Share of customers with no gender recorded.,"DIVIDE ( CALCULATE ( [Customers], Customers[Gender] = ""Unknown"" ), [Customers] )"
+_Measures,Channel Revenue Share,04 Acquisition,"""0.0%""",Revenue share of the campaign channel in context among all selected channels.,"DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALLSELECTED ( Campaigns ) ) )"
+_Measures,Discounted Order Share,04 Acquisition,"""0.0%""",Share of orders placed on a campaign with a discount.,"DIVIDE ( CALCULATE ( [Orders], Campaigns[HasDiscount] = ""Yes"" ), [Orders] )"
+_Measures,First-Order AOV,04 Acquisition,"""\$#,0.00""",Average value of households' first orders.,"DIVIDE ( [First-Order Revenue], [New Households] )"
+_Measures,First-Order Revenue,04 Acquisition,"""\$#,0""",Revenue of households' first orders in context.,"CALCULATE ( [Revenue], Orders[IsFirstHouseholdOrder] = ""Yes"" )"
+_Measures,Free-Shipping Order Share,04 Acquisition,"""0.0%""",Share of orders placed on a free-shipping campaign.,"DIVIDE ( CALCULATE ( [Orders], Campaigns[FreeShippingFlag] = ""Yes"" ), [Orders] )"
+_Measures,Households with First-Day Ties,04 Acquisition,"""#,0""",Households that placed more than one order on their first order date (reference pattern 4 tie-break cases).,"CALCULATE ( [Households], Households[HasFirstDayTie] = ""Yes"" )"
+_Measures,Payment Mix %,04 Acquisition,"""0.0%""",Order share of the payment method in context among all selected payment methods.,"DIVIDE ( [Orders], CALCULATE ( [Orders], ALLSELECTED ( Orders[PaymentMethod] ), ALLSELECTED ( Orders[PaymentType] ) ) )"
+_Measures,Average Ship Delay Days,05 Basket,"""#,0.0""",Average days from order to shipment across order lines.,AVERAGE ( OrderLines[ShipDelayDays] )
+_Measures,Distinct Products per Order,05 Basket,"""#,0.00""",Average number of distinct products per order (order-product pairs / orders with lines).,"DIVIDE ( COUNTROWS ( SUMMARIZE ( OrderLines, OrderLines[OrderId], OrderLines[ProductId] ) ), DISTINCTCOUNT ( OrderLines[OrderId] ) )"
+_Measures,Lines per Order,05 Basket,"""#,0.00""",Order lines per order.,"DIVIDE ( [Order Lines], [Orders] )"
+_Measures,Max Ship Delay Days,05 Basket,"""#,0""",Longest ship delay in context.,MAX ( OrderLines[ShipDelayDays] )
+_Measures,Multi-group Household Share,05 Basket,"""0.0%""",Share of households in context that bought from two or more product groups in context.,"VAR _multi =
+    COUNTROWS (
+        FILTER (
+            VALUES ( Orders[HouseholdId] ),
+            Orders[HouseholdId] <> 0
+                && CALCULATE ( COUNTROWS ( SUMMARIZE ( OrderLines, Products[GroupName] ) ) ) >= 2
+        )
+    )
+RETURN DIVIDE ( _multi, [Households] )"
+_Measures,Orders Containing Products,05 Basket,"""#,0""",Orders containing at least one line of the products in context (order-presence form of the product pivot).,DISTINCTCOUNT ( OrderLines[OrderId] )
+_Measures,Orders over $200,05 Basket,"""#,0""",Orders with value above $200 (reference pattern 6 numgt200).,"CALCULATE ( [Orders], Orders[TotalPrice] > 200 )"
+_Measures,Product Group Revenue Share,05 Basket,"""0.0%""",Line revenue share of the product group in context among all selected products.,"DIVIDE ( [Line Revenue], CALCULATE ( [Line Revenue], ALLSELECTED ( Products ) ) )"
+_Measures,Ship Delay over 7 Days Order Share,05 Basket,"""0.0%""",Share of orders with at least one line shipped more than 7 days after ordering.,"DIVIDE ( CALCULATE ( DISTINCTCOUNT ( OrderLines[OrderId] ), OrderLines[ShipDelayDays] > 7 ), DISTINCTCOUNT ( OrderLines[OrderId] ) )"
+_Measures,Zero-Value Order Share,05 Basket,"""0.0%""",Share of orders with zero value (e.g. free items).,"DIVIDE ( CALCULATE ( [Orders], Orders[TotalPrice] <= 0 ), [Orders] )"
+_Measures,Holiday-Window Order Share,06 Timing,"""0.0%""",Share of orders placed within 7 days of a national holiday.,"DIVIDE ( CALCULATE ( [Orders], 'Calendar'[IsHolidayWindow] = ""Yes"" ), [Orders] )"
+_Measures,Seasonality Index,06 Timing,"""#,0.00""",Revenue of the month of year in context divided by the average month-of-year revenue across the selected months (1.00 = average month).,"DIVIDE ( [Revenue], AVERAGEX ( ALLSELECTED ( 'Calendar'[MonthAbbr], 'Calendar'[Month] ), [Revenue] ) )"
+_Measures,Weekend Order Share,06 Timing,"""0.0%""","Share of orders placed on Saturday or Sunday, among orders with value > 0 and units > 0 (reference pattern 11).","DIVIDE (
+    CALCULATE ( [Orders], Orders[IsWeekend] = ""Yes"", Orders[TotalPrice] > 0, Orders[NumUnits] > 0 ),
+    CALCULATE ( [Orders], Orders[TotalPrice] > 0, Orders[NumUnits] > 0 )
+)"
+_Measures,Weekend Revenue Share,06 Timing,"""0.0%""",Share of revenue from weekend orders (orders with value > 0 and units > 0).,"DIVIDE (
+    CALCULATE ( [Revenue], Orders[IsWeekend] = ""Yes"", Orders[TotalPrice] > 0, Orders[NumUnits] > 0 ),
+    CALCULATE ( [Revenue], Orders[TotalPrice] > 0, Orders[NumUnits] > 0 )
+)"
+_Measures,Weekend Shopper Score,06 Timing,"""#,0.000""","Reference compound odds score: product of odds of the weekend order, unit and revenue shares; 1 when any share is 100%. Household-level and prior-shrunk versions come from the Python notebooks.","VAR _o = [Weekend Order Share]
+VAR _u = [Weekend Unit Share]
+VAR _d = [Weekend Revenue Share]
+RETURN
+    IF (
+        NOT ISBLANK ( _o ),
+        IF ( _o = 1 || _u = 1 || _d = 1, 1, DIVIDE ( _o, 1 - _o ) * DIVIDE ( _u, 1 - _u ) * DIVIDE ( _d, 1 - _d ) )
+    )"
+_Measures,Weekend Unit Share,06 Timing,"""0.0%""",Share of units ordered at weekends (orders with value > 0 and units > 0).,"DIVIDE (
+    CALCULATE ( [Units], Orders[IsWeekend] = ""Yes"", Orders[TotalPrice] > 0, Orders[NumUnits] > 0 ),
+    CALCULATE ( [Units], Orders[TotalPrice] > 0, Orders[NumUnits] > 0 )
+)"
+_Measures,Active ZIPs,07 Geography,"""#,0""",Distinct valid ZIP codes with orders in context.,DISTINCTCOUNTNOBLANK ( Orders[ZipKey] )
+_Measures,Average Neighbourhood Bachelors Share,07 Geography,"""0.0%""","Average census share of adults with a bachelor's degree or more, over household-ZIP pairs in context.","AVERAGEX ( FILTER ( SUMMARIZE ( Orders, Orders[HouseholdId], ZipCensus[zcta5], ZipCensus[pctBachelorsormore] ), Orders[HouseholdId] <> 0 && NOT ISBLANK ( ZipCensus[pctBachelorsormore] ) ), ZipCensus[pctBachelorsormore] )"
+_Measures,Average Neighbourhood Income,07 Geography,"""\$#,0""",Average census median household income over household-ZIP pairs in context.,"AVERAGEX ( FILTER ( SUMMARIZE ( Orders, Orders[HouseholdId], ZipCensus[zcta5], ZipCensus[MedianHHInc] ), Orders[HouseholdId] <> 0 && NOT ISBLANK ( ZipCensus[MedianHHInc] ) ), ZipCensus[MedianHHInc] )"
+_Measures,Census Match Rate,07 Geography,"""0.0%""",Share of valid-ZIP orders whose ZIP is found in the census lookup.,"DIVIDE (
+    COUNTROWS ( FILTER ( Orders, NOT ISBLANK ( RELATED ( ZipCensus[zcta5] ) ) ) ),
+    CALCULATE ( [Orders], Orders[IsValidZip] = ""Yes"" )
+)"
+_Measures,Households per 10k Population,07 Geography,"""#,0.00""","Household penetration: households in context per 10,000 residents of the census ZIPs where they ordered.","VAR _pop = SUMX ( SUMMARIZE ( Orders, ZipCensus[zcta5], ZipCensus[TotPop] ), ZipCensus[TotPop] )
+RETURN DIVIDE ( CALCULATE ( [Households], NOT ISBLANK ( Orders[ZipKey] ) ), _pop ) * 10000"
+_Measures,States Active,07 Geography,"""#,0""",Distinct ship-to states with orders in context.,DISTINCTCOUNTNOBLANK ( Orders[State] )
+_Measures,Valid ZIP Rate,07 Geography,"""0.0%""",Share of orders with a five-digit ZIP (reference pattern 3 validation).,"DIVIDE ( CALCULATE ( [Orders], Orders[IsValidZip] = ""Yes"" ), [Orders] )"
+_Measures,Declining ZIPs,08 Trend,"""#,0""",Valid ZIP codes in context with at least one most-recent year of falling households (Years of Declining Sales >= 1).,"COUNTROWS ( FILTER ( VALUES ( Orders[ZipKey] ), NOT ISBLANK ( Orders[ZipKey] ) && [Years of Declining Sales] >= 1 ) )"
+_Measures,Year 1 Index,08 Trend,"""#,0.00""",Year 1 households divided by the average of Years 1 to 7+ (reference pattern 12 year1_index; 1 when there is no history).,"VAR _pts = ADDCOLUMNS ( ALL ( 'Relative Year' ), ""@y"", COALESCE ( [ZIP Households (Relative Year)], 0 ) )
+VAR _y1 = SUMX ( FILTER ( _pts, 'Relative Year'[Years Before Cutoff] = 1 ), [@y] )
+VAR _total = SUMX ( _pts, [@y] )
+RETURN IF ( _total = 0, 1, DIVIDE ( _y1, _total / 7 ) )"
+_Measures,Year 1/2 Growth,08 Trend,"""#,0.00""",Households in Year 1 divided by households in Year 2 (reference pattern 12 year1_2_growth).,"VAR _y1 = CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 1 )
+VAR _y2 = CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 2 )
+RETURN DIVIDE ( _y1, _y2 )"
+_Measures,Years of Declining Sales,08 Trend,"""#,0""","Consecutive most-recent years in which households fell (Year 1 < Year 2, Year 2 < Year 3, ...), 0 to 6 (reference pattern 12).","VAR _y1 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 1 ), 0 )
+VAR _y2 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 2 ), 0 )
+VAR _y3 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 3 ), 0 )
+VAR _y4 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 4 ), 0 )
+VAR _y5 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 5 ), 0 )
+VAR _y6 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 6 ), 0 )
+VAR _y7 = COALESCE ( CALCULATE ( [ZIP Households (Relative Year)], 'Relative Year'[Years Before Cutoff] = 7 ), 0 )
+RETURN
+    SWITCH (
+        TRUE (),
+        _y1 >= _y2, 0,
+        _y2 >= _y3, 1,
+        _y3 >= _y4, 2,
+        _y4 >= _y5, 3,
+        _y5 >= _y6, 4,
+        _y6 >= _y7, 5,
+        6
+    )"
+_Measures,ZIP Households (Relative Year),08 Trend,"""#,0""",Distinct households ordering with a valid ZIP in the relative year in context ('Relative Year' axis): Year n = calendar year (cutoff year - n); Year 7+ = seven or more years before. Orders on/after the cutoff are excluded (reference patterns 9 and 12).,"VAR _cut = [Selected Cutoff]
+VAR _cy = YEAR ( _cut )
+VAR _n = SELECTEDVALUE ( 'Relative Year'[Years Before Cutoff] )
+VAR _from = IF ( _n >= 7, DATE ( 1900, 1, 1 ), DATE ( _cy - _n, 1, 1 ) )
+VAR _to = MIN ( DATE ( _cy - _n, 12, 31 ), _cut - 1 )
+RETURN
+    IF (
+        NOT ISBLANK ( _n ),
+        CALCULATE (
+            [Households],
+            REMOVEFILTERS ( 'Calendar' ),
+            DATESBETWEEN ( 'Calendar'[Date], _from, _to ),
+            Orders[IsValidZip] = ""Yes""
+        )
+    )"
+_Measures,ZIP Slope,08 Trend,"""#,0.000""",Least-squares slope of yearly households over the seven relative-year buckets (x = 1 for Year 7+ ... 7 for Year 1). Positive = growing. Equals the reference pivot formula for the 2016-01-01 cutoff.,"VAR _pts = ADDCOLUMNS ( ALL ( 'Relative Year' ), ""@y"", COALESCE ( [ZIP Households (Relative Year)], 0 ) )
+VAR _n = COUNTROWS ( _pts )
+VAR _sx = SUMX ( _pts, 'Relative Year'[Trend X] )
+VAR _sy = SUMX ( _pts, [@y] )
+VAR _sxx = SUMX ( _pts, 'Relative Year'[Trend X] * 'Relative Year'[Trend X] )
+VAR _sxy = SUMX ( _pts, 'Relative Year'[Trend X] * [@y] )
+RETURN IF ( _sy > 0, DIVIDE ( _n * _sxy - _sx * _sy, _n * _sxx - _sx * _sx ) )"
+_Measures,Active Subscribers,09 Survival,"""#,0""",Subscribers still active at the extract date.,"CALCULATE ( [Subscribers], Subscribers[IsActive] = 1 )"
+_Measures,Average Monthly Fee,09 Survival,"""\$#,0.00""",Average monthly fee of subscribers in context.,AVERAGE ( Subscribers[MonthlyFee] )
+_Measures,Average Tenure Days,09 Survival,"""#,0""",Average observed tenure in days (excludes negative tenures). Biased low for active subscribers; use survival measures for retention.,"CALCULATE ( AVERAGE ( Subscribers[Tenure] ), Subscribers[Tenure] >= 0 )"
+_Measures,Early Stop Rate 90 Days,09 Survival,"""0.0%""","Of in-scope subscribers with 90 days observable (stopped, or tenure >= 90), the share who stopped before day 90. A simple early-life churn rate.","VAR _early = CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = ""Yes"", Subscribers[IsActive] = 0, Subscribers[Tenure] < 90 )
+VAR _observable =
+    CALCULATE (
+        [Subscribers],
+        Subscribers[InSurvivalScope] = ""Yes"",
+        FILTER ( ALL ( Subscribers[IsActive], Subscribers[Tenure] ), Subscribers[IsActive] = 0 || Subscribers[Tenure] >= 90 )
+    )
+RETURN DIVIDE ( _early, _observable )"
+_Measures,Hazard,09 Survival,"""0.0000%""",Daily stop hazard at the tenure day in context: stops at t / subscribers at risk at t (reference pattern 1).,"DIVIDE ( [Stops at Tenure], [Subscribers at Risk] )"
+_Measures,Involuntary Stop Share,09 Survival,"""0.0%""",Share of stops that were involuntary (e.g. non-payment).,"DIVIDE ( CALCULATE ( [Subscribers], Subscribers[StopTypeName] = ""Involuntary"" ), [Stopped Subscribers] )"
+_Measures,Migration Stop Share,09 Survival,"""0.0%""",Share of stops that were migrations to another product.,"DIVIDE ( CALCULATE ( [Subscribers], Subscribers[StopTypeName] = ""Migration"" ), [Stopped Subscribers] )"
+_Measures,Retention 365 Days,09 Survival,"""0.0%""",Kaplan-Meier survival to day 365 for in-scope subscribers in context.,"CALCULATE ( [Survival], 'Tenure Days'[Tenure Day] = 365 )"
+_Measures,Stop Rate,09 Survival,"""0.0%""",Stopped subscribers as a share of subscribers (not time-adjusted; see survival measures).,"DIVIDE ( [Stopped Subscribers], [Subscribers] )"
+_Measures,Stopped Subscribers,09 Survival,"""#,0""",Subscribers who have stopped (any stop type).,"CALCULATE ( [Subscribers], Subscribers[IsActive] = 0 )"
+_Measures,Stops at Tenure,09 Survival,"""#,0""",In-scope subscribers who stopped exactly at the tenure day in context.,"VAR _t = SELECTEDVALUE ( 'Tenure Days'[Tenure Day] )
+RETURN IF ( NOT ISBLANK ( _t ), CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = ""Yes"", Subscribers[Tenure] = _t, Subscribers[IsActive] = 0 ) )"
+_Measures,Subscribers,09 Survival,"""#,0""",Number of subscribers.,COUNTROWS ( Subscribers )
+_Measures,Subscribers at Risk,09 Survival,"""#,0""",In-scope subscribers (left-truncation rule) still observed at the tenure day in context ('Tenure Days' axis): tenure >= t.,"VAR _t = SELECTEDVALUE ( 'Tenure Days'[Tenure Day] )
+RETURN IF ( NOT ISBLANK ( _t ), CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = ""Yes"", Subscribers[Tenure] >= _t ) )"
+_Measures,Survival,09 Survival,"""0.0%""","Kaplan-Meier survival to tenure day t in context ('Tenure Days' axis): product over k < t of (1 - hazard(k)) for in-scope subscribers (reference pattern 1: survival at the start of day t). Plot against 'Tenure Days'[Tenure Day] for curves; slice by market, channel, rate plan or start cohort.","VAR _t = SELECTEDVALUE ( 'Tenure Days'[Tenure Day] )
+VAR _byTenure =
+    CALCULATETABLE (
+        ADDCOLUMNS (
+            VALUES ( Subscribers[Tenure] ),
+            ""@n"", CALCULATE ( COUNTROWS ( Subscribers ) ),
+            ""@s"", CALCULATE ( COUNTROWS ( Subscribers ), Subscribers[IsActive] = 0 )
+        ),
+        Subscribers[InSurvivalScope] = ""Yes""
+    )
+VAR _total = SUMX ( _byTenure, [@n] )
+VAR _steps =
+    ADDCOLUMNS (
+        FILTER ( _byTenure, Subscribers[Tenure] < _t && [@s] > 0 ),
+        ""@atRisk"", VAR _k = Subscribers[Tenure] RETURN _total - SUMX ( FILTER ( _byTenure, Subscribers[Tenure] < _k ), [@n] )
+    )
+RETURN
+    IF (
+        NOT ISBLANK ( _t ) && _total > 0,
+        IF ( ISEMPTY ( _steps ), 1, PRODUCTX ( _steps, 1 - DIVIDE ( [@s], [@atRisk] ) ) )
+    )"
+_Measures,Voluntary Stop Share,09 Survival,"""0.0%""",Share of stops that were voluntary (customer choice).,"DIVIDE ( CALCULATE ( [Subscribers], Subscribers[StopTypeName] = ""Voluntary"" ), [Stopped Subscribers] )"
+_Measures,Households Before Cutoff,10 Governance,"""#,0""",Households with at least one order before the selected cutoff (the signature driving population).,"CALCULATE ( [Households], DATESBETWEEN ( 'Calendar'[Date], BLANK (), [Selected Cutoff] - 1 ) )"
+_Measures,Invalid Tenure Subscribers,10 Governance,"""#,0""",Subscribers with negative tenure (excluded from survival).,"CALCULATE ( [Subscribers], Subscribers[Tenure] < 0 )"
+_Measures,Invalid ZIP Orders,10 Governance,"""#,0""",Orders whose ZipCode is not exactly five digits.,"CALCULATE ( [Orders], Orders[IsValidZip] = ""No"" )"
+_Measures,Leakage Gap Households,10 Governance,"""#,0""",Households seen before the cutoff that also ordered on/after it: their lifetime (naive) summaries would include future information (reference patterns 3 and 6).,"VAR _cut = [Selected Cutoff]
+VAR _before = CALCULATETABLE ( VALUES ( Orders[HouseholdId] ), DATESBETWEEN ( 'Calendar'[Date], BLANK (), _cut - 1 ), Orders[HouseholdId] <> 0 )
+VAR _after = CALCULATETABLE ( VALUES ( Orders[HouseholdId] ), DATESBETWEEN ( 'Calendar'[Date], _cut, BLANK () ), Orders[HouseholdId] <> 0 )
+RETURN COUNTROWS ( INTERSECT ( _before, _after ) )"
+_Measures,Leakage Gap Share,10 Governance,"""0.0%""",Leakage gap households as a share of households before the cutoff.,"DIVIDE ( [Leakage Gap Households], [Households Before Cutoff] )"
+_Measures,Negative Ship Delay Lines,10 Governance,"""#,0""",Order lines shipped before the order date (data-quality exception).,"CALCULATE ( [Order Lines], OrderLines[ShipDelayDays] < 0 )"
+_Measures,Order-Line Reconciliation Difference,10 Governance,"""\$#,0.00""",Order revenue minus line revenue for the orders in context; should be $0.00 (do not use with product filters).,[Revenue] - [Line Revenue]
+_Measures,Orders Before Cutoff,10 Governance,"""#,0""",Orders dated before the selected cutoff: the population a leakage-safe signature may use.,"CALCULATE ( [Orders], DATESBETWEEN ( 'Calendar'[Date], BLANK (), [Selected Cutoff] - 1 ) )"
+_Measures,Subscribers Outside Survival Scope,10 Governance,"""#,0""",Subscribers excluded by the left-truncation rule (started before stops were recorded) or with invalid tenure.,"CALCULATE ( [Subscribers], Subscribers[InSurvivalScope] = ""No"" )"
+_Measures,Unknown-Customer Orders,10 Governance,"""#,0""","Orders whose CustomerId (0) has no customer record; included in revenue, excluded from household analytics.","CALCULATE ( [Orders], Orders[CustomerId] = 0 )"
+_Measures,AOV 95% CI Lower,11 Statistics,"""\$#,0.00""",Lower bound of the normal-approximation 95% confidence interval for average order value; BLANK when fewer than two orders.,"VAR _sd = [Order Value Std Dev]
+RETURN IF ( NOT ISBLANK ( _sd ), [Average Order Value] - 1.96 * DIVIDE ( _sd, SQRT ( [Orders] ) ) )"
+_Measures,AOV 95% CI Upper,11 Statistics,"""\$#,0.00""",Upper bound of the normal-approximation 95% confidence interval for average order value; BLANK when fewer than two orders.,"VAR _sd = [Order Value Std Dev]
+RETURN IF ( NOT ISBLANK ( _sd ), [Average Order Value] + 1.96 * DIVIDE ( _sd, SQRT ( [Orders] ) ) )"
+_Measures,Median Household Revenue,11 Statistics,"""\$#,0.00""",Median revenue per known household in context.,"MEDIANX ( FILTER ( VALUES ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 ), CALCULATE ( [Revenue] ) )"
+_Measures,Median Order Value,11 Statistics,"""\$#,0.00""",Median order value in context.,MEDIAN ( Orders[TotalPrice] )
+_Measures,Order Value Std Dev,11 Statistics,"""\$#,0.00""",Sample standard deviation of order value; BLANK when fewer than two orders are in context (STDEV.S is undefined for one value).,"VAR _n = COUNTROWS ( Orders )
+RETURN IF ( _n >= 2, STDEV.S ( Orders[TotalPrice] ) )"
+_Measures,P90 Household Revenue,11 Statistics,"""\$#,0.00""",90th percentile of revenue per known household in context (inclusive method).,"PERCENTILEX.INC ( FILTER ( VALUES ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 ), CALCULATE ( [Revenue] ), 0.9 )"
+_Measures,Top 20% Household Revenue Share,11 Statistics,"""0.0%""",Share of known-household revenue from the top 20% of households by revenue (Pareto concentration; ties at the boundary are included by TOPN).,"VAR _hh = ADDCOLUMNS ( FILTER ( VALUES ( Orders[HouseholdId] ), Orders[HouseholdId] <> 0 ), ""@r"", CALCULATE ( [Revenue] ) )
+VAR _k = ROUNDUP ( COUNTROWS ( _hh ) * 0.2, 0 )
+VAR _top = TOPN ( _k, _hh, [@r], DESC )
+RETURN DIVIDE ( SUMX ( _top, [@r] ), SUMX ( _hh, [@r] ) )"
+_Measures,Colour Decline,12 Helpers,,"Conditional-format colour for ZIP watchlists: red for 3+ years of decline, amber for 1-2, teal otherwise.","VAR _d = [Years of Declining Sales]
+RETURN SWITCH ( TRUE (), _d >= 3, ""#E60000"", _d >= 1, ""#EB9700"", ""#007C92"" )"
+_Measures,Colour Growth,12 Helpers,,"Conditional-format colour: teal for growth, red for decline, grey when blank.","VAR _g = [Revenue YoY %]
+RETURN SWITCH ( TRUE (), ISBLANK ( _g ), ""#4A4D4E"", _g < 0, ""#E60000"", ""#007C92"" )"
+_Measures,Data As-Of Label,12 Helpers,,Footer text: last order date in the data and the selected cutoff.,"""Orders to "" & FORMAT ( [Last Data Date], ""d mmm yyyy"" ) & ""  |  Signature cutoff "" & FORMAT ( [Selected Cutoff], ""d mmm yyyy"" )"

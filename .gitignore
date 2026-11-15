@@ -218,3 +218,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Plan/doc QA renders
+_doc/build/render/
+~$*.docx
+_DaxValidation/_cache/
+
+# ---------------- Customer 360 Profiler ----------------
+# Keep the documentation generators (the template's build/ rule would hide them)
+!_doc/build/
+# Offline source extracts (450 MB, Subscribers.tsv > 100 MB): re-extract with _Data/run_extract.cmd; keep the manifest
+_Data/raw/*
+!_Data/raw/_manifest.csv
+# Backups made before each phase
+_backup/
+# Power BI Desktop local files (data cache and per-user settings)
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+# Regenerable Python layers (rebuilt by notebook 01); keep the data dictionary
+_PythonNotebook/_Data/*.parquet
+# Regenerable documentation screenshots and temporary images
+_doc/build/screens/
+_doc/build/screens3/
+_doc/build/screens_drill/
+_doc/build/tmp_img/
+# Scratch output
+_staging/validate.json

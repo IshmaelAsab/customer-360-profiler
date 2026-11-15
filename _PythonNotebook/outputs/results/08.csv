@@ -1,0 +1,30 @@
+result_set,item,item_sort,series,series_sort,x,value,lower,upper,n
+relative_year_households,Year 1,1,,0,,27288.0,,,
+relative_year_households,Year 2,2,,0,,39793.0,,,
+relative_year_households,Year 3,3,,0,,26085.0,,,
+relative_year_households,Year 4,4,,0,,18682.0,,,
+relative_year_households,Year 5,5,,0,,24326.0,,,
+relative_year_households,Year 6,6,,0,,17082.0,,,
+relative_year_households,Year 7+,7,,0,,7077.0,,,
+slope_gap_by_years_present,1,0,,0,,0.06779052010659638,,,4771.0
+slope_gap_by_years_present,2,1,,0,,0.31997674517835806,,,2232.0
+slope_gap_by_years_present,3,2,,0,,0.2238197271125168,,,1408.0
+slope_gap_by_years_present,4,3,,0,,0.19791223290411006,,,1107.0
+slope_gap_by_years_present,5,4,,0,,0.207207516646387,,,960.0
+slope_gap_by_years_present,6,5,,0,,0.21751486893915678,,,1131.0
+slope_gap_by_years_present,7,6,,0,,0.0,,,1438.0
+zips_by_years_declining,0,0,,0,,7293.0,,,
+zips_by_years_declining,1,1,,0,,5350.0,,,
+zips_by_years_declining,2,2,,0,,394.0,,,
+zips_by_years_declining,3,3,,0,,7.0,,,
+zips_by_years_declining,4,4,,0,,3.0,,,
+zips_by_years_declining,5,5,,0,,0.0,,,
+zips_by_years_declining,6,6,,0,,0.0,,,
+h7_forward_household_change,Slope list only,0,,0,,-0.030487804878048808,,,124.0
+h7_forward_household_change,Both lists,1,,0,,1.2000000000000002,,,42.0
+h7_forward_household_change,Decline list only,2,,0,,0.23512747875354112,,,124.0
+h7_forward_household_change,Neither,3,,0,,-0.19613985448666127,,,1369.0
+watchlist_revenue_at_risk,1,0,,0,,1637070.82,,,5350.0
+watchlist_revenue_at_risk,2,1,,0,,70805.23,,,394.0
+watchlist_revenue_at_risk,3,2,,0,,313.15,,,7.0
+watchlist_revenue_at_risk,4,3,,0,,222.3,,,3.0

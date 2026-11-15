@@ -1,0 +1,487 @@
+grain,key,measure,value,value_type
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Customers,83681,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",First Order Date,2009-10-04T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Households,76128,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Last Data Date,2016-09-20T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Last Order Date,2016-09-19T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Line Revenue,1394626.73,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Order Lines,99793,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Orders,84982,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Revenue,1394626.73,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Units,102195,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Average Order Value,16.4108,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Average Unit Price,13.6467,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Orders PY,75057,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Orders YoY %,0.1322328363776863,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Revenue PY,1234071.79,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Revenue Rolling 12M,160554.94,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Revenue YoY %,0.13010178281443416,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Revenue YTD,102893.88,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Units per Order,1.2025487750347132,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Active Households 12M,9715,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Average Recency Days,1144.5352262267224,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Customers per Household,1.099214480874317,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Female Share,0.41778898435726153,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Male Share,0.4958473249602658,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Multi-member Household Share,0.17531000420344683,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",New Households,72359,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Orders per Household,1.099214480874317,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Repeat Household Rate,0.0760692517864649,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Repeat Households,5791,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Repeat Within 12M Rate,0.07913591136282748,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Returning Households,3769,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Revenue per Household,18.0391,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Unknown Gender Share,0.08636369068247272,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Channel Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Discounted Order Share,0.4296203902002777,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",First-Order AOV,16.3382,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",First-Order Revenue,1182216.13,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Free-Shipping Order Share,0.010614012379092043,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Households with First-Day Ties,632,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Payment Mix %,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Average Ship Delay Days,9.379224995741184,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Distinct Products per Order,1.1695770869125226,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Lines per Order,1.174283966016333,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Max Ship Delay Days,625,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Multi-group Household Share,0.14105191256830601,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Orders Containing Products,84982,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Orders over $200,,blank
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Product Group Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Ship Delay over 7 Days Order Share,0.3224800545997976,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Zero-Value Order Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Holiday-Window Order Share,0.3844814195947377,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Seasonality Index,11.999999996558218,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Weekend Order Share,0.2093031465486809,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Weekend Revenue Share,0.21070371281353542,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Weekend Shopper Score,0.01887841565882632,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Weekend Unit Share,0.2108322324966975,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Active ZIPs,10400,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Average Neighbourhood Bachelors Share,0.5116,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Average Neighbourhood Income,82023.6642,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Census Match Rate,0.9805579036348268,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Households per 10k Population,3.7339652589540266,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",States Active,82,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Valid ZIP Rate,0.9883622414158292,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Households Before Cutoff,70615,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Invalid Tenure Subscribers,1,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Invalid ZIP Orders,989,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Leakage Gap Households,512,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Leakage Gap Share,0.007250584153508461,double
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Negative Ship Delay Lines,11,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Order-Line Reconciliation Difference,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Orders Before Cutoff,78660,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Subscribers Outside Survival Scope,2124152,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Unknown-Customer Orders,1301,int
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",AOV 95% CI Lower,16.3781,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",AOV 95% CI Upper,16.4435,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Median Household Revenue,17,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Median Order Value,16.16,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Order Value Std Dev,4.8786,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",P90 Household Revenue,24,decimal
+spend_band,"{""Orders[SpendBand]"": ""Under $25""}",Top 20% Household Revenue Share,0.3622532531064943,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Customers,51986,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",First Order Date,2009-10-04T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Households,47903,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Last Data Date,2016-09-20T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Last Order Date,2016-09-20T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Line Revenue,1748221.99,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Order Lines,81468,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Orders,52929,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Revenue,1748221.99,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Units,88772,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Average Order Value,33.0296,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Average Unit Price,19.6934,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Orders PY,43813,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Orders YoY %,0.20806609910300597,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Revenue PY,1442632.64,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Revenue Rolling 12M,305589.35,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Revenue YoY %,0.21182755853908866,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Revenue YTD,134557.51,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Units per Order,1.6771901981900281,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Active Households 12M,9491,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Average Recency Days,845.0648596321394,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Customers per Household,1.0852347452142872,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Female Share,0.4123225483784096,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Male Share,0.5041164929019352,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Multi-member Household Share,0.22161451266100243,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",New Households,43291,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Orders per Household,1.0852347452142872,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Repeat Household Rate,0.06678078617205603,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Repeat Households,3199,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Repeat Within 12M Rate,0.09626773171739429,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Returning Households,4612,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Revenue per Household,35.8405,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Unknown Gender Share,0.0835609587196553,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Channel Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Discounted Order Share,0.38916284078671426,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",First-Order AOV,32.986,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",First-Order Revenue,1427998.26,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Free-Shipping Order Share,0.014472217498913639,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Households with First-Day Ties,537,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Payment Mix %,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Average Ship Delay Days,7.031509304266706,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Distinct Products per Order,1.513178030947118,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Lines per Order,1.5391940146233634,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Max Ship Delay Days,625,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Multi-group Household Share,0.24614324781328936,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Orders Containing Products,52929,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Orders over $200,,blank
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Product Group Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Ship Delay over 7 Days Order Share,0.2825861059154717,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Zero-Value Order Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Holiday-Window Order Share,0.37187553137221563,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Seasonality Index,12.000000002745647,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Weekend Order Share,0.22607644202611046,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Weekend Revenue Share,0.22703667055463592,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Weekend Shopper Score,0.024584852828012836,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Weekend Unit Share,0.22271662235840128,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Active ZIPs,8829,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Average Neighbourhood Bachelors Share,0.509,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Average Neighbourhood Income,82595.7655,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Census Match Rate,0.9796078732008356,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Households per 10k Population,2.64098913898044,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",States Active,71,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Valid ZIP Rate,0.9857922877817453,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Households Before Cutoff,44419,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Invalid Tenure Subscribers,1,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Invalid ZIP Orders,752,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Leakage Gap Households,307,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Leakage Gap Share,0.006911456809023166,double
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Negative Ship Delay Lines,22,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Order-Line Reconciliation Difference,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Orders Before Cutoff,48932,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Subscribers Outside Survival Scope,2124152,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Unknown-Customer Orders,943,int
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",AOV 95% CI Lower,32.973,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",AOV 95% CI Upper,33.0862,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Median Household Revenue,31.5,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Median Order Value,31.15,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Order Value Std Dev,6.6466,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",P90 Household Revenue,47.9,decimal
+spend_band,"{""Orders[SpendBand]"": ""$25-49""}",Top 20% Household Revenue Share,0.31180118744900853,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Customers,12153,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",First Order Date,2009-10-04T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Households,11054,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Last Data Date,2016-09-20T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Last Order Date,2016-09-19T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Line Revenue,6679241.99,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Order Lines,26015,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Orders,12424,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Revenue,6679241.99,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Units,40532,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Average Order Value,537.608,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Average Unit Price,164.7894,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Orders PY,9525,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Orders YoY %,0.30435695538057744,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Revenue PY,4954495.75,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Revenue Rolling 12M,1724746.24,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Revenue YoY %,0.34811741235220556,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Revenue YTD,1176879.23,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Units per Order,3.2623953638119767,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Active Households 12M,2428,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Average Recency Days,750.2832735709766,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Customers per Household,1.0994210240636872,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Female Share,0.33621328067143913,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Male Share,0.5834773307002387,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Multi-member Household Share,0.27112357517640673,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",New Households,9716,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Orders per Household,1.0994210240636872,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Repeat Household Rate,0.07671431156142573,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Repeat Households,848,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Repeat Within 12M Rate,0.1418981176780308,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Returning Households,1338,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Revenue per Household,587.5604,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Unknown Gender Share,0.08030938862832222,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Channel Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Discounted Order Share,0.4979072762395364,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",First-Order AOV,536.8544,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",First-Order Revenue,5216077.23,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Free-Shipping Order Share,0.030505473277527367,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Households with First-Day Ties,296,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Payment Mix %,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Average Ship Delay Days,8.468191428022294,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Distinct Products per Order,1.8913393432066967,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Lines per Order,2.0939311010946553,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Max Ship Delay Days,322,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Multi-group Household Share,0.18074905011760448,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Orders Containing Products,12424,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Orders over $200,12394,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Product Group Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Ship Delay over 7 Days Order Share,0.34433354797166776,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Zero-Value Order Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Holiday-Window Order Share,0.35012878300064393,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Seasonality Index,11.999999999281355,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Weekend Order Share,0.22021893110109467,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Weekend Revenue Share,0.22832529234354032,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Weekend Shopper Score,0.021946347263920262,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Weekend Unit Share,0.2080084871212869,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Active ZIPs,3623,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Average Neighbourhood Bachelors Share,0.572,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Average Neighbourhood Income,89902.5497,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Census Match Rate,0.9728937728937729,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Households per 10k Population,1.3450491348201457,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",States Active,63,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Valid ZIP Rate,0.9888119768190599,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Households Before Cutoff,9482,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Invalid Tenure Subscribers,1,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Invalid ZIP Orders,139,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Leakage Gap Households,133,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Leakage Gap Share,0.014026576671588272,double
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Negative Ship Delay Lines,4,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Order-Line Reconciliation Difference,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Orders Before Cutoff,10585,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Subscribers Outside Survival Scope,2124152,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Unknown-Customer Orders,271,int
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",AOV 95% CI Lower,528.6104,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",AOV 95% CI Upper,546.6056,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Median Household Revenue,375,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Median Order Value,360,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Order Value Std Dev,511.6768,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",P90 Household Revenue,1011.9,decimal
+spend_band,"{""Orders[SpendBand]"": ""$200+""}",Top 20% Household Revenue Share,0.4731619827459986,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Customers,16284,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",First Order Date,2009-10-04T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Households,15201,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Last Data Date,2016-09-20T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Last Order Date,2016-09-19T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Line Revenue,2709706.55,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Order Lines,27841,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Orders,16590,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Revenue,2709706.55,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Units,32543,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Average Order Value,163.3337,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Average Unit Price,83.2654,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Orders PY,13817,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Orders YoY %,0.20069479626547007,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Revenue PY,2289168.28,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Revenue Rolling 12M,420538.27,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Revenue YoY %,0.18370788800201268,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Revenue YTD,237691.11,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Units per Order,1.9616033755274263,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Active Households 12M,2657,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Average Recency Days,995.900535688432,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Customers per Household,1.0712453128083679,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Female Share,0.3859002702038811,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Male Share,0.5295996069761729,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Multi-member Household Share,0.2549174396421288,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",New Households,13544,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Orders per Household,1.0712453128083679,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Repeat Household Rate,0.05940398657983027,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Repeat Households,903,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Repeat Within 12M Rate,0.10924516749759468,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Returning Households,1657,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Revenue per Household,175.1198,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Unknown Gender Share,0.08450012281994596,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Channel Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Discounted Order Share,0.4883062085593731,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",First-Order AOV,163.868,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",First-Order Revenue,2219428.52,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Free-Shipping Order Share,0.028390596745027124,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Households with First-Day Ties,320,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Payment Mix %,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Average Ship Delay Days,5.563844689486729,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Distinct Products per Order,1.6047016274864376,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Lines per Order,1.6781796262808921,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Max Ship Delay Days,267,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Multi-group Household Share,0.18406683770804552,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Orders Containing Products,16590,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Orders over $200,,blank
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Product Group Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Ship Delay over 7 Days Order Share,0.20699216395418926,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Zero-Value Order Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Holiday-Window Order Share,0.349789029535865,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Seasonality Index,11.99999999822859,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Weekend Order Share,0.2182640144665461,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Weekend Revenue Share,0.21902117408248506,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Weekend Shopper Score,0.02076405609933256,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Weekend Unit Share,0.20959960667424637,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Active ZIPs,4530,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Average Neighbourhood Bachelors Share,0.5526,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Average Neighbourhood Income,86999.821,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Census Match Rate,0.9758020164986251,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Households per 10k Population,1.4734659491485957,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",States Active,70,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Valid ZIP Rate,0.9864376130198915,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Households Before Cutoff,13814,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Invalid Tenure Subscribers,1,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Invalid ZIP Orders,225,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Leakage Gap Households,82,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Leakage Gap Share,0.005936006949471551,double
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Negative Ship Delay Lines,2,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Order-Line Reconciliation Difference,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Orders Before Cutoff,15017,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Subscribers Outside Survival Scope,2124152,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Unknown-Customer Orders,306,int
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",AOV 95% CI Lower,162.8611,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",AOV 95% CI Upper,163.8063,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Median Household Revenue,175,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Median Order Value,175,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Order Value Std Dev,31.0606,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",P90 Household Revenue,195,decimal
+spend_band,"{""Orders[SpendBand]"": ""$100-199""}",Top 20% Household Revenue Share,0.3792749996968441,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Customers,16529,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",First Order Date,2009-10-04T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Households,15568,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Last Data Date,2016-09-20T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Last Order Date,2016-09-19T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Line Revenue,1177099.04,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Order Lines,39120,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Orders,16930,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Revenue,1177099.04,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Units,49524,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Average Order Value,69.5274,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Average Unit Price,23.7683,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Orders PY,13735,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Orders YoY %,0.23261740080087367,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Revenue PY,953199.92,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Revenue Rolling 12M,223899.12,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Revenue YoY %,0.2348920885347955,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Revenue YTD,102134.16,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Units per Order,2.9252215002953337,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Active Households 12M,3381,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Average Recency Days,793.5270525652692,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Customers per Household,1.061729188078109,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Female Share,0.394518724665739,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Male Share,0.5193296630165164,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Multi-member Household Share,0.28327338129496404,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",New Households,13414,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Orders per Household,1.061729188078109,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Repeat Household Rate,0.050745118191161356,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Repeat Households,790,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Repeat Within 12M Rate,0.12707784539921882,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Returning Households,2154,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Revenue per Household,73.8437,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Unknown Gender Share,0.08615161231774457,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Channel Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Discounted Order Share,0.4340815121086828,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",First-Order AOV,69.6581,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",First-Order Revenue,934394.23,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Free-Shipping Order Share,0.029356172474896632,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Households with First-Day Ties,260,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Payment Mix %,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Average Ship Delay Days,6.896446830265849,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Distinct Products per Order,2.2115770821027763,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Lines per Order,2.3106910809214414,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Max Ship Delay Days,618,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Multi-group Household Share,0.3762204522096608,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Orders Containing Products,16930,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Orders over $200,,blank
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Product Group Revenue Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Ship Delay over 7 Days Order Share,0.3215002953337271,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Zero-Value Order Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Holiday-Window Order Share,0.3883047844063792,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Seasonality Index,11.999999995922177,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Weekend Order Share,0.21204961606615474,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Weekend Revenue Share,0.2127424638796749,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Weekend Shopper Score,0.01940923436018272,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Weekend Unit Share,0.210665535901785,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Active ZIPs,5161,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Average Neighbourhood Bachelors Share,0.52,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Average Neighbourhood Income,84593.1085,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Census Match Rate,0.9738711619506322,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Households per 10k Population,1.3111220691562782,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",States Active,75,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Valid ZIP Rate,0.9810986414648553,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Households Before Cutoff,14287,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Invalid Tenure Subscribers,1,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Invalid ZIP Orders,320,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Leakage Gap Households,69,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Leakage Gap Share,0.004829565339119479,double
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Negative Ship Delay Lines,3,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Order-Line Reconciliation Difference,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Orders Before Cutoff,15474,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Subscribers Outside Survival Scope,2124152,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Unknown-Customer Orders,401,int
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",AOV 95% CI Lower,69.2969,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",AOV 95% CI Upper,69.7579,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Median Household Revenue,67.35,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Median Order Value,65,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Order Value Std Dev,15.3078,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",P90 Household Revenue,98.8,decimal
+spend_band,"{""Orders[SpendBand]"": ""$50-99""}",Top 20% Household Revenue Share,0.33685149544586096,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Customers,8926,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",First Order Date,2009-11-04T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Households,7600,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Last Data Date,2016-09-20T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Last Order Date,2016-09-19T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Line Revenue,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Order Lines,11780,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Orders,9128,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Revenue,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Units,121818,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Average Order Value,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Average Unit Price,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Orders PY,8530,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Orders YoY %,0.07010550996483002,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Revenue PY,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Revenue Rolling 12M,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Revenue YoY %,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Revenue YTD,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Units per Order,13.34553023663453,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Active Households 12M,1141,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Average Recency Days,795.3140652497631,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Customers per Household,1.1744736842105263,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Female Share,0.4018597356038539,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Male Share,0.5021286130405557,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Multi-member Household Share,0.5153947368421052,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",New Households,3934,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Orders per Household,1.1744736842105263,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Repeat Household Rate,0.04802631578947368,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Repeat Households,365,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Repeat Within 12M Rate,0.051051821446895844,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Returning Households,3666,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Revenue per Household,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Unknown Gender Share,0.09601165135559041,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Channel Revenue Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Discounted Order Share,0.20267309377738826,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",First-Order AOV,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",First-Order Revenue,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Free-Shipping Order Share,0.012050832602979842,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Households with First-Day Ties,93,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Payment Mix %,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Average Ship Delay Days,8.358064516129032,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Distinct Products per Order,1.2827563540753726,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Lines per Order,1.2905346187554776,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Max Ship Delay Days,180,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Multi-group Household Share,0.03381578947368421,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Orders Containing Products,9128,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Orders over $200,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Product Group Revenue Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Ship Delay over 7 Days Order Share,0.2642418930762489,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Zero-Value Order Share,1.0,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Holiday-Window Order Share,0.3162795793163891,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Seasonality Index,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Weekend Order Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Weekend Revenue Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Weekend Shopper Score,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Weekend Unit Share,,blank
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Active ZIPs,2809,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Average Neighbourhood Bachelors Share,0.5328,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Average Neighbourhood Income,86169.8045,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Census Match Rate,0.9884495779653487,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Households per 10k Population,1.0632906956143746,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",States Active,60,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Valid ZIP Rate,0.9864154250657318,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Households Before Cutoff,7387,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Invalid Tenure Subscribers,1,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Invalid ZIP Orders,124,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Leakage Gap Households,4,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Leakage Gap Share,0.0005414918099363748,double
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Negative Ship Delay Lines,2,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Order-Line Reconciliation Difference,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Orders Before Cutoff,8818,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Subscribers Outside Survival Scope,2124152,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Unknown-Customer Orders,202,int
+spend_band,"{""Orders[SpendBand]"": ""$0""}",AOV 95% CI Lower,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",AOV 95% CI Upper,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Median Household Revenue,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Median Order Value,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Order Value Std Dev,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",P90 Household Revenue,0,decimal
+spend_band,"{""Orders[SpendBand]"": ""$0""}",Top 20% Household Revenue Share,,blank

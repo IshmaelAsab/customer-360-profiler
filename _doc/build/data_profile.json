@@ -1,0 +1,237 @@
+{
+ "rows": {
+  "Orders": 192983,
+  "OrderLines": 286017,
+  "Customers": 189559,
+  "Products": 4040,
+  "Campaigns": 239,
+  "Calendar": 36890
+ },
+ "orders_revenue": 13708896.3,
+ "lines_revenue": 13708896.3,
+ "order_date_range": [
+  "2009-10-04",
+  "2016-09-20"
+ ],
+ "orders_by_year": {
+  "2009": 7693,
+  "2010": 18519,
+  "2011": 26885,
+  "2012": 20528,
+  "2013": 28565,
+  "2014": 44181,
+  "2015": 31115,
+  "2016": 15497
+ },
+ "revenue_by_year": {
+  "2009": 262628.0,
+  "2010": 967429.0,
+  "2011": 1380650.0,
+  "2012": 1404149.0,
+  "2013": 2141927.0,
+  "2014": 3119911.0,
+  "2015": 2678047.0,
+  "2016": 1754156.0
+ },
+ "paymenttype": {
+  "VI": 77017,
+  "AE": 47382,
+  "MC": 47318,
+  "DB": 12739,
+  "OC": 8214,
+  "??": 313
+ },
+ "channel": {
+  "PARTNER": 84518,
+  "WEB": 53362,
+  "AD": 40652,
+  "INSERT": 7333,
+  "REFERRAL": 2550,
+  "MAIL": 1755,
+  "BULK": 1295,
+  "CATALOG": 710,
+  "EMPLOYEE": 642,
+  "EMAIL": 128,
+  "INTERNAL": 34,
+  "CONFERENCE": 3,
+  "SURVEY": 1
+ },
+ "orders_unmatched_campaign": 0,
+ "orders_cust_not_in_customers": 3424,
+ "orders_cust0": 3424,
+ "customers_no_orders": 0,
+ "households": 156258,
+ "cust_per_hh_dist": {
+  "1": 134293,
+  "2": 16039,
+  "3": 3677,
+  "4": 1221,
+  "5": 523,
+  "6": 244,
+  "7": 110,
+  "8": 63
+ },
+ "gender": {
+  "M": 96481,
+  "F": 76874,
+  "NaN": 16204
+ },
+ "zip_valid5": 190434,
+ "zip_len5": 192555,
+ "zip_distinct_valid": 13628,
+ "state_top": {
+  "NY": 53537,
+  "NJ": 21274,
+  "CA": 17839,
+  "FL": 10185,
+  "CT": 9369,
+  "PA": 7079,
+  "MA": 6942,
+  "TX": 6247
+ },
+ "product_groups": {
+  "ARTWORK": 3300,
+  "BOOK": 240,
+  "GAME": 231,
+  "APPAREL": 86,
+  "OCCASION": 71,
+  "OTHER": 55,
+  "CALENDAR": 31,
+  "FREEBIE": 25,
+  "#N/A": 1
+ },
+ "line_rev_by_group": {
+  "#N/A": 0.0,
+  "APPAREL": 206489.0,
+  "ARTWORK": 9137892.0,
+  "BOOK": 2483487.0,
+  "CALENDAR": 270197.0,
+  "FREEBIE": 0.0,
+  "GAME": 361627.0,
+  "OCCASION": 1021676.0,
+  "OTHER": 227528.0
+ },
+ "lines_unmatched_product": 0,
+ "ship_delay": {
+  "null_ship": 0,
+  "neg": 44,
+  "p50": 4.0,
+  "p95": 31.0,
+  "max": 625.0,
+  "gt7_lines": 77097
+ },
+ "orders_zero_price": 9128,
+ "orders_zero_units": 0,
+ "orders_no_lines": 0,
+ "orders_price_mismatch": 0,
+ "orders_nlines_mismatch": 0,
+ "hh_with_orders": 156258,
+ "hh_orders_dist": {
+  "1": 134293,
+  "2": 16039,
+  "3": 3677,
+  "4": 1221,
+  "5": 523,
+  "6": 505
+ },
+ "hh_repeat_rate": 0.14056880287729268,
+ "hh_rev_p50_p90_p99": [
+  26.99,
+  195.0,
+  900.0
+ ],
+ "hh_first_lt_2016": 144348,
+ "hh_first_day_ties": 1242,
+ "dow": {
+  "Mon": 36299,
+  "Tue": 32948,
+  "Wed": 30172,
+  "Thu": 27952,
+  "Fri": 24545,
+  "Sun": 22950,
+  "Sat": 18117
+ },
+ "calendar_range": [
+  "1950-01-01",
+  "2050-12-31"
+ ],
+ "zipcensus_rows": 32989,
+ "zipcensus_cols": 666,
+ "orders_zip_in_census_pct": 0.9791843893422393,
+ "sub_rows": 5068035,
+ "sub_active": 2390959,
+ "sub_start_range": [
+  "1958-01-02",
+  "2006-12-28"
+ ],
+ "sub_stop_range": [
+  "2004-01-01",
+  "2006-12-28"
+ ],
+ "sub_market": {
+  "Gotham": 2548994,
+  "Metropolis": 1584183,
+  "Smallville": 934858
+ },
+ "sub_channel": {
+  "Dealer": 2765380,
+  "Store": 820084,
+  "Mail": 771273,
+  "Chain": 711298
+ },
+ "sub_rateplan": {
+  "Bottom": 4128176,
+  "Middle": 612038,
+  "Top": 327821
+ },
+ "sub_stoptype": {
+  "(active)": 2390959,
+  "V": 1871111,
+  "I": 790457,
+  "M": 15508
+ },
+ "sub_fee_quant": [
+  0.0,
+  30.0,
+  35.0,
+  40.0,
+  360.0
+ ],
+ "sub_tenure_quant": [
+  -11.0,
+  316.0,
+  548.0,
+  1066.0,
+  53002.0
+ ],
+ "sub_neg_tenure": 1,
+ "sub_starts_by_year": {
+  "1958.0": 1,
+  "1988.0": 70,
+  "1989.0": 213,
+  "1990.0": 596,
+  "1991.0": 1011,
+  "1992.0": 2288,
+  "1993.0": 3890,
+  "1994.0": 7371,
+  "1995.0": 11638,
+  "1996.0": 22320,
+  "1997.0": 42462,
+  "1998.0": 66701,
+  "1999.0": 102617,
+  "2000.0": 146975,
+  "2001.0": 250471,
+  "2002.0": 482291,
+  "2003.0": 865219,
+  "2004.0": 1112707,
+  "2005.0": 1292819,
+  "2006.0": 656194
+ },
+ "sub_2005_jan_may_aug": {
+  "1": 124993,
+  "8": 122953,
+  "5": 95399
+ },
+ "sub_smallville_before_lt": 485943,
+ "sub_started_before_2004": 2006134
+}

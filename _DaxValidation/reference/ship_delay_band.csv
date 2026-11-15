@@ -1,0 +1,568 @@
+grain,key,measure,value,value_type
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Customers,189559,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",First Order Date,2009-10-04T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Last Data Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Last Order Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Line Revenue,2134435.44,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Order Lines,66410,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Orders,192983,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Revenue,13708896.3,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Units,435384,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Average Order Value,71.0368,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Average Unit Price,31.4869,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Orders PY,164477,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Orders YoY %,0.17331298601020204,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Revenue PY,10873568.38,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Revenue Rolling 12M,2835327.92,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Revenue YoY %,0.2607541352492051,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Revenue YTD,1754155.89,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Units per Order,2.2560743692449594,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Active Households 12M,27302,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Average Recency Days,957.7990827721894,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Customers per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Female Share,0.405541282661335,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Male Share,0.5089760971518102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Multi-member Household Share,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",New Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Orders per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Repeat Household Rate,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Repeat Households,21965,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Repeat Within 12M Rate,0.09293738182627072,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Returning Households,0,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Revenue per Household,85.7341,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Unknown Gender Share,0.08548262018685475,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Channel Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Discounted Order Share,0.4176222776099449,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",First-Order AOV,70.2691,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",First-Order Revenue,10980114.37,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Free-Shipping Order Share,0.016193136182979847,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Households with First-Day Ties,1242,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Payment Mix %,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Average Ship Delay Days,5.29995482608041,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Distinct Products per Order,1.4372327428222358,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Lines per Order,0.34412357565174134,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Max Ship Delay Days,7,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Multi-group Household Share,0.04957186192066966,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Orders Containing Products,45836,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Orders over $200,12394,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Product Group Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Ship Delay over 7 Days Order Share,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Zero-Value Order Share,0.047299503065036816,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Holiday-Window Order Share,0.37293958535207766,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Seasonality Index,12.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Weekend Order Share,0.21593103260721763,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Weekend Revenue Share,0.22319123312647715,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Weekend Shopper Score,0.021502151092740725,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Weekend Unit Share,0.2136775033007405,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Active ZIPs,13628,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Average Neighbourhood Income,83218.1725,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Census Match Rate,0.9791843893422393,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Households per 10k Population,6.659198865619038,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",States Active,91,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Valid ZIP Rate,0.9867915826782669,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Households Before Cutoff,144348,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Invalid Tenure Subscribers,1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Invalid ZIP Orders,2549,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Leakage Gap Households,2177,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Leakage Gap Share,0.015081608335411644,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Negative Ship Delay Lines,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Order-Line Reconciliation Difference,11574460.86,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Orders Before Cutoff,177486,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Subscribers Outside Survival Scope,2124152,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Unknown-Customer Orders,3424,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",AOV 95% CI Lower,70.2181,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",AOV 95% CI Upper,71.8555,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Median Household Revenue,26.99,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Median Order Value,25.95,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Order Value Std Dev,183.5104,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",P90 Household Revenue,195,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""4-7 days""}",Top 20% Household Revenue Share,0.74764040566167,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Customers,189559,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",First Order Date,2009-10-04T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Last Data Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Last Order Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Line Revenue,1659538.73,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Order Lines,36639,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Orders,192983,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Revenue,13708896.3,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Units,435384,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Average Order Value,71.0368,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Average Unit Price,31.4869,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Orders PY,164477,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Orders YoY %,0.17331298601020204,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Revenue PY,10873568.38,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Revenue Rolling 12M,2835327.92,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Revenue YoY %,0.2607541352492051,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Revenue YTD,1754155.89,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Units per Order,2.2560743692449594,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Active Households 12M,27302,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Average Recency Days,957.7990827721894,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Customers per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Female Share,0.405541282661335,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Male Share,0.5089760971518102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Multi-member Household Share,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",New Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Orders per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Repeat Household Rate,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Repeat Households,21965,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Repeat Within 12M Rate,0.09293738182627072,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Returning Households,0,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Revenue per Household,85.7341,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Unknown Gender Share,0.08548262018685475,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Channel Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Discounted Order Share,0.4176222776099449,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",First-Order AOV,70.2691,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",First-Order Revenue,10980114.37,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Free-Shipping Order Share,0.016193136182979847,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Households with First-Day Ties,1242,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Payment Mix %,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Average Ship Delay Days,10.301645787275854,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Distinct Products per Order,1.35291042825673,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Lines per Order,0.18985610131462358,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Max Ship Delay Days,14,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Multi-group Household Share,0.026449845767896683,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Orders Containing Products,26783,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Orders over $200,12394,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Product Group Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Ship Delay over 7 Days Order Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Zero-Value Order Share,0.047299503065036816,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Holiday-Window Order Share,0.37293958535207766,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Seasonality Index,12.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Weekend Order Share,0.21593103260721763,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Weekend Revenue Share,0.22319123312647715,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Weekend Shopper Score,0.021502151092740725,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Weekend Unit Share,0.2136775033007405,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Active ZIPs,13628,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Average Neighbourhood Income,83218.1725,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Census Match Rate,0.9791843893422393,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Households per 10k Population,6.659198865619038,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",States Active,91,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Valid ZIP Rate,0.9867915826782669,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Households Before Cutoff,144348,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Invalid Tenure Subscribers,1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Invalid ZIP Orders,2549,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Leakage Gap Households,2177,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Leakage Gap Share,0.015081608335411644,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Negative Ship Delay Lines,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Order-Line Reconciliation Difference,12049357.57,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Orders Before Cutoff,177486,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Subscribers Outside Survival Scope,2124152,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Unknown-Customer Orders,3424,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",AOV 95% CI Lower,70.2181,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",AOV 95% CI Upper,71.8555,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Median Household Revenue,26.99,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Median Order Value,25.95,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Order Value Std Dev,183.5104,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",P90 Household Revenue,195,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""8-14 days""}",Top 20% Household Revenue Share,0.74764040566167,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Customers,189559,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",First Order Date,2009-10-04T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Last Data Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Last Order Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Line Revenue,7674631.16,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Order Lines,142466,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Orders,192983,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Revenue,13708896.3,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Units,435384,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Average Order Value,71.0368,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Average Unit Price,31.4869,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Orders PY,164477,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Orders YoY %,0.17331298601020204,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Revenue PY,10873568.38,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Revenue Rolling 12M,2835327.92,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Revenue YoY %,0.2607541352492051,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Revenue YTD,1754155.89,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Units per Order,2.2560743692449594,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Active Households 12M,27302,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Average Recency Days,957.7990827721894,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Customers per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Female Share,0.405541282661335,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Male Share,0.5089760971518102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Multi-member Household Share,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",New Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Orders per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Repeat Household Rate,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Repeat Households,21965,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Repeat Within 12M Rate,0.09293738182627072,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Returning Households,0,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Revenue per Household,85.7341,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Unknown Gender Share,0.08548262018685475,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Channel Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Discounted Order Share,0.4176222776099449,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",First-Order AOV,70.2691,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",First-Order Revenue,10980114.37,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Free-Shipping Order Share,0.016193136182979847,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Households with First-Day Ties,1242,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Payment Mix %,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Average Ship Delay Days,1.5204399646231381,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Distinct Products per Order,1.4488958795953615,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Lines per Order,0.7382308286222102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Max Ship Delay Days,3,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Multi-group Household Share,0.10651614637330568,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Orders Containing Products,97272,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Orders over $200,12394,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Product Group Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Ship Delay over 7 Days Order Share,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Zero-Value Order Share,0.047299503065036816,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Holiday-Window Order Share,0.37293958535207766,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Seasonality Index,12.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Weekend Order Share,0.21593103260721763,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Weekend Revenue Share,0.22319123312647715,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Weekend Shopper Score,0.021502151092740725,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Weekend Unit Share,0.2136775033007405,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Active ZIPs,13628,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Average Neighbourhood Income,83218.1725,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Census Match Rate,0.9791843893422393,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Households per 10k Population,6.659198865619038,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",States Active,91,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Valid ZIP Rate,0.9867915826782669,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Households Before Cutoff,144348,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Invalid Tenure Subscribers,1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Invalid ZIP Orders,2549,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Leakage Gap Households,2177,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Leakage Gap Share,0.015081608335411644,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Negative Ship Delay Lines,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Order-Line Reconciliation Difference,6034265.14,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Orders Before Cutoff,177486,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Subscribers Outside Survival Scope,2124152,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Unknown-Customer Orders,3424,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",AOV 95% CI Lower,70.2181,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",AOV 95% CI Upper,71.8555,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Median Household Revenue,26.99,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Median Order Value,25.95,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Order Value Std Dev,183.5104,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",P90 Household Revenue,195,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""0-3 days""}",Top 20% Household Revenue Share,0.74764040566167,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Customers,189559,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",First Order Date,2009-10-04T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Last Data Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Last Order Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Line Revenue,1456654.4,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Order Lines,25296,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Orders,192983,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Revenue,13708896.3,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Units,435384,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Average Order Value,71.0368,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Average Unit Price,31.4869,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Orders PY,164477,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Orders YoY %,0.17331298601020204,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Revenue PY,10873568.38,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Revenue Rolling 12M,2835327.92,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Revenue YoY %,0.2607541352492051,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Revenue YTD,1754155.89,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Units per Order,2.2560743692449594,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Active Households 12M,27302,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Average Recency Days,957.7990827721894,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Customers per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Female Share,0.405541282661335,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Male Share,0.5089760971518102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Multi-member Household Share,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",New Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Orders per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Repeat Household Rate,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Repeat Households,21965,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Repeat Within 12M Rate,0.09293738182627072,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Returning Households,0,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Revenue per Household,85.7341,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Unknown Gender Share,0.08548262018685475,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Channel Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Discounted Order Share,0.4176222776099449,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",First-Order AOV,70.2691,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",First-Order Revenue,10980114.37,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Free-Shipping Order Share,0.016193136182979847,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Households with First-Day Ties,1242,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Payment Mix %,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Average Ship Delay Days,21.164492409867172,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Distinct Products per Order,1.1744564448427108,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Lines per Order,0.13107890332309063,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Max Ship Delay Days,30,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Multi-group Household Share,0.012690550243827516,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Orders Containing Products,21203,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Orders over $200,12394,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Product Group Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Ship Delay over 7 Days Order Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Zero-Value Order Share,0.047299503065036816,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Holiday-Window Order Share,0.37293958535207766,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Seasonality Index,12.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Weekend Order Share,0.21593103260721763,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Weekend Revenue Share,0.22319123312647715,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Weekend Shopper Score,0.021502151092740725,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Weekend Unit Share,0.2136775033007405,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Active ZIPs,13628,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Average Neighbourhood Income,83218.1725,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Census Match Rate,0.9791843893422393,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Households per 10k Population,6.659198865619038,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",States Active,91,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Valid ZIP Rate,0.9867915826782669,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Households Before Cutoff,144348,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Invalid Tenure Subscribers,1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Invalid ZIP Orders,2549,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Leakage Gap Households,2177,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Leakage Gap Share,0.015081608335411644,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Negative Ship Delay Lines,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Order-Line Reconciliation Difference,12252241.9,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Orders Before Cutoff,177486,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Subscribers Outside Survival Scope,2124152,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Unknown-Customer Orders,3424,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",AOV 95% CI Lower,70.2181,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",AOV 95% CI Upper,71.8555,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Median Household Revenue,26.99,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Median Order Value,25.95,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Order Value Std Dev,183.5104,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",P90 Household Revenue,195,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""15-30 days""}",Top 20% Household Revenue Share,0.74764040566167,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Customers,189559,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",First Order Date,2009-10-04T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Last Data Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Last Order Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Line Revenue,600795.08,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Order Lines,11927,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Orders,192983,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Revenue,13708896.3,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Units,435384,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Average Order Value,71.0368,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Average Unit Price,31.4869,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Orders PY,164477,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Orders YoY %,0.17331298601020204,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Revenue PY,10873568.38,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Revenue Rolling 12M,2835327.92,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Revenue YoY %,0.2607541352492051,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Revenue YTD,1754155.89,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Units per Order,2.2560743692449594,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Active Households 12M,27302,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Average Recency Days,957.7990827721894,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Customers per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Female Share,0.405541282661335,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Male Share,0.5089760971518102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Multi-member Household Share,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",New Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Orders per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Repeat Household Rate,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Repeat Households,21965,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Repeat Within 12M Rate,0.09293738182627072,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Returning Households,0,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Revenue per Household,85.7341,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Unknown Gender Share,0.08548262018685475,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Channel Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Discounted Order Share,0.4176222776099449,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",First-Order AOV,70.2691,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",First-Order Revenue,10980114.37,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Free-Shipping Order Share,0.016193136182979847,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Households with First-Day Ties,1242,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Payment Mix %,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Average Ship Delay Days,41.64022805399514,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Distinct Products per Order,1.1146753745678064,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Lines per Order,0.061803371281408205,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Max Ship Delay Days,60,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Multi-group Household Share,0.0036670122489728526,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Orders Containing Products,10412,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Orders over $200,12394,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Product Group Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Ship Delay over 7 Days Order Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Zero-Value Order Share,0.047299503065036816,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Holiday-Window Order Share,0.37293958535207766,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Seasonality Index,12.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Weekend Order Share,0.21593103260721763,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Weekend Revenue Share,0.22319123312647715,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Weekend Shopper Score,0.021502151092740725,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Weekend Unit Share,0.2136775033007405,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Active ZIPs,13628,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Average Neighbourhood Income,83218.1725,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Census Match Rate,0.9791843893422393,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Households per 10k Population,6.659198865619038,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",States Active,91,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Valid ZIP Rate,0.9867915826782669,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Households Before Cutoff,144348,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Invalid Tenure Subscribers,1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Invalid ZIP Orders,2549,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Leakage Gap Households,2177,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Leakage Gap Share,0.015081608335411644,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Negative Ship Delay Lines,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Order-Line Reconciliation Difference,13108101.22,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Orders Before Cutoff,177486,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Subscribers Outside Survival Scope,2124152,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Unknown-Customer Orders,3424,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",AOV 95% CI Lower,70.2181,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",AOV 95% CI Upper,71.8555,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Median Household Revenue,26.99,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Median Order Value,25.95,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Order Value Std Dev,183.5104,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",P90 Household Revenue,195,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""31-60 days""}",Top 20% Household Revenue Share,0.74764040566167,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Customers,189559,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",First Order Date,2009-10-04T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Last Data Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Last Order Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Line Revenue,181617.51,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Order Lines,3235,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Orders,192983,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Revenue,13708896.3,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Units,435384,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Average Order Value,71.0368,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Average Unit Price,31.4869,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Orders PY,164477,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Orders YoY %,0.17331298601020204,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Revenue PY,10873568.38,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Revenue Rolling 12M,2835327.92,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Revenue YoY %,0.2607541352492051,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Revenue YTD,1754155.89,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Units per Order,2.2560743692449594,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Active Households 12M,27302,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Average Recency Days,957.7990827721894,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Customers per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Female Share,0.405541282661335,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Male Share,0.5089760971518102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Multi-member Household Share,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",New Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Orders per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Repeat Household Rate,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Repeat Households,21965,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Repeat Within 12M Rate,0.09293738182627072,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Returning Households,0,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Revenue per Household,85.7341,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Unknown Gender Share,0.08548262018685475,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Channel Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Discounted Order Share,0.4176222776099449,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",First-Order AOV,70.2691,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",First-Order Revenue,10980114.37,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Free-Shipping Order Share,0.016193136182979847,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Households with First-Day Ties,1242,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Payment Mix %,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Average Ship Delay Days,86.1870170015456,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Distinct Products per Order,1.3343182777543268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Lines per Order,0.01676313457662074,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Max Ship Delay Days,625,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Multi-group Household Share,0.0020158967860845526,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Orders Containing Products,2369,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Orders over $200,12394,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Product Group Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Ship Delay over 7 Days Order Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Zero-Value Order Share,0.047299503065036816,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Holiday-Window Order Share,0.37293958535207766,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Seasonality Index,12.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Weekend Order Share,0.21593103260721763,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Weekend Revenue Share,0.22319123312647715,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Weekend Shopper Score,0.021502151092740725,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Weekend Unit Share,0.2136775033007405,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Active ZIPs,13628,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Average Neighbourhood Income,83218.1725,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Census Match Rate,0.9791843893422393,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Households per 10k Population,6.659198865619038,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",States Active,91,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Valid ZIP Rate,0.9867915826782669,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Households Before Cutoff,144348,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Invalid Tenure Subscribers,1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Invalid ZIP Orders,2549,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Leakage Gap Households,2177,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Leakage Gap Share,0.015081608335411644,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Negative Ship Delay Lines,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Order-Line Reconciliation Difference,13527278.79,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Orders Before Cutoff,177486,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Subscribers Outside Survival Scope,2124152,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Unknown-Customer Orders,3424,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",AOV 95% CI Lower,70.2181,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",AOV 95% CI Upper,71.8555,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Median Household Revenue,26.99,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Median Order Value,25.95,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Order Value Std Dev,183.5104,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",P90 Household Revenue,195,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""61+ days""}",Top 20% Household Revenue Share,0.74764040566167,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Customers,189559,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",First Order Date,2009-10-04T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Last Data Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Last Order Date,2016-09-20T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Line Revenue,1223.98,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Order Lines,44,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Orders,192983,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Revenue,13708896.3,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Units,435384,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Average Order Value,71.0368,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Average Unit Price,31.4869,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Orders PY,164477,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Orders YoY %,0.17331298601020204,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Revenue PY,10873568.38,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Revenue Rolling 12M,2835327.92,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Revenue YoY %,0.2607541352492051,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Revenue YTD,1754155.89,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Units per Order,2.2560743692449594,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Active Households 12M,27302,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Average Recency Days,957.7990827721894,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Customers per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Female Share,0.405541282661335,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Male Share,0.5089760971518102,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Multi-member Household Share,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",New Households,156258,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Orders per Household,1.2131154884869895,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Repeat Household Rate,0.14056880287729268,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Repeat Households,21965,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Repeat Within 12M Rate,0.09293738182627072,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Returning Households,0,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Revenue per Household,85.7341,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Unknown Gender Share,0.08548262018685475,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Channel Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Discounted Order Share,0.4176222776099449,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",First-Order AOV,70.2691,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",First-Order Revenue,10980114.37,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Free-Shipping Order Share,0.016193136182979847,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Households with First-Day Ties,1242,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Payment Mix %,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Average Ship Delay Days,-104.18181818181819,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Distinct Products per Order,1.72,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Lines per Order,0.00022799935745635626,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Max Ship Delay Days,-1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Multi-group Household Share,8.319574037809265e-05,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Orders Containing Products,25,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Orders over $200,12394,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Product Group Revenue Share,1.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Ship Delay over 7 Days Order Share,,blank
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Zero-Value Order Share,0.047299503065036816,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Holiday-Window Order Share,0.37293958535207766,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Seasonality Index,12.0,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Weekend Order Share,0.21593103260721763,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Weekend Revenue Share,0.22319123312647715,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Weekend Shopper Score,0.021502151092740725,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Weekend Unit Share,0.2136775033007405,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Active ZIPs,13628,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Average Neighbourhood Income,83218.1725,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Census Match Rate,0.9791843893422393,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Households per 10k Population,6.659198865619038,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",States Active,91,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Valid ZIP Rate,0.9867915826782669,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Households Before Cutoff,144348,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Invalid Tenure Subscribers,1,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Invalid ZIP Orders,2549,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Leakage Gap Households,2177,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Leakage Gap Share,0.015081608335411644,double
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Negative Ship Delay Lines,44,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Order-Line Reconciliation Difference,13707672.32,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Orders Before Cutoff,177486,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Subscribers Outside Survival Scope,2124152,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Unknown-Customer Orders,3424,int
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",AOV 95% CI Lower,70.2181,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",AOV 95% CI Upper,71.8555,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Median Household Revenue,26.99,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Median Order Value,25.95,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Order Value Std Dev,183.5104,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",P90 Household Revenue,195,decimal
+ship_delay_band,"{""OrderLines[ShipDelayBand]"": ""Negative""}",Top 20% Household Revenue Share,0.74764040566167,double

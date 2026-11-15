@@ -1,0 +1,86 @@
+/// Kaplan-Meier life tables from notebook 09 (left-truncation rule, survival at the start of day t; matches the DAX Survival measure): group type x group x tenure day 0-1095 with at risk, stops, hazard, survival, RMST-365. Survival and hazard are blank where fewer than 1,000 subscribers are at risk. Disconnected. Source: _PythonNotebook\outputs\subscriber_survival.csv.
+table 'Subscriber Survival'
+	lineageTag: cf40277c-530a-4a94-956a-f9362e167114
+
+	/// Overall, Market, Channel, Rate plan, 2005 start cohort.
+	column GroupType
+		dataType: string
+		lineageTag: 6ff8a0ce-370f-4fe1-984a-4e6c316f1c51
+		sourceColumn: GroupType
+		sortByColumn: GroupTypeSort
+
+	column Group
+		dataType: string
+		lineageTag: d10fe628-3897-4efd-a940-184bfb0280cd
+		sourceColumn: Group
+		sortByColumn: GroupSort
+
+	/// Days since subscription start.
+	column TenureDay
+		dataType: int64
+		lineageTag: 834d01f2-9830-45c1-850d-8da4f3c18d66
+		summarizeBy: none
+		sourceColumn: TenureDay
+
+	column AtRisk
+		dataType: int64
+		isHidden
+		lineageTag: 52d3e509-7933-4d05-86b2-9c08f27e5c42
+		sourceColumn: AtRisk
+
+	column Stops
+		dataType: int64
+		isHidden
+		lineageTag: 2f2ed942-e5af-4c96-90db-af19bf86bdf0
+		sourceColumn: Stops
+
+	column Hazard
+		dataType: double
+		isHidden
+		lineageTag: c87f1f88-76bc-4895-9046-f5a763b1bde2
+		sourceColumn: Hazard
+
+	column Survival
+		dataType: double
+		isHidden
+		lineageTag: bc3b418e-1140-41ef-9682-db24760a2292
+		sourceColumn: Survival
+
+	/// Yes when at least 1,000 subscribers are at risk.
+	column Reliable
+		dataType: string
+		lineageTag: 452683a3-4ae7-4405-adf6-ca14d4865f16
+		sourceColumn: Reliable
+
+	column RMST365
+		dataType: double
+		isHidden
+		lineageTag: 73efb2ce-acfe-44d0-bf96-21003aa26f4f
+		sourceColumn: RMST365
+
+	column GroupSort
+		dataType: int64
+		isHidden
+		lineageTag: f9e46e70-d8c2-46be-8717-d6615fa1bfb7
+		summarizeBy: none
+		sourceColumn: GroupSort
+
+	column GroupTypeSort
+		dataType: int64
+		isHidden
+		lineageTag: ab94d2ad-ec90-4889-bfb8-58f730410d0d
+		summarizeBy: none
+		sourceColumn: GroupTypeSort
+
+	partition 'Subscriber Survival' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("subscriber_survival"),
+				    Typed = Table.TransformColumnTypes(Source, {{"group_type", type text}, {"group", type text}, {"tenure_days", Int64.Type}, {"at_risk", Int64.Type}, {"stops", Int64.Type}, {"hazard", type number}, {"survival", type number}, {"reliable", type text}, {"rmst_365", type number}, {"group_sort", Int64.Type}, {"group_type_sort", Int64.Type}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"group_type", "GroupType"}, {"group", "Group"}, {"tenure_days", "TenureDay"}, {"at_risk", "AtRisk"}, {"stops", "Stops"}, {"hazard", "Hazard"}, {"survival", "Survival"}, {"reliable", "Reliable"}, {"rmst_365", "RMST365"}, {"group_sort", "GroupSort"}, {"group_type_sort", "GroupTypeSort"}}),
+				    Rel = Table.TransformColumns(Renamed, {{"Reliable", each if _ = "True" then "Yes" else "No", type text}}),
+				    Label = Table.TransformColumns(Rel, {{"GroupType", each if _ = "overall" then "Overall" else if _ = "market" then "Market" else if _ = "channel" then "Channel" else if _ = "rate_plan" then "Rate plan" else if _ = "cohort_2005" then "2005 start cohort" else _, type text}})
+				in
+				    Label
+

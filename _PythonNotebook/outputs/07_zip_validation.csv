@@ -1,0 +1,12 @@
+check,python,power_bi,match
+order_rows,192983.0,,
+between_valid,190813.0,,
+like_valid,190434.0,,
+len5,192555.0,,
+distinct_valid_zips,13628.0,,
+Valid ZIP Rate,0.9867915826782669,0.9867915826782669,1.0
+Census Match Rate,0.9791843893422393,0.9791843893422393,1.0
+Active ZIPs,13628.0,13628.0,1.0
+Invalid ZIP Orders,2549.0,2549.0,1.0
+Distinct state values (incl. blank),92.0,92.0,1.0
+Orders with state '.',2.0,2.0,1.0

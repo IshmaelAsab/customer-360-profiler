@@ -1,0 +1,109 @@
+grain,key,measure,value,value_type
+total,{},Customers,189559,int
+total,{},First Order Date,2009-10-04T00:00:00,datetime
+total,{},Households,156258,int
+total,{},Last Data Date,2016-09-20T00:00:00,datetime
+total,{},Last Order Date,2016-09-20T00:00:00,datetime
+total,{},Line Revenue,13708896.3,decimal
+total,{},Order Lines,286017,int
+total,{},Orders,192983,int
+total,{},Revenue,13708896.3,decimal
+total,{},Selected Cutoff,2016-01-01T00:00:00,datetime
+total,{},Units,435384,int
+total,{},Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+total,{},Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+total,{},Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+total,{},Average Order Value,71.0368,decimal
+total,{},Average Unit Price,31.4869,decimal
+total,{},Orders PY,164477,int
+total,{},Orders YoY %,0.17331298601020204,double
+total,{},Revenue PY,10873568.38,decimal
+total,{},Revenue Rolling 12M,2835327.92,decimal
+total,{},Revenue YoY %,0.2607541352492051,double
+total,{},Revenue YTD,1754155.89,decimal
+total,{},Units per Order,2.2560743692449594,double
+total,{},Active Households 12M,27302,int
+total,{},Average Recency Days,957.7990827721894,double
+total,{},Customers per Household,1.2131154884869895,double
+total,{},Female Share,0.405541282661335,double
+total,{},Male Share,0.5089760971518102,double
+total,{},Multi-member Household Share,0.14056880287729268,double
+total,{},New Households,156258,int
+total,{},Orders per Household,1.2131154884869895,double
+total,{},Repeat Household Rate,0.14056880287729268,double
+total,{},Repeat Households,21965,int
+total,{},Repeat Within 12M Rate,0.09293738182627072,double
+total,{},Returning Households,0,int
+total,{},Revenue per Household,85.7341,decimal
+total,{},Unknown Gender Share,0.08548262018685475,double
+total,{},Channel Revenue Share,1.0,double
+total,{},Discounted Order Share,0.4176222776099449,double
+total,{},First-Order AOV,70.2691,decimal
+total,{},First-Order Revenue,10980114.37,decimal
+total,{},Free-Shipping Order Share,0.016193136182979847,double
+total,{},Households with First-Day Ties,1242,int
+total,{},Payment Mix %,1.0,double
+total,{},Average Ship Delay Days,7.874615844512738,double
+total,{},Distinct Products per Order,1.4444536565396953,double
+total,{},Lines per Order,1.4820839141271511,double
+total,{},Max Ship Delay Days,625,int
+total,{},Multi-group Household Share,0.2236621484979969,double
+total,{},Orders Containing Products,192983,int
+total,{},Orders over $200,12394,int
+total,{},Product Group Revenue Share,1.0,double
+total,{},Ship Delay over 7 Days Order Share,0.3001766995020287,double
+total,{},Zero-Value Order Share,0.047299503065036816,double
+total,{},Holiday-Window Order Share,0.37293958535207766,double
+total,{},Seasonality Index,12.0,double
+total,{},Weekend Order Share,0.21593103260721763,double
+total,{},Weekend Revenue Share,0.22319123312647715,double
+total,{},Weekend Shopper Score,0.021502151092740725,double
+total,{},Weekend Unit Share,0.2136775033007405,double
+total,{},Active ZIPs,13628,int
+total,{},Average Neighbourhood Bachelors Share,0.5189,decimal
+total,{},Average Neighbourhood Income,83218.1725,decimal
+total,{},Census Match Rate,0.9791843893422393,double
+total,{},Households per 10k Population,6.659198865619038,double
+total,{},States Active,91,int
+total,{},Valid ZIP Rate,0.9867915826782669,double
+total,{},Declining ZIPs,5754,int
+total,{},Year 1 Index,1.191370460229647,double
+total,{},Year 1/2 Growth,0.6857487497801121,double
+total,{},Years of Declining Sales,1,int
+total,{},ZIP Households (Relative Year),,blank
+total,{},ZIP Slope,3850.5,double
+total,{},Active Subscribers,2390959,int
+total,{},Average Monthly Fee,39.2922,decimal
+total,{},Average Tenure Days,791.1192936310772,double
+total,{},Early Stop Rate 90 Days,0.10564168951994919,double
+total,{},Hazard,,blank
+total,{},Involuntary Stop Share,0.29526879326548816,double
+total,{},Migration Stop Share,0.0057928874637851145,double
+total,{},Retention 365 Days,0.7125717564569695,double
+total,{},Stop Rate,0.5282276069522014,double
+total,{},Stopped Subscribers,2677076,int
+total,{},Stops at Tenure,,blank
+total,{},Subscribers,5068035,int
+total,{},Subscribers at Risk,,blank
+total,{},Survival,,blank
+total,{},Voluntary Stop Share,0.6989383192707267,double
+total,{},Households Before Cutoff,144348,int
+total,{},Invalid Tenure Subscribers,1,int
+total,{},Invalid ZIP Orders,2549,int
+total,{},Leakage Gap Households,2177,int
+total,{},Leakage Gap Share,0.015081608335411644,double
+total,{},Negative Ship Delay Lines,44,int
+total,{},Order-Line Reconciliation Difference,0,decimal
+total,{},Orders Before Cutoff,177486,int
+total,{},Subscribers Outside Survival Scope,2124152,int
+total,{},Unknown-Customer Orders,3424,int
+total,{},AOV 95% CI Lower,70.2181,decimal
+total,{},AOV 95% CI Upper,71.8555,decimal
+total,{},Median Household Revenue,26.99,decimal
+total,{},Median Order Value,25.95,decimal
+total,{},Order Value Std Dev,183.5104,decimal
+total,{},P90 Household Revenue,195,decimal
+total,{},Top 20% Household Revenue Share,0.74764040566167,double
+total,{},Colour Decline,#EB9700,text
+total,{},Colour Growth,#007C92,text
+total,{},Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text

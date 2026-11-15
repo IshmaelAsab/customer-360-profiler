@@ -1,0 +1,269 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 323.33333333333337,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 26
+          },
+          "nodeIndex": "Campaigns",
+          "nodeLineageTag": "d96949ca-07b0-4b0e-bc53-1e75e688d0e4",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 284,
+            "y": 62
+          },
+          "nodeIndex": "Customers",
+          "nodeLineageTag": "6334b70e-5924-47a8-9ee2-8c09f7226e67",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 568,
+            "y": 50
+          },
+          "nodeIndex": "Products",
+          "nodeLineageTag": "eab18a3f-3be7-4da0-826a-dc1f52e5e18f",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 852,
+            "y": 0
+          },
+          "nodeIndex": "Calendar",
+          "nodeLineageTag": "3e5e5b17-7769-461f-a243-167220080b42",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1136,
+            "y": 0
+          },
+          "nodeIndex": "Orders",
+          "nodeLineageTag": "c1f48d7f-2c66-49b9-81fd-79ba1f2efb2f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1420,
+            "y": 0
+          },
+          "nodeIndex": "Households",
+          "nodeLineageTag": "0975abf0-36d8-40c4-a706-ac057f0d2343",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1704,
+            "y": 38
+          },
+          "nodeIndex": "OrderLines",
+          "nodeLineageTag": "d88d8fe9-a680-4eb4-9b6e-9c0e2148a5a9",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1988,
+            "y": 0
+          },
+          "nodeIndex": "ZipCensus",
+          "nodeLineageTag": "1fe4deb9-beb9-4269-a1b7-e1eb26ef796f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2272,
+            "y": 0
+          },
+          "nodeIndex": "Subscribers",
+          "nodeLineageTag": "3bce231f-a4b4-4d01-96d6-d05e997d851d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2556,
+            "y": 98
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "ba0cfce2-4059-4b90-abd5-a85b4d5cacf9",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2840,
+            "y": 74
+          },
+          "nodeIndex": "Cutoff Date",
+          "nodeLineageTag": "c36a7f32-403f-4094-aa66-37fdd4941a8e",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3124,
+            "y": 74
+          },
+          "nodeIndex": "Relative Year",
+          "nodeLineageTag": "7d036ccd-1c41-41f1-91c0-3bdb94535548",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3408,
+            "y": 62
+          },
+          "nodeIndex": "Tenure Days",
+          "nodeLineageTag": "8aa0f345-1573-4d41-8836-18684554a4a9",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3692,
+            "y": 74
+          },
+          "nodeIndex": "KPI Selector",
+          "nodeLineageTag": "e98b708a-044a-4b85-84d0-1ccf8cd34e28",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3976,
+            "y": 0
+          },
+          "nodeIndex": "Customer Analytics",
+          "nodeLineageTag": "e5081b6b-04b4-428f-9f62-4878c662b37d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4260,
+            "y": 0
+          },
+          "nodeIndex": "C360 Results",
+          "nodeLineageTag": "ee77c3b4-af57-46b1-b4e5-e9a2cab27cff",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4544,
+            "y": 0
+          },
+          "nodeIndex": "C360 Tests",
+          "nodeLineageTag": "d7fa2e3d-92bf-477e-a86d-8589d3e14373",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4828,
+            "y": 74
+          },
+          "nodeIndex": "Contact Budget",
+          "nodeLineageTag": "826670eb-3122-4ee3-8e95-7e4b5e00d44e",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5112,
+            "y": 0
+          },
+          "nodeIndex": "Subscriber Survival",
+          "nodeLineageTag": "cf40277c-530a-4a94-956a-f9362e167114",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 60,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

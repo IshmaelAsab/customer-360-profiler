@@ -1,0 +1,163 @@
+grain,key,measure,value,value_type
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Customers,186459,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",First Order Date,2009-10-04T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Households,154233,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Last Data Date,2016-09-20T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Last Order Date,2016-09-20T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Line Revenue,13381026.17,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Order Lines,278907,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Orders,189858,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Revenue,13381026.17,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Units,428059,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Average Order Value,70.4791,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Average Unit Price,31.2598,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Orders PY,161833,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Orders YoY %,0.17317234433026638,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Revenue PY,10591077.72,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Revenue Rolling 12M,2789948.45,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Revenue YoY %,0.26342441475351575,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Revenue YTD,1736088.89,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Units per Order,2.254627142390629,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Active Households 12M,26943,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Average Recency Days,967.0356436060466,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Customers per Household,1.2089436112894127,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Female Share,0.4037616848744228,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Male Share,0.510696721531275,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Multi-member Household Share,0.14155855102345152,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",New Households,154009,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Orders per Household,1.2089436112894127,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Repeat Household Rate,0.1383167026511836,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Repeat Households,21333,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Repeat Within 12M Rate,0.09229091456077015,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Returning Households,224,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Revenue per Household,84.7627,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Unknown Gender Share,0.08554159359430223,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Channel Revenue Share,0.9760834043219073,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Discounted Order Share,0.4134089688082672,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",First-Order AOV,69.7635,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",First-Order Revenue,10744203.02,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Free-Shipping Order Share,0.016459669858525847,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Households with First-Day Ties,1207,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Payment Mix %,1.0,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Average Ship Delay Days,7.87549254769511,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Distinct Products per Order,1.4335766730925217,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Lines per Order,1.4690294851941978,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Max Ship Delay Days,625,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Multi-group Household Share,0.21908411299786687,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Orders Containing Products,189858,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Orders over $200,12016,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Product Group Revenue Share,1.0,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Ship Delay over 7 Days Order Share,0.2999978931622581,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Zero-Value Order Share,0.047498656890939545,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Holiday-Window Order Share,0.370982523780931,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Seasonality Index,11.999999999641282,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Weekend Order Share,0.21693762441937625,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Weekend Revenue Share,0.2243934106288352,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Weekend Shopper Score,0.02196680709496284,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Weekend Unit Share,0.2151131100615896,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Active ZIPs,13569,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Average Neighbourhood Income,83202.3684,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Census Match Rate,0.9791053859417791,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Households per 10k Population,6.592191269508038,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",States Active,91,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Valid ZIP Rate,0.9866373816220544,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Households Before Cutoff,142494,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Invalid Tenure Subscribers,1,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Invalid ZIP Orders,2537,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Leakage Gap Households,2101,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Leakage Gap Share,0.014744480469353095,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Negative Ship Delay Lines,39,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Order-Line Reconciliation Difference,0,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Orders Before Cutoff,174645,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Subscribers Outside Survival Scope,2124152,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Unknown-Customer Orders,3399,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",AOV 95% CI Lower,69.6573,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",AOV 95% CI Upper,71.3009,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Median Household Revenue,26.95,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Median Order Value,25.95,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Order Value Std Dev,182.7182,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",P90 Household Revenue,195,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""No""}",Top 20% Household Revenue Share,0.7478952454688562,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Customers,3100,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",First Order Date,2014-05-06T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Households,2871,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Last Data Date,2016-09-20T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Last Order Date,2016-09-09T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Line Revenue,327870.13,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Order Lines,7110,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Orders,3125,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Revenue,327870.13,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Units,7325,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Average Order Value,104.9184,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Average Unit Price,44.7604,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Orders PY,2644,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Orders YoY %,0.1819213313161876,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Revenue PY,282490.66,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Revenue Rolling 12M,45379.47,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Revenue YoY %,0.1606406031264892,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Revenue YTD,18067,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Units per Order,2.344,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Active Households 12M,427,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Average Recency Days,395.50554917719097,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Customers per Household,1.079763148728666,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Female Share,0.5125806451612903,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Male Share,0.4054838709677419,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Multi-member Household Share,0.3406478578892372,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",New Households,2249,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Orders per Household,1.079763148728666,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Repeat Household Rate,0.06826889585510275,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Repeat Households,196,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Repeat Within 12M Rate,0.13805774278215224,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Returning Households,622,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Revenue per Household,112.6541,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Unknown Gender Share,0.08193548387096775,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Channel Revenue Share,0.023916595678092626,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Discounted Order Share,0.6736,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",First-Order AOV,104.8961,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",First-Order Revenue,235911.35,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Free-Shipping Order Share,1.0,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Households with First-Day Ties,55,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Payment Mix %,1.0,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Average Ship Delay Days,7.840225035161744,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Distinct Products per Order,2.10528,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Lines per Order,2.2752,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Max Ship Delay Days,147,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Multi-group Household Share,0.44757924068268895,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Orders Containing Products,3125,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Orders over $200,378,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Product Group Revenue Share,1.0,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Ship Delay over 7 Days Order Share,0.31104,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Zero-Value Order Share,0.0352,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Holiday-Window Order Share,0.49184,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Seasonality Index,12.000000014639943,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Weekend Order Share,0.15555555555555556,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Weekend Revenue Share,0.17412800001024795,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Weekend Shopper Score,0.006985697707146834,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Weekend Unit Share,0.15244326882918,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Active ZIPs,1707,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Average Neighbourhood Bachelors Share,0.5212,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Average Neighbourhood Income,85170.572,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Census Match Rate,0.983938323160938,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Households per 10k Population,0.6699927962355879,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",States Active,58,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Valid ZIP Rate,0.99616,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Households Before Cutoff,2613,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Invalid Tenure Subscribers,1,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Invalid ZIP Orders,12,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Leakage Gap Households,5,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Leakage Gap Share,0.0019135093761959434,double
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Negative Ship Delay Lines,5,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Order-Line Reconciliation Difference,0,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Orders Before Cutoff,2841,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Subscribers Outside Survival Scope,2124152,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Unknown-Customer Orders,25,int
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",AOV 95% CI Lower,97.0666,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",AOV 95% CI Upper,112.7702,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Median Household Revenue,41.52,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Median Order Value,40.45,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Order Value Std Dev,223.9421,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",P90 Household Revenue,272,decimal
+free_shipping,"{""Campaigns[FreeShippingFlag]"": ""Yes""}",Top 20% Household Revenue Share,0.6771234318662919,double

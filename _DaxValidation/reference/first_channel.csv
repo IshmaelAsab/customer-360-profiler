@@ -1,0 +1,757 @@
+grain,key,measure,value,value_type
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Customers,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",First Order Date,2009-10-07T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Households,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Last Order Date,2016-09-18T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Line Revenue,312256.68,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Order Lines,5164,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Orders,3424,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Revenue,312256.68,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Units,15278,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Headline Acquisition," new households, first order  on average;  ordered again within 12 months.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Headline Executive,"$312,257 from  households;  ordered more than once; revenue up 38.1% like-for-like.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Order Value,91.1965,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Unit Price,20.4383,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Orders PY,2692,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Orders YoY %,0.27191679049034173,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Revenue PY,226190.73,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Revenue Rolling 12M,86065.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Revenue YoY %,0.38050166777391803,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Revenue YTD,60806.39,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Units per Order,4.462032710280374,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Active Households 12M,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Recency Days,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Customers per Household,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Female Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Male Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Multi-member Household Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",New Households,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Orders per Household,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Repeat Household Rate,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Repeat Households,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Repeat Within 12M Rate,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Returning Households,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Revenue per Household,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Unknown Gender Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Channel Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Discounted Order Share,0.2108644859813084,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",First-Order AOV,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",First-Order Revenue,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Free-Shipping Order Share,0.0073014018691588784,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Households with First-Day Ties,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Payment Mix %,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Ship Delay Days,7.251161890007746,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Distinct Products per Order,1.4772196261682242,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Lines per Order,1.5081775700934579,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Max Ship Delay Days,158,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Multi-group Household Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Orders Containing Products,3424,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Orders over $200,270,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Product Group Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Ship Delay over 7 Days Order Share,0.24123831775700935,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Zero-Value Order Share,0.05899532710280374,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Holiday-Window Order Share,0.38639018691588783,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Seasonality Index,12.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Weekend Order Share,0.22842954686530106,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Weekend Revenue Share,0.2263574313286108,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Weekend Shopper Score,0.02997595690928303,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Weekend Unit Share,0.25708691580829146,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Active ZIPs,679,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Neighbourhood Bachelors Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Neighbourhood Income,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Census Match Rate,0.9216683621566633,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Households per 10k Population,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",States Active,79,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Valid ZIP Rate,0.2870911214953271,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Declining ZIPs,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Year 1 Index,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Year 1/2 Growth,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Years of Declining Sales,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",ZIP Households (Relative Year),,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",ZIP Slope,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Active Subscribers,2390959,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Monthly Fee,39.2922,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Average Tenure Days,791.1192936310772,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Early Stop Rate 90 Days,0.10564168951994919,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Hazard,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Involuntary Stop Share,0.29526879326548816,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Migration Stop Share,0.0057928874637851145,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Retention 365 Days,0.7125717564569695,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Stop Rate,0.5282276069522014,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Stopped Subscribers,2677076,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Stops at Tenure,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Subscribers,5068035,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Subscribers at Risk,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Survival,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Voluntary Stop Share,0.6989383192707267,double
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Households Before Cutoff,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Invalid Tenure Subscribers,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Invalid ZIP Orders,2441,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Leakage Gap Households,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Leakage Gap Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Negative Ship Delay Lines,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Order-Line Reconciliation Difference,0,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Orders Before Cutoff,2957,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Subscribers Outside Survival Scope,2124152,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Unknown-Customer Orders,3424,int
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",AOV 95% CI Lower,82.1936,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",AOV 95% CI Upper,100.1994,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Median Household Revenue,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Median Order Value,26.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Order Value Std Dev,268.7794,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",P90 Household Revenue,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Top 20% Household Revenue Share,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Colour Decline,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Colour Growth,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""Unknown""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Customers,42417,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",First Order Date,2009-10-04T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Households,33883,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Last Order Date,2016-09-19T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Line Revenue,2357703.86,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Order Lines,60271,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Orders,42417,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Revenue,2357703.86,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Units,73055,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Headline Acquisition,"33,883 new households, first order $54.70 on average; 9.5% ordered again within 12 months.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Headline Executive,"$2,357,704 from 33,883 households; 16.0% ordered more than once; revenue up 18.5% like-for-like.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Order Value,55.5839,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Unit Price,32.273,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Orders PY,38015,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Orders YoY %,0.11579639615941076,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Revenue PY,1989470.24,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Revenue Rolling 12M,368233.62,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Revenue YoY %,0.18509129344905406,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Revenue YTD,240250.05,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Units per Order,1.7223047363085555,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Active Households 12M,4244,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Recency Days,1309.7733609645818,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Customers per Household,1.251866717823097,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Female Share,0.38807553575217485,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Male Share,0.5316028950656576,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Multi-member Household Share,0.16025735619632264,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",New Households,33883,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Orders per Household,1.251866717823097,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Repeat Household Rate,0.16025735619632264,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Repeat Households,5430,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Repeat Within 12M Rate,0.09473581085494089,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Returning Households,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Revenue per Household,69.5837,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Unknown Gender Share,0.08032156918216753,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Channel Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Discounted Order Share,0.10856496216139755,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",First-Order AOV,54.7005,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",First-Order Revenue,1853415.4,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Free-Shipping Order Share,0.04014899686446472,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Households with First-Day Ties,156,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Payment Mix %,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Ship Delay Days,9.840453949660699,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Distinct Products per Order,1.386236650399604,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Lines per Order,1.420916142112832,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Max Ship Delay Days,625,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Multi-group Household Share,0.23492606912020778,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Orders Containing Products,42417,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Orders over $200,1765,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Product Group Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Ship Delay over 7 Days Order Share,0.39175330645731665,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Zero-Value Order Share,0.030813117382181673,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Holiday-Window Order Share,0.3971992361553151,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Seasonality Index,11.999999997964121,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Weekend Order Share,0.19805400145949892,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Weekend Revenue Share,0.19025178166353768,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Weekend Shopper Score,0.013513189855582353,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Weekend Unit Share,0.18889403573784758,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Active ZIPs,7987,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Neighbourhood Bachelors Share,0.4923,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Neighbourhood Income,80933.6111,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Census Match Rate,0.9752181089365716,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Households per 10k Population,2.0932310439984425,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",States Active,58,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Valid ZIP Rate,0.9998349718273334,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Declining ZIPs,2269,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Year 1 Index,0.8098952651101899,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Year 1/2 Growth,0.7413491786088781,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Years of Declining Sales,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",ZIP Households (Relative Year),,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",ZIP Slope,-421.42857142857144,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Active Subscribers,2390959,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Monthly Fee,39.2922,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Average Tenure Days,791.1192936310772,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Early Stop Rate 90 Days,0.10564168951994919,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Hazard,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Involuntary Stop Share,0.29526879326548816,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Migration Stop Share,0.0057928874637851145,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Retention 365 Days,0.7125717564569695,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Stop Rate,0.5282276069522014,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Stopped Subscribers,2677076,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Stops at Tenure,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Subscribers,5068035,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Subscribers at Risk,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Survival,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Voluntary Stop Share,0.6989383192707267,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Households Before Cutoff,31848,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Invalid Tenure Subscribers,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Invalid ZIP Orders,7,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Leakage Gap Households,401,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Leakage Gap Share,0.012591057523235367,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Negative Ship Delay Lines,4,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Order-Line Reconciliation Difference,0,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Orders Before Cutoff,39831,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Subscribers Outside Survival Scope,2124152,int
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Unknown-Customer Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",AOV 95% CI Lower,54.2472,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",AOV 95% CI Upper,56.9206,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Median Household Revenue,25.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Median Order Value,24.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Order Value Std Dev,140.4562,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",P90 Household Revenue,175.04,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Top 20% Household Revenue Share,0.7085494189249026,double
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Colour Decline,#EB9700,text
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Colour Growth,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""AD""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Customers,50940,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",First Order Date,2010-11-19T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Households,44477,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Last Order Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Line Revenue,4558946.09,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Order Lines,78348,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Orders,50940,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Revenue,4558946.09,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Units,81935,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Headline Acquisition,"44,477 new households, first order $88.51 on average; 8.4% ordered again within 12 months.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Headline Executive,"$4,558,946 from 44,477 households; 10.9% ordered more than once; revenue up 31.4% like-for-like.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Order Value,89.4964,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Unit Price,55.641,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Orders PY,41403,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Orders YoY %,0.23034562712846895,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Revenue PY,3469346.91,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Revenue Rolling 12M,1089599.18,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Revenue YoY %,0.31406463760062553,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Revenue YTD,706474.06,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Units per Order,1.608460934432666,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Active Households 12M,8599,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Recency Days,698.043720370231,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Customers per Household,1.1453110596488072,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Female Share,0.37555948174322734,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Male Share,0.5424420887318414,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Multi-member Household Share,0.10929244328529353,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",New Households,44477,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Orders per Household,1.1453110596488072,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Repeat Household Rate,0.10929244328529353,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Repeat Households,4861,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Repeat Within 12M Rate,0.08432713347921225,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Returning Households,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Revenue per Household,102.5012,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Unknown Gender Share,0.08199842952493129,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Channel Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Discounted Order Share,0.03237141735374951,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",First-Order AOV,88.5096,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",First-Order Revenue,3936642.66,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Free-Shipping Order Share,0.004220651747153514,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Households with First-Day Ties,551,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Payment Mix %,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Ship Delay Days,5.965563894419768,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Distinct Products per Order,1.5027875932469572,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Lines per Order,1.538044758539458,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Max Ship Delay Days,460,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Multi-group Household Share,0.22532994581469074,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Orders Containing Products,50940,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Orders over $200,4329,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Product Group Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Ship Delay over 7 Days Order Share,0.2080290537887711,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Zero-Value Order Share,0.01829603455045151,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Holiday-Window Order Share,0.3768354927365528,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Seasonality Index,11.999999998947125,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Weekend Order Share,0.2388417853143497,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Weekend Revenue Share,0.2509734305719768,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Weekend Shopper Score,0.033806878949572405,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Weekend Unit Share,0.24330882170888113,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Active ZIPs,9873,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Neighbourhood Bachelors Share,0.501,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Neighbourhood Income,78909.8804,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Census Match Rate,0.9701134509133094,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Households per 10k Population,2.2714016106607393,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",States Active,63,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Valid ZIP Rate,0.9984098939929329,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Declining ZIPs,4085,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Year 1 Index,1.4202275839274754,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Year 1/2 Growth,0.6590996242043101,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Years of Declining Sales,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",ZIP Households (Relative Year),,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",ZIP Slope,2188.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Active Subscribers,2390959,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Monthly Fee,39.2922,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Average Tenure Days,791.1192936310772,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Early Stop Rate 90 Days,0.10564168951994919,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Hazard,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Involuntary Stop Share,0.29526879326548816,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Migration Stop Share,0.0057928874637851145,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Retention 365 Days,0.7125717564569695,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Stop Rate,0.5282276069522014,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Stopped Subscribers,2677076,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Stops at Tenure,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Subscribers,5068035,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Subscribers at Risk,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Survival,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Voluntary Stop Share,0.6989383192707267,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Households Before Cutoff,39867,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Invalid Tenure Subscribers,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Invalid ZIP Orders,81,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Leakage Gap Households,502,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Leakage Gap Share,0.012591867960970227,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Negative Ship Delay Lines,21,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Order-Line Reconciliation Difference,0,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Orders Before Cutoff,45534,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Subscribers Outside Survival Scope,2124152,int
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Unknown-Customer Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",AOV 95% CI Lower,87.6087,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",AOV 95% CI Upper,91.3841,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Median Household Revenue,29.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Median Order Value,28.84,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Order Value Std Dev,217.372,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",P90 Household Revenue,201.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Top 20% Household Revenue Share,0.7496163087991242,double
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Colour Decline,#EB9700,text
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Colour Growth,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""WEB""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Customers,82212,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",First Order Date,2009-10-04T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Households,66508,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Last Order Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Line Revenue,5932394.86,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Order Lines,122388,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Orders,82212,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Revenue,5932394.86,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Units,133467,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Headline Acquisition,"66,508 new households, first order $71.52 on average; 10.0% ordered again within 12 months.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Headline Executive,"$5,932,395 from 66,508 households; 15.7% ordered more than once; revenue up 25.6% like-for-like.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Order Value,72.1597,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Unit Price,44.4484,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Orders PY,70207,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Orders YoY %,0.17099434529320437,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Revenue PY,4723288.67,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Revenue Rolling 12M,1209106.19,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Revenue YoY %,0.2559882053535381,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Revenue YTD,698346.8,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Units per Order,1.6234491315136477,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Active Households 12M,12888,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Recency Days,960.6618819776714,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Customers per Household,1.2361219702892885,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Female Share,0.4287816863718192,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Male Share,0.48126794141974405,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Multi-member Household Share,0.15745474228664222,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",New Households,66508,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Orders per Household,1.2361219702892885,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Repeat Household Rate,0.15745474228664222,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Repeat Households,10472,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Repeat Within 12M Rate,0.10049763320791358,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Returning Households,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Revenue per Household,89.1982,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Unknown Gender Share,0.08995037220843673,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Channel Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Discounted Order Share,0.8731207123047731,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",First-Order AOV,71.5201,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",First-Order Revenue,4756658.75,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Free-Shipping Order Share,0.005607453899674013,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Households with First-Day Ties,448,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Payment Mix %,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Ship Delay Days,8.307048076608817,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Distinct Products per Order,1.4456040480708412,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Lines per Order,1.48868778280543,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Max Ship Delay Days,419,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Multi-group Household Share,0.2291303301858423,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Orders Containing Products,82212,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Orders over $200,5679,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Product Group Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Ship Delay over 7 Days Order Share,0.3203182017223763,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Zero-Value Order Share,0.05968715029436092,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Holiday-Window Order Share,0.36358439157300637,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Seasonality Index,12.000000000809116,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Weekend Order Share,0.2139965073410517,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Weekend Revenue Share,0.2167655070755017,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Weekend Shopper Score,0.019797094355494177,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Weekend Unit Share,0.20806931737387785,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Active ZIPs,7283,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Neighbourhood Bachelors Share,0.5478,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Neighbourhood Income,87596.1723,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Census Match Rate,0.9861178703523458,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Households per 10k Population,4.161252892841154,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",States Active,56,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Valid ZIP Rate,0.9997567265119447,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Declining ZIPs,2722,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Year 1 Index,1.2872357131640184,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Year 1/2 Growth,0.7606590291720798,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Years of Declining Sales,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",ZIP Households (Relative Year),,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",ZIP Slope,1656.9285714285713,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Active Subscribers,2390959,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Monthly Fee,39.2922,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Average Tenure Days,791.1192936310772,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Early Stop Rate 90 Days,0.10564168951994919,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Hazard,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Involuntary Stop Share,0.29526879326548816,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Migration Stop Share,0.0057928874637851145,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Retention 365 Days,0.7125717564569695,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Stop Rate,0.5282276069522014,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Stopped Subscribers,2677076,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Stops at Tenure,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Subscribers,5068035,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Subscribers at Risk,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Survival,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Voluntary Stop Share,0.6989383192707267,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Households Before Cutoff,62073,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Invalid Tenure Subscribers,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Invalid ZIP Orders,20,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Leakage Gap Households,1169,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Leakage Gap Share,0.01883266476567912,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Negative Ship Delay Lines,19,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Order-Line Reconciliation Difference,0,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Orders Before Cutoff,76231,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Subscribers Outside Survival Scope,2124152,int
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Unknown-Customer Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",AOV 95% CI Lower,70.9273,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",AOV 95% CI Upper,73.3921,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Median Household Revenue,26.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Median Order Value,23.96,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Order Value Std Dev,180.3075,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",P90 Household Revenue,185,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Top 20% Household Revenue Share,0.7548431831794824,double
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Colour Decline,#EB9700,text
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Colour Growth,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""PARTNER""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Customers,7594,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",First Order Date,2011-05-06T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Households,6701,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Last Order Date,2016-09-19T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Line Revenue,221961.83,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Order Lines,8768,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Orders,7594,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Revenue,221961.83,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Units,9247,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Headline Acquisition,"6,701 new households, first order $26.80 on average; 6.2% ordered again within 12 months.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Headline Executive,"$221,962 from 6,701 households; 10.3% ordered more than once; revenue up 3.5% like-for-like.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Order Value,29.2286,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Unit Price,24.0037,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Orders PY,7472,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Orders YoY %,0.016327623126338328,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Revenue PY,214383.49,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Revenue Rolling 12M,7578.34,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Revenue YoY %,0.03534945718068122,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Revenue YTD,3192.34,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Units per Order,1.217671846194364,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Active Households 12M,176,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Recency Days,917.2622779519331,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Customers per Household,1.1332636919862706,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Female Share,0.43205161969976297,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Male Share,0.4874901237819331,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Multi-member Household Share,0.1028204745560364,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",New Households,6701,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Orders per Household,1.1332636919862706,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Repeat Household Rate,0.1028204745560364,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Repeat Households,689,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Repeat Within 12M Rate,0.0623691295243793,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Returning Households,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Revenue per Household,33.1237,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Unknown Gender Share,0.08045825651830392,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Channel Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Discounted Order Share,0.07993152488806952,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",First-Order AOV,26.7964,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",First-Order Revenue,179562.65,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Free-Shipping Order Share,0.009217803529101922,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Households with First-Day Ties,49,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Payment Mix %,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Ship Delay Days,6.077326642335766,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Distinct Products per Order,1.1434026863313143,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Lines per Order,1.154595733473795,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Max Ship Delay Days,81,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Multi-group Household Share,0.0990896881062528,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Orders Containing Products,7594,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Orders over $200,97,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Product Group Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Ship Delay over 7 Days Order Share,0.25164603634448246,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Zero-Value Order Share,0.06939689228338161,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Holiday-Window Order Share,0.30826968659468,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Seasonality Index,11.99999997837466,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Weekend Order Share,0.19810386302532898,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Weekend Revenue Share,0.2397541955749779,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Weekend Shopper Score,0.021252028982118268,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Weekend Unit Share,0.21431860036832412,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Active ZIPs,2995,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Neighbourhood Bachelors Share,0.502,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Neighbourhood Income,82201.4466,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Census Match Rate,0.9910455622860153,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Households per 10k Population,0.8700891010971991,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",States Active,50,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Valid ZIP Rate,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Declining ZIPs,1689,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Year 1 Index,0.17291228070175438,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Year 1/2 Growth,0.061409630146545706,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Years of Declining Sales,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",ZIP Households (Relative Year),,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",ZIP Slope,250.53571428571428,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Active Subscribers,2390959,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Monthly Fee,39.2922,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Average Tenure Days,791.1192936310772,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Early Stop Rate 90 Days,0.10564168951994919,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Hazard,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Involuntary Stop Share,0.29526879326548816,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Migration Stop Share,0.0057928874637851145,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Retention 365 Days,0.7125717564569695,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Stop Rate,0.5282276069522014,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Stopped Subscribers,2677076,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Stops at Tenure,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Subscribers,5068035,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Subscribers at Risk,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Survival,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Voluntary Stop Share,0.6989383192707267,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Households Before Cutoff,6699,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Invalid Tenure Subscribers,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Invalid ZIP Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Leakage Gap Households,52,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Leakage Gap Share,0.007762352589938797,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Negative Ship Delay Lines,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Order-Line Reconciliation Difference,0,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Orders Before Cutoff,7534,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Subscribers Outside Survival Scope,2124152,int
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Unknown-Customer Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",AOV 95% CI Lower,27.8217,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",AOV 95% CI Upper,30.6355,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Median Household Revenue,17.95,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Median Order Value,17.55,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Order Value Std Dev,62.5519,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",P90 Household Revenue,48.4,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Top 20% Household Revenue Share,0.5789161586926905,double
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Colour Decline,#EB9700,text
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Colour Growth,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""INSERT/EMAIL""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Customers,1569,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",First Order Date,2010-12-02T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Households,1472,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Last Order Date,2016-09-14T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Line Revenue,53212.54,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Order Lines,2190,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Orders,1569,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Revenue,53212.54,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Units,2296,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Headline Acquisition,"1,472 new households, first order $29.69 on average; 6.1% ordered again within 12 months.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Headline Executive,"$53,213 from 1,472 households; 4.9% ordered more than once; revenue up 36.1% like-for-like.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Order Value,33.9149,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Unit Price,23.1762,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Orders PY,842,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Orders YoY %,0.8634204275534442,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Revenue PY,39084.53,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Revenue Rolling 12M,14128.01,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Revenue YoY %,0.3614731966842124,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Revenue YTD,9600.77,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Units per Order,1.4633524537922245,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Active Households 12M,707,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Recency Days,387.7091087169442,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Customers per Household,1.0658967391304348,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Female Share,0.42766093052899934,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Male Share,0.4824729126832377,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Multi-member Household Share,0.04891304347826087,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",New Households,1472,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Orders per Household,1.0658967391304348,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Repeat Household Rate,0.04891304347826087,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Repeat Households,72,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Repeat Within 12M Rate,0.060991105463786534,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Returning Households,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Revenue per Household,36.1498,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Unknown Gender Share,0.08986615678776291,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Channel Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Discounted Order Share,0.09560229445506692,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",First-Order AOV,29.6851,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",First-Order Revenue,43696.52,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Free-Shipping Order Share,0.039515615041427664,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Households with First-Day Ties,10,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Payment Mix %,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Ship Delay Days,11.041552511415524,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Distinct Products per Order,1.377310388782664,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Lines per Order,1.395793499043977,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Max Ship Delay Days,130,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Multi-group Household Share,0.16644021739130435,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Orders Containing Products,1569,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Orders over $200,37,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Product Group Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Ship Delay over 7 Days Order Share,0.2887189292543021,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Zero-Value Order Share,0.020395156150414276,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Holiday-Window Order Share,0.33205863607393243,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Seasonality Index,12.000000090204303,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Weekend Order Share,0.20559531554977228,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Weekend Revenue Share,0.18798125404275007,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Weekend Shopper Score,0.014155231404739501,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Weekend Unit Share,0.19111111111111112,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Active ZIPs,1149,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Neighbourhood Bachelors Share,0.4713,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Neighbourhood Income,75694.4527,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Census Match Rate,0.9891650732950924,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Households per 10k Population,0.46039362215964585,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",States Active,48,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Valid ZIP Rate,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Declining ZIPs,165,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Year 1 Index,4.708848715509039,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Year 1/2 Growth,3.0343347639484977,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Years of Declining Sales,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",ZIP Households (Relative Year),,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",ZIP Slope,85.64285714285714,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Active Subscribers,2390959,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Monthly Fee,39.2922,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Average Tenure Days,791.1192936310772,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Early Stop Rate 90 Days,0.10564168951994919,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Hazard,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Involuntary Stop Share,0.29526879326548816,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Migration Stop Share,0.0057928874637851145,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Retention 365 Days,0.7125717564569695,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Stop Rate,0.5282276069522014,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Stopped Subscribers,2677076,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Stops at Tenure,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Subscribers,5068035,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Subscribers at Risk,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Survival,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Voluntary Stop Share,0.6989383192707267,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Households Before Cutoff,1021,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Invalid Tenure Subscribers,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Invalid ZIP Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Leakage Gap Households,9,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Leakage Gap Share,0.00881488736532811,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Negative Ship Delay Lines,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Order-Line Reconciliation Difference,0,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Orders Before Cutoff,1101,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Subscribers Outside Survival Scope,2124152,int
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Unknown-Customer Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",AOV 95% CI Lower,29.5188,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",AOV 95% CI Upper,38.311,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Median Household Revenue,10.75,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Median Order Value,10.75,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Order Value Std Dev,88.844,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",P90 Household Revenue,53.99,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Top 20% Household Revenue Share,0.7693393324205159,double
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Colour Decline,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Colour Growth,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""MAIL""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Customers,4827,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",First Order Date,2009-10-04T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Households,3217,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Last Data Date,2016-09-20T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Last Order Date,2016-09-18T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Line Revenue,272420.44,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Order Lines,8888,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Orders,4827,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Revenue,272420.44,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Units,120106,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Headline Acquisition,"3,217 new households, first order $65.32 on average; 11.4% ordered again within 12 months.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Headline Executive,"$272,420 from 3,217 households; 13.7% ordered more than once; revenue up 28.6% like-for-like.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Order Value,56.4368,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Unit Price,2.2682,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Orders PY,3846,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Orders YoY %,0.2550702028081123,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Revenue PY,211803.81,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Revenue Rolling 12M,60616.63,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Revenue YoY %,0.2861923494199656,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Revenue YTD,35485.48,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Units per Order,24.88212140045577,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Active Households 12M,688,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Recency Days,895.0897887323944,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Customers per Household,1.5004662729250855,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Female Share,0.43070229956494716,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Male Share,0.4713072301636627,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Multi-member Household Share,0.1370842399751321,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",New Households,3217,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Orders per Household,1.5004662729250855,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Repeat Household Rate,0.1370842399751321,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Repeat Households,441,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Repeat Within 12M Rate,0.11391407173827355,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Returning Households,0,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Revenue per Household,84.6815,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Unknown Gender Share,0.0979904702713901,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Channel Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Discounted Order Share,0.22374145431945308,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",First-Order AOV,65.3212,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",First-Order Revenue,210138.39,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Free-Shipping Order Share,0.12202195980940543,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Households with First-Day Ties,28,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Payment Mix %,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Ship Delay Days,6.772614761476148,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Distinct Products per Order,1.793039154754506,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Lines per Order,1.8413093018437954,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Max Ship Delay Days,531,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Multi-group Household Share,0.2545850170966739,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Orders Containing Products,4827,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Orders over $200,217,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Product Group Revenue Share,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Ship Delay over 7 Days Order Share,0.24673710379117464,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Zero-Value Order Share,0.25295214418893724,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Holiday-Window Order Share,0.3834679925419515,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Seasonality Index,12.000000017619824,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Weekend Order Share,0.17165834719911258,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Weekend Revenue Share,0.17302053399517306,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Weekend Shopper Score,0.00946534412471727,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Weekend Unit Share,0.17919234661024744,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Active ZIPs,1876,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Neighbourhood Bachelors Share,0.4974,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Neighbourhood Income,80294.1618,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Census Match Rate,0.9813548788067122,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Households per 10k Population,0.7012303857665185,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",States Active,52,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Valid ZIP Rate,1.0,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Declining ZIPs,578,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Year 1 Index,1.5595854922279793,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Year 1/2 Growth,0.6886886886886887,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Years of Declining Sales,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",ZIP Households (Relative Year),,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",ZIP Slope,90.82142857142857,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Active Subscribers,2390959,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Monthly Fee,39.2922,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Average Tenure Days,791.1192936310772,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Early Stop Rate 90 Days,0.10564168951994919,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Hazard,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Involuntary Stop Share,0.29526879326548816,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Migration Stop Share,0.0057928874637851145,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Retention 365 Days,0.7125717564569695,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Stop Rate,0.5282276069522014,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Stopped Subscribers,2677076,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Stops at Tenure,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Subscribers,5068035,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Subscribers at Risk,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Survival,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Voluntary Stop Share,0.6989383192707267,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Households Before Cutoff,2840,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Invalid Tenure Subscribers,1,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Invalid ZIP Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Leakage Gap Households,44,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Leakage Gap Share,0.015492957746478873,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Negative Ship Delay Lines,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Order-Line Reconciliation Difference,0,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Orders Before Cutoff,4298,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Subscribers Outside Survival Scope,2124152,int
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Unknown-Customer Orders,,blank
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",AOV 95% CI Lower,50.0464,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",AOV 95% CI Upper,62.8272,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Median Household Revenue,27.16,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Median Order Value,21.9,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Order Value Std Dev,226.5208,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",P90 Household Revenue,176.042,decimal
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Top 20% Household Revenue Share,0.7463810718461508,double
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Colour Decline,#EB9700,text
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Colour Growth,#007C92,text
+first_channel,"{""Households[FirstChannelGroup]"": ""OTHER""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text

@@ -1,0 +1,109 @@
+grain,key,measure,value,value_type
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Active Subscribers,2390959,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Average Monthly Fee,39.2922,decimal
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Average Tenure Days,791.1192936310772,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Early Stop Rate 90 Days,0.10564168951994919,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Hazard,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Involuntary Stop Share,0.29526879326548816,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Migration Stop Share,0.0057928874637851145,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Retention 365 Days,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Stop Rate,0.5282276069522014,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Stopped Subscribers,2677076,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Stops at Tenure,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Subscribers,5068035,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Subscribers at Risk,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Survival,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Voluntary Stop Share,0.6989383192707267,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Subscribers Outside Survival Scope,2124152,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Invalid Tenure Subscribers,1,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""0-30 days""}",Headline Subscribers,"2,390,959 active subscribers;  of new starts survive their first year; 70% of stops are voluntary.",text
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Active Subscribers,2390959,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Average Monthly Fee,39.2922,decimal
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Average Tenure Days,791.1192936310772,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Early Stop Rate 90 Days,0.10564168951994919,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Hazard,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Involuntary Stop Share,0.29526879326548816,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Migration Stop Share,0.0057928874637851145,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Retention 365 Days,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Stop Rate,0.5282276069522014,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Stopped Subscribers,2677076,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Stops at Tenure,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Subscribers,5068035,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Subscribers at Risk,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Survival,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Voluntary Stop Share,0.6989383192707267,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Subscribers Outside Survival Scope,2124152,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Invalid Tenure Subscribers,1,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""31-90 days""}",Headline Subscribers,"2,390,959 active subscribers;  of new starts survive their first year; 70% of stops are voluntary.",text
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Active Subscribers,2390959,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Average Monthly Fee,39.2922,decimal
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Average Tenure Days,791.1192936310772,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Early Stop Rate 90 Days,0.10564168951994919,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Hazard,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Involuntary Stop Share,0.29526879326548816,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Migration Stop Share,0.0057928874637851145,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Retention 365 Days,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Stop Rate,0.5282276069522014,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Stopped Subscribers,2677076,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Stops at Tenure,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Subscribers,5068035,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Subscribers at Risk,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Survival,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Voluntary Stop Share,0.6989383192707267,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Subscribers Outside Survival Scope,2124152,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Invalid Tenure Subscribers,1,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""91-180 days""}",Headline Subscribers,"2,390,959 active subscribers;  of new starts survive their first year; 70% of stops are voluntary.",text
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Active Subscribers,2390959,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Average Monthly Fee,39.2922,decimal
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Average Tenure Days,791.1192936310772,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Early Stop Rate 90 Days,0.10564168951994919,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Hazard,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Involuntary Stop Share,0.29526879326548816,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Migration Stop Share,0.0057928874637851145,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Retention 365 Days,0.7125717564569695,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Stop Rate,0.5282276069522014,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Stopped Subscribers,2677076,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Stops at Tenure,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Subscribers,5068035,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Subscribers at Risk,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Survival,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Voluntary Stop Share,0.6989383192707267,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Subscribers Outside Survival Scope,2124152,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Invalid Tenure Subscribers,1,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""181-365 days""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Active Subscribers,2390959,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Average Monthly Fee,39.2922,decimal
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Average Tenure Days,791.1192936310772,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Early Stop Rate 90 Days,0.10564168951994919,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Hazard,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Involuntary Stop Share,0.29526879326548816,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Migration Stop Share,0.0057928874637851145,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Retention 365 Days,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Stop Rate,0.5282276069522014,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Stopped Subscribers,2677076,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Stops at Tenure,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Subscribers,5068035,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Subscribers at Risk,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Survival,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Voluntary Stop Share,0.6989383192707267,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Subscribers Outside Survival Scope,2124152,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Invalid Tenure Subscribers,1,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""1-2 years""}",Headline Subscribers,"2,390,959 active subscribers;  of new starts survive their first year; 70% of stops are voluntary.",text
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Active Subscribers,2390959,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Average Monthly Fee,39.2922,decimal
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Average Tenure Days,791.1192936310772,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Early Stop Rate 90 Days,0.10564168951994919,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Hazard,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Involuntary Stop Share,0.29526879326548816,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Migration Stop Share,0.0057928874637851145,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Retention 365 Days,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Stop Rate,0.5282276069522014,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Stopped Subscribers,2677076,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Stops at Tenure,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Subscribers,5068035,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Subscribers at Risk,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Survival,,blank
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Voluntary Stop Share,0.6989383192707267,double
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Subscribers Outside Survival Scope,2124152,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Invalid Tenure Subscribers,1,int
+tenure_window,"{""Tenure Days[Tenure Window]"": ""2+ years""}",Headline Subscribers,"2,390,959 active subscribers;  of new starts survive their first year; 70% of stops are voluntary.",text

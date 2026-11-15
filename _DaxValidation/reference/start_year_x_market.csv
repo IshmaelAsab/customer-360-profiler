@@ -1,0 +1,163 @@
+grain,key,measure,value,value_type
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Active Subscribers,144702,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Average Monthly Fee,39.6481,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Average Tenure Days,499.7598579879882,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Early Stop Rate 90 Days,0.11169012289212636,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Involuntary Stop Share,0.33326045466003384,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Migration Stop Share,0.0037425342229675854,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Retention 365 Days,0.6699664089855971,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Stop Rate,0.7287563076876935,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Stopped Subscribers,388774,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Subscribers,533476,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Voluntary Stop Share,0.6629970111169986,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Subscribers Outside Survival Scope,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Gotham""}",Headline Subscribers,"144,702 active subscribers; 67.0% of new starts survive their first year; 66% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Active Subscribers,300292,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Average Monthly Fee,39.3026,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Average Tenure Days,387.8237950778747,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Early Stop Rate 90 Days,0.09898579998573473,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Involuntary Stop Share,0.3533100423531511,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Migration Stop Share,0.004477890762886483,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Retention 365 Days,0.6973518217250704,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Stop Rate,0.544282282382543,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Stopped Subscribers,358651,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Subscribers,658943,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Voluntary Stop Share,0.6422120668839624,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Subscribers Outside Survival Scope,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Gotham""}",Headline Subscribers,"300,292 active subscribers; 69.7% of new starts survive their first year; 64% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Active Subscribers,240182,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Average Monthly Fee,38.5221,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Average Tenure Days,171.9357997504699,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Early Stop Rate 90 Days,0.13352760162261793,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Involuntary Stop Share,0.5731031798311276,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Migration Stop Share,0.006602191748008863,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Retention 365 Days,0.6797601715654458,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Stop Rate,0.21759214015336603,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Stopped Subscribers,66796,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Subscribers,306978,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Voluntary Stop Share,0.4202946284208635,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Subscribers Outside Survival Scope,1,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Invalid Tenure Subscribers,1,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Gotham""}",Headline Subscribers,"240,182 active subscribers; 68.0% of new starts survive their first year; 42% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Active Subscribers,140373,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Average Monthly Fee,39.3652,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Average Tenure Days,556.3712337393974,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Early Stop Rate 90 Days,0.09864109578257532,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Involuntary Stop Share,0.35494549676662995,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Migration Stop Share,0.007646610128094811,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Retention 365 Days,0.7104702536752396,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Stop Rate,0.6546823647491784,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Stopped Subscribers,266131,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers,406504,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Voluntary Stop Share,0.6374078931052752,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers Outside Survival Scope,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Metropolis""}",Headline Subscribers,"140,373 active subscribers; 71.0% of new starts survive their first year; 64% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Active Subscribers,205983,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Average Monthly Fee,38.5516,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Average Tenure Days,416.05176972095484,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Early Stop Rate 90 Days,0.1025364274150027,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Involuntary Stop Share,0.4157515645294604,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Migration Stop Share,0.0079049909577344,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Retention 365 Days,0.7303535383770322,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Stop Rate,0.43857626453417065,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Stopped Subscribers,160911,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers,366894,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Voluntary Stop Share,0.5763434445128052,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers Outside Survival Scope,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Metropolis""}",Headline Subscribers,"205,983 active subscribers; 73.0% of new starts survive their first year; 58% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Active Subscribers,173353,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Average Monthly Fee,38.5336,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Average Tenure Days,155.88113820699093,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Early Stop Rate 90 Days,0.15335239948043777,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Involuntary Stop Share,0.546813871080068,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Migration Stop Share,0.009504106839269987,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Retention 365 Days,0.6593511148459059,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Stop Rate,0.2197421840539397,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Stopped Subscribers,48821,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers,222174,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Voluntary Stop Share,0.443682022080662,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Subscribers Outside Survival Scope,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Metropolis""}",Headline Subscribers,"173,353 active subscribers; 65.9% of new starts survive their first year; 44% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Active Subscribers,95661,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Average Monthly Fee,38.5503,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Average Tenure Days,701.2231498260261,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Early Stop Rate 90 Days,0.05328742416789638,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Involuntary Stop Share,0.17442192406508708,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Migration Stop Share,0.013053746139672489,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Retention 365 Days,0.8775755588347794,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Stop Rate,0.4461722834299212,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Stopped Subscribers,77066,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Subscribers,172727,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Voluntary Stop Share,0.8125243297952405,double
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Subscribers Outside Survival Scope,117836,int
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2004"", ""Subscribers[Market]"": ""Smallville""}",Headline Subscribers,"95,661 active subscribers; 87.8% of new starts survive their first year; 81% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Active Subscribers,184372,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Average Monthly Fee,38.7626,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Average Tenure Days,455.12747301316193,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Early Stop Rate 90 Days,0.07500880209152677,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Involuntary Stop Share,0.3045151918653916,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Migration Stop Share,0.009127224306984627,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Retention 365 Days,0.830369840631386,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Stop Rate,0.30942160894741966,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Stopped Subscribers,82610,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Subscribers,266982,int
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Voluntary Stop Share,0.6863575838276238,double
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Subscribers Outside Survival Scope,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2005"", ""Subscribers[Market]"": ""Smallville""}",Headline Subscribers,"184,372 active subscribers; 83.0% of new starts survive their first year; 69% of stops are voluntary.",text
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Active Subscribers,110381,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Average Monthly Fee,37.7429,decimal
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Average Tenure Days,161.25460871207946,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Early Stop Rate 90 Days,0.11617161021409174,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Hazard,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Involuntary Stop Share,0.3636636456395174,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Migration Stop Share,0.015185162955404837,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Retention 365 Days,0.8057701693160904,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Stop Rate,0.13114560539034334,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Stopped Subscribers,16661,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Stops at Tenure,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Subscribers,127042,int
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Subscribers at Risk,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Survival,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Voluntary Stop Share,0.6211511914050777,double
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Subscribers Outside Survival Scope,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Invalid Tenure Subscribers,,blank
+start_year_x_market,"{""Calendar[Year]"": ""2006"", ""Subscribers[Market]"": ""Smallville""}",Headline Subscribers,"110,381 active subscribers; 80.6% of new starts survive their first year; 62% of stops are voluntary.",text

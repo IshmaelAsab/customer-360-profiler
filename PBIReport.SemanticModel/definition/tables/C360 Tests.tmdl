@@ -1,0 +1,106 @@
+/// Hypothesis register: one row per tested hypothesis (G1-G2, H1-H12) with test, statistics, effect size, the decision rule written before the analysis, verdict, evidence and caveat. Source: _PythonNotebook\outputs\c360_test_results.csv.
+table 'C360 Tests'
+	lineageTag: d7fa2e3d-92bf-477e-a86d-8589d3e14373
+
+	column Notebook
+		dataType: int64
+		lineageTag: 8dba42de-a7f5-4aff-a6e3-31fec8e9b1a4
+		summarizeBy: none
+		sourceColumn: Notebook
+
+	/// G1-G2 (grain checks) and H1-H12.
+	column Hypothesis
+		dataType: string
+		lineageTag: 1d11cca1-7f0a-417b-b3d2-6d59ea3b6321
+		sourceColumn: Hypothesis
+		sortByColumn: HypothesisSort
+
+	column Statement
+		dataType: string
+		lineageTag: 6dd071e0-5c8e-482d-861b-dd31000a7826
+		sourceColumn: Statement
+
+	/// Rule fixed before the analysis.
+	column DecisionRule
+		dataType: string
+		lineageTag: 41276c89-d156-4a55-88fe-566f53e26b08
+		sourceColumn: DecisionRule
+
+	column Test
+		dataType: string
+		lineageTag: 41086c67-4ae1-4327-920a-8b64a76fa1c7
+		sourceColumn: Test
+
+	column Statistic
+		dataType: double
+		lineageTag: a929936b-8c66-419b-bf2c-ee68cf40b805
+		summarizeBy: none
+		sourceColumn: Statistic
+
+	column PValue
+		dataType: double
+		lineageTag: 4a515e0c-4323-4e72-9b95-46ac9f21da71
+		summarizeBy: none
+		sourceColumn: PValue
+
+	/// Holm-adjusted p-value where the test belongs to a family.
+	column PHolm
+		dataType: double
+		lineageTag: dccec763-39ee-482e-a8f7-09bd8f2bc4ab
+		summarizeBy: none
+		sourceColumn: PHolm
+
+	column EffectSize
+		dataType: double
+		lineageTag: c0d25607-0109-4eed-8dd4-257d47714bc7
+		summarizeBy: none
+		sourceColumn: EffectSize
+
+	column EffectMetric
+		dataType: string
+		lineageTag: 00eb128f-4e08-418c-900a-d78d23a3c9d4
+		sourceColumn: EffectMetric
+
+	/// Supported, Partly supported or Rejected under the decision rule.
+	column Verdict
+		dataType: string
+		lineageTag: b4c1b6f4-6529-4c37-bd34-207aa8387e5a
+		sourceColumn: Verdict
+		sortByColumn: VerdictSort
+
+	column Evidence
+		dataType: string
+		lineageTag: 5b323ba3-8ea9-4449-92f8-669b8d5afc9c
+		sourceColumn: Evidence
+
+	column Caveat
+		dataType: string
+		lineageTag: 89a6439e-b224-45b1-b0fd-9328560fcde8
+		sourceColumn: Caveat
+
+	column HypothesisSort
+		dataType: int64
+		isHidden
+		lineageTag: 5ce23fe8-f4b2-4a8f-b45e-37761e0fb52a
+		summarizeBy: none
+		sourceColumn: HypothesisSort
+
+	column VerdictSort
+		dataType: int64
+		isHidden
+		lineageTag: bee5add5-ec3c-4c62-9d04-f25ec09802e1
+		summarizeBy: none
+		sourceColumn: VerdictSort
+
+	partition 'C360 Tests' = m
+		mode: import
+		source =
+				let
+				    Source = ReadCsv("c360_test_results"),
+				    Typed = Table.TransformColumnTypes(Source, {{"notebook", Int64.Type}, {"hypothesis", type text}, {"statement", type text}, {"decision_rule", type text}, {"test", type text}, {"statistic", type number}, {"p_value", type number}, {"p_holm", type number}, {"effect_size", type number}, {"effect_metric", type text}, {"verdict", type text}, {"evidence", type text}, {"caveat", type text}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"notebook", "Notebook"}, {"hypothesis", "Hypothesis"}, {"statement", "Statement"}, {"decision_rule", "DecisionRule"}, {"test", "Test"}, {"statistic", "Statistic"}, {"p_value", "PValue"}, {"p_holm", "PHolm"}, {"effect_size", "EffectSize"}, {"effect_metric", "EffectMetric"}, {"verdict", "Verdict"}, {"evidence", "Evidence"}, {"caveat", "Caveat"}}),
+				    HSort = Table.AddColumn(Renamed, "HypothesisSort", each (if Text.StartsWith([Hypothesis], "G") then 0 else 100) + Number.From(Text.Middle([Hypothesis], 1)), Int64.Type),
+				    VSort = Table.AddColumn(HSort, "VerdictSort", each if [Verdict] = "Supported" then 1 else if [Verdict] = "Partly supported" then 2 else 3, Int64.Type)
+				in
+				    VSort
+

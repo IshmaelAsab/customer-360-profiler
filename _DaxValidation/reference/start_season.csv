@@ -1,0 +1,406 @@
+grain,key,measure,value,value_type
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Customers,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",First Order Date,2009-10-07T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Households,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Last Data Date,2016-09-20T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Last Order Date,2016-09-18T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Line Revenue,312256.68,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Order Lines,5164,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Orders,3424,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Revenue,312256.68,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Units,15278,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Average Order Value,91.1965,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Average Unit Price,20.4383,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Orders PY,2692,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Orders YoY %,0.27191679049034173,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Revenue PY,226190.73,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Revenue Rolling 12M,86065.95,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Revenue YoY %,0.38050166777391803,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Revenue YTD,60806.39,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Units per Order,4.462032710280374,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Active Households 12M,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Average Recency Days,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Customers per Household,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Female Share,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Male Share,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Multi-member Household Share,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",New Households,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Orders per Household,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Repeat Household Rate,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Repeat Households,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Repeat Within 12M Rate,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Returning Households,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Revenue per Household,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Unknown Gender Share,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Channel Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Discounted Order Share,0.2108644859813084,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",First-Order AOV,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",First-Order Revenue,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Free-Shipping Order Share,0.0073014018691588784,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Households with First-Day Ties,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Payment Mix %,1.0,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Average Ship Delay Days,7.251161890007746,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Distinct Products per Order,1.4772196261682242,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Lines per Order,1.5081775700934579,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Max Ship Delay Days,158,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Multi-group Household Share,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Orders Containing Products,3424,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Orders over $200,270,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Product Group Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Ship Delay over 7 Days Order Share,0.24123831775700935,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Zero-Value Order Share,0.05899532710280374,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Holiday-Window Order Share,0.38639018691588783,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Seasonality Index,12.0,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Weekend Order Share,0.22842954686530106,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Weekend Revenue Share,0.2263574313286108,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Weekend Shopper Score,0.02997595690928303,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Weekend Unit Share,0.25708691580829146,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Active ZIPs,679,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Average Neighbourhood Bachelors Share,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Average Neighbourhood Income,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Census Match Rate,0.9216683621566633,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Households per 10k Population,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",States Active,79,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Valid ZIP Rate,0.2870911214953271,double
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Households Before Cutoff,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Invalid Tenure Subscribers,1,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Invalid ZIP Orders,2441,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Leakage Gap Households,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Leakage Gap Share,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Negative Ship Delay Lines,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Order-Line Reconciliation Difference,0,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Orders Before Cutoff,2957,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Subscribers Outside Survival Scope,2124152,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Unknown-Customer Orders,3424,int
+start_season,"{""Households[StartSeason]"": ""Unknown""}",AOV 95% CI Lower,82.1936,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",AOV 95% CI Upper,100.1994,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Median Household Revenue,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Median Order Value,26.95,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Order Value Std Dev,268.7794,decimal
+start_season,"{""Households[StartSeason]"": ""Unknown""}",P90 Household Revenue,,blank
+start_season,"{""Households[StartSeason]"": ""Unknown""}",Top 20% Household Revenue Share,,blank
+start_season,"{""Households[StartSeason]"": ""Winter""}",Customers,62779,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",First Order Date,2009-12-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Winter""}",Households,51872,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Last Data Date,2016-09-20T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Winter""}",Last Order Date,2016-09-18T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Winter""}",Line Revenue,4288826.26,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Order Lines,94192,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Orders,62779,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Revenue,4288826.26,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Winter""}",Units,113902,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Average Order Value,68.3163,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Average Unit Price,37.6537,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Orders PY,54294,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Orders YoY %,0.1562787785022286,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Revenue PY,3480748.05,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Revenue Rolling 12M,808078.21,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Revenue YoY %,0.23215647854776505,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Revenue YTD,361477.88,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Units per Order,1.8143328182991127,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Active Households 12M,8823,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Average Recency Days,1006.9231826913356,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Customers per Household,1.2102675817396669,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Female Share,0.4190732569808375,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Male Share,0.4953407986747161,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Multi-member Household Share,0.14236967921036398,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",New Households,51872,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Orders per Household,1.2102675817396669,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Repeat Household Rate,0.14236967921036398,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Repeat Households,7385,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Repeat Within 12M Rate,0.09517117196249368,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Returning Households,0,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Revenue per Household,82.681,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Unknown Gender Share,0.08558594434444639,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Channel Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Discounted Order Share,0.4314818649548416,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",First-Order AOV,67.8759,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",First-Order Revenue,3520857,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Free-Shipping Order Share,0.008283024578282547,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Households with First-Day Ties,501,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Payment Mix %,1.0,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Average Ship Delay Days,8.35935111262103,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Distinct Products per Order,1.4529062266044377,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Lines per Order,1.5003743289953646,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Max Ship Delay Days,625,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Multi-group Household Share,0.21664867365823565,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Orders Containing Products,62779,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Orders over $200,3845,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Product Group Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Ship Delay over 7 Days Order Share,0.3245989901081572,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Zero-Value Order Share,0.026680896478121666,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Holiday-Window Order Share,0.5193137832714761,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Seasonality Index,12.000000001119187,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Weekend Order Share,0.2067949725058916,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Weekend Revenue Share,0.21434304265801618,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Weekend Shopper Score,0.017821140633495023,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Weekend Unit Share,0.2003555864761187,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Active ZIPs,8930,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Average Neighbourhood Income,82732.6615,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Census Match Rate,0.9790086069493147,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Households per 10k Population,2.8575452111758652,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",States Active,63,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Valid ZIP Rate,0.9993787731566288,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Households Before Cutoff,49455,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Invalid Tenure Subscribers,1,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Invalid ZIP Orders,39,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Leakage Gap Households,709,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Leakage Gap Share,0.014336265291679305,double
+start_season,"{""Households[StartSeason]"": ""Winter""}",Negative Ship Delay Lines,17,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Order-Line Reconciliation Difference,0,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Orders Before Cutoff,59432,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Subscribers Outside Survival Scope,2124152,int
+start_season,"{""Households[StartSeason]"": ""Winter""}",Unknown-Customer Orders,,blank
+start_season,"{""Households[StartSeason]"": ""Winter""}",AOV 95% CI Lower,66.9586,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",AOV 95% CI Upper,69.674,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Median Household Revenue,27,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Median Order Value,25.46,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Order Value Std Dev,173.558,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",P90 Household Revenue,195,decimal
+start_season,"{""Households[StartSeason]"": ""Winter""}",Top 20% Household Revenue Share,0.7384223510140511,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Customers,34030,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",First Order Date,2010-03-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Spring""}",Households,28766,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Last Data Date,2016-09-20T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Spring""}",Last Order Date,2016-09-19T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Spring""}",Line Revenue,2748619.74,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Order Lines,48835,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Orders,34030,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Revenue,2748619.74,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Spring""}",Units,64882,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Average Order Value,80.7705,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Average Unit Price,42.3634,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Orders PY,28702,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Orders YoY %,0.18563166329872482,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Revenue PY,2127078.04,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Revenue Rolling 12M,621541.7,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Revenue YoY %,0.29220446467493033,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Revenue YTD,587960.54,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Units per Order,1.906611813106083,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Active Households 12M,5426,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Average Recency Days,939.177916107246,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Customers per Household,1.182993812139331,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Female Share,0.39238906846899796,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Male Share,0.5255362915074934,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Multi-member Household Share,0.1267468539247723,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",New Households,28766,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Orders per Household,1.182993812139331,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Repeat Household Rate,0.1267468539247723,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Repeat Households,3646,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Repeat Within 12M Rate,0.08539810407258229,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Returning Households,0,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Revenue per Household,95.551,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Unknown Gender Share,0.08207464002350867,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Channel Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Discounted Order Share,0.4025859535703791,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",First-Order AOV,80.1981,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",First-Order Revenue,2306977.88,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Free-Shipping Order Share,0.006141639729650309,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Households with First-Day Ties,192,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Payment Mix %,1.0,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Average Ship Delay Days,7.778826661206102,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Distinct Products per Order,1.3998824566558918,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Lines per Order,1.4350573023802526,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Max Ship Delay Days,531,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Multi-group Household Share,0.16192727525550998,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Orders Containing Products,34030,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Orders over $200,2589,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Product Group Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Ship Delay over 7 Days Order Share,0.2616808698207464,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Zero-Value Order Share,0.03726124008228034,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Holiday-Window Order Share,0.18213341169556274,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Seasonality Index,12.0,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Weekend Order Share,0.21628716195592454,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Weekend Revenue Share,0.231064588803397,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Weekend Shopper Score,0.025109056003998306,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Weekend Unit Share,0.2324048939769464,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Active ZIPs,6835,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Average Neighbourhood Bachelors Share,0.5188,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Average Neighbourhood Income,82803.3824,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Census Match Rate,0.9775941662501103,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Households per 10k Population,1.9224941655217986,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",States Active,60,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Valid ZIP Rate,0.9993828974434322,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Households Before Cutoff,24579,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Invalid Tenure Subscribers,1,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Invalid ZIP Orders,21,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Leakage Gap Households,366,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Leakage Gap Share,0.014890760405223972,double
+start_season,"{""Households[StartSeason]"": ""Spring""}",Negative Ship Delay Lines,3,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Order-Line Reconciliation Difference,0,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Orders Before Cutoff,29183,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Subscribers Outside Survival Scope,2124152,int
+start_season,"{""Households[StartSeason]"": ""Spring""}",Unknown-Customer Orders,,blank
+start_season,"{""Households[StartSeason]"": ""Spring""}",AOV 95% CI Lower,78.4808,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",AOV 95% CI Upper,83.0602,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Median Household Revenue,27,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Median Order Value,25.95,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Order Value Std Dev,215.4935,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",P90 Household Revenue,195,decimal
+start_season,"{""Households[StartSeason]"": ""Spring""}",Top 20% Household Revenue Share,0.7669873170597254,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Customers,55765,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",First Order Date,2009-10-04T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Households,43659,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Last Data Date,2016-09-20T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Last Order Date,2016-09-20T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Line Revenue,3623551.38,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Order Lines,85731,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Orders,55765,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Revenue,3623551.38,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Units,179591,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Average Order Value,64.979,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Average Unit Price,20.1767,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Orders PY,47830,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Orders YoY %,0.16590006272214092,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Revenue PY,2948816.84,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Revenue Rolling 12M,674734.54,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Revenue YoY %,0.22881534412289914,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Revenue YTD,131329.98,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Units per Order,3.220496727337936,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Active Households 12M,7885,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Average Recency Days,1001.4276115267387,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Customers per Household,1.2772853249043725,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Female Share,0.40970142562539225,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Male Share,0.5027167578230073,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Multi-member Household Share,0.16750269131221512,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",New Households,43659,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Orders per Household,1.2772853249043725,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Repeat Household Rate,0.16750269131221512,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Repeat Households,7313,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Repeat Within 12M Rate,0.10285895975199386,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Returning Households,0,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Revenue per Household,82.9967,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Unknown Gender Share,0.08758181655160047,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Channel Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Discounted Order Share,0.4323141755581458,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",First-Order AOV,65.0523,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",First-Order Revenue,2840119.34,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Free-Shipping Order Share,0.035093696763202724,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Households with First-Day Ties,328,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Payment Mix %,1.0,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Average Ship Delay Days,8.626167897260034,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Distinct Products per Order,1.4996144535102662,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Lines per Order,1.5373621447144266,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Max Ship Delay Days,322,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Multi-group Household Share,0.2813852813852814,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Orders Containing Products,55765,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Orders over $200,3137,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Product Group Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Ship Delay over 7 Days Order Share,0.3560118353806151,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Zero-Value Order Share,0.05499865507038465,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Holiday-Window Order Share,0.4111898143997131,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Seasonality Index,12.0,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Weekend Order Share,0.21890773843409617,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Weekend Revenue Share,0.22708047815786733,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Weekend Shopper Score,0.02129811063812072,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Weekend Unit Share,0.20550708717970384,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Active ZIPs,8079,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Average Neighbourhood Bachelors Share,0.5211,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Average Neighbourhood Income,84661.0498,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Census Match Rate,0.9807854464558029,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Households per 10k Population,2.566573877260974,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",States Active,58,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Valid ZIP Rate,0.9995337577333453,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Households Before Cutoff,43308,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Invalid Tenure Subscribers,1,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Invalid ZIP Orders,26,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Leakage Gap Households,697,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Leakage Gap Share,0.016094024198762352,double
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Negative Ship Delay Lines,22,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Order-Line Reconciliation Difference,0,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Orders Before Cutoff,54563,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Subscribers Outside Survival Scope,2124152,int
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Unknown-Customer Orders,,blank
+start_season,"{""Households[StartSeason]"": ""Autumn""}",AOV 95% CI Lower,63.6331,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",AOV 95% CI Upper,66.3249,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Median Household Revenue,29.68,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Median Order Value,25.2,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Order Value Std Dev,162.16,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",P90 Household Revenue,194.29,decimal
+start_season,"{""Households[StartSeason]"": ""Autumn""}",Top 20% Household Revenue Share,0.7269868710955052,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Customers,36985,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",First Order Date,2010-06-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Summer""}",Households,31961,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Last Data Date,2016-09-20T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Summer""}",Last Order Date,2016-09-19T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Summer""}",Line Revenue,2735642.24,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Order Lines,52095,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Orders,36985,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Revenue,2735642.24,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+start_season,"{""Households[StartSeason]"": ""Summer""}",Units,61731,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Average Order Value,73.9663,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Average Unit Price,44.3155,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Orders PY,30959,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Orders YoY %,0.19464452986207564,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Revenue PY,2090734.72,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Revenue Rolling 12M,644907.52,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Revenue YoY %,0.3084597552385795,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Revenue YTD,612581.1,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Units per Order,1.669082060294714,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Active Households 12M,5168,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Average Recency Days,814.8231874398282,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Customers per Household,1.157191577234755,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Female Share,0.3884007029876977,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Male Share,0.5263214816817628,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Multi-member Household Share,0.11329432746159382,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",New Households,31961,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Orders per Household,1.157191577234755,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Repeat Household Rate,0.11329432746159382,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Repeat Households,3621,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Repeat Within 12M Rate,0.08216692586832555,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Returning Households,0,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Revenue per Household,85.5931,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Unknown Gender Share,0.08527781533053941,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Channel Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Discounted Order Share,0.404920913884007,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",First-Order AOV,72.3432,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",First-Order Revenue,2312160.15,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Free-Shipping Order Share,0.01119372718669731,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Households with First-Day Ties,221,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Payment Mix %,1.0,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Average Ship Delay Days,5.9129666954602165,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Distinct Products per Order,1.3849128024874948,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Lines per Order,1.4085440043260782,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Max Ship Delay Days,419,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Multi-group Household Share,0.21175808016019523,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Orders Containing Products,36985,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Orders over $200,2553,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Product Group Revenue Share,1.0,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Ship Delay over 7 Days Order Share,0.21541165337298904,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Zero-Value Order Share,0.07884277409760714,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Holiday-Window Order Share,0.24112478031634446,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Seasonality Index,11.999999998245384,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Weekend Order Share,0.22618803017405853,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Weekend Revenue Share,0.2236393710604498,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Weekend Shopper Score,0.02469111066971884,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Weekend Unit Share,0.22674770885404832,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Active ZIPs,7249,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Average Neighbourhood Bachelors Share,0.516,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Average Neighbourhood Income,82406.5775,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Census Match Rate,0.9800611422233044,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Households per 10k Population,2.0301731973198,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",States Active,57,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Valid ZIP Rate,0.9994051642557794,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Households Before Cutoff,27006,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Invalid Tenure Subscribers,1,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Invalid ZIP Orders,22,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Leakage Gap Households,405,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Leakage Gap Share,0.014996667407242835,double
+start_season,"{""Households[StartSeason]"": ""Summer""}",Negative Ship Delay Lines,2,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Order-Line Reconciliation Difference,0,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Orders Before Cutoff,31351,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Subscribers Outside Survival Scope,2124152,int
+start_season,"{""Households[StartSeason]"": ""Summer""}",Unknown-Customer Orders,,blank
+start_season,"{""Households[StartSeason]"": ""Summer""}",AOV 95% CI Lower,72.0508,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",AOV 95% CI Upper,75.8818,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Median Household Revenue,26.95,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Median Order Value,25.95,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Order Value Std Dev,187.9551,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",P90 Household Revenue,195,decimal
+start_season,"{""Households[StartSeason]"": ""Summer""}",Top 20% Household Revenue Share,0.7683026929720167,double

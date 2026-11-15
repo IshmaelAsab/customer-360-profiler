@@ -1,0 +1,37 @@
+/// Disconnected selector for the signature cutoff date (yearly, 2010-01-01 to 2016-01-01). Inputs use facts dated before the cutoff; default 2016-01-01 when nothing is selected.
+table 'Cutoff Date'
+	lineageTag: c36a7f32-403f-4094-aa66-37fdd4941a8e
+
+	column 'Cutoff Date'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		lineageTag: c8367790-fede-41ae-b8b6-eb1c0c5b76da
+		summarizeBy: none
+		sourceColumn: Cutoff Date
+
+	/// Cutoff date shown in slicers.
+	column 'Cutoff Label'
+		dataType: string
+		lineageTag: b9b13559-c97c-4632-8cea-06902a629913
+		sourceColumn: Cutoff Label
+		sortByColumn: 'Cutoff Sort'
+
+	column 'Cutoff Sort'
+		dataType: int64
+		isHidden
+		lineageTag: 11afe5cd-180f-47af-8087-1b141d1618f0
+		summarizeBy: none
+		sourceColumn: Cutoff Sort
+
+	partition 'Cutoff Date' = m
+		mode: import
+		source =
+				let
+				    Dates = List.Transform({2010..2016}, each #date(_, 1, 1)),
+				    T = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Cutoff Date = date]),
+				    Label = Table.AddColumn(T, "Cutoff Label", each Date.ToText([Cutoff Date], "yyyy-MM-dd"), type text),
+				    Sort = Table.AddColumn(Label, "Cutoff Sort", each Date.Year([Cutoff Date]), Int64.Type)
+				in
+				    Sort
+

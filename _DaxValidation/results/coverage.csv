@@ -1,0 +1,109 @@
+measure,grains_tested,cells
+AOV 95% CI Lower,24,599
+AOV 95% CI Upper,24,599
+Active Households 12M,28,1289
+Active Subscribers,20,498
+Active ZIPs,26,841
+Average Monthly Fee,20,498
+Average Neighbourhood Bachelors Share,26,841
+Average Neighbourhood Income,26,841
+Average Order Value,26,1047
+Average Recency Days,28,1289
+Average Ship Delay Days,24,599
+Average Tenure Days,20,498
+Average Unit Price,26,1047
+Census Match Rate,26,841
+Channel Revenue Share,25,959
+Colour Decline,11,259
+Colour Growth,11,259
+Customers,28,1289
+Customers per Household,28,1289
+Data As-Of Label,11,259
+Declining ZIPs,14,322
+Discounted Order Share,25,959
+Distinct Products per Order,24,599
+Early Stop Rate 90 Days,20,498
+Female Share,28,1289
+First Order Date,28,1289
+First-Order AOV,25,959
+First-Order Revenue,25,959
+Free-Shipping Order Share,25,959
+Hazard,20,498
+Headline Acquisition,10,109
+Headline Executive,10,109
+Headline Subscribers,20,498
+Holiday-Window Order Share,24,599
+Households,28,1289
+Households Before Cutoff,24,290
+Households per 10k Population,26,841
+Households with First-Day Ties,25,959
+Invalid Tenure Subscribers,34,679
+Invalid ZIP Orders,24,290
+Involuntary Stop Share,20,498
+Last Data Date,28,1289
+Last Order Date,28,1289
+Leakage Gap Households,24,290
+Leakage Gap Share,24,290
+Line Revenue,28,1289
+Lines per Order,24,599
+Male Share,28,1289
+Max Ship Delay Days,24,599
+Median Household Revenue,24,599
+Median Order Value,24,599
+Migration Stop Share,20,498
+Multi-group Household Share,24,599
+Multi-member Household Share,28,1289
+Negative Ship Delay Lines,24,290
+New Households,28,1289
+Order Lines,28,1289
+Order Value Std Dev,24,599
+Order-Line Reconciliation Difference,24,290
+Orders,28,1289
+Orders Before Cutoff,24,290
+Orders Containing Products,24,599
+Orders PY,26,1047
+Orders YoY %,26,1047
+Orders over $200,24,599
+Orders per Household,28,1289
+P90 Household Revenue,24,599
+Payment Mix %,25,959
+Product Group Revenue Share,24,599
+Repeat Household Rate,28,1289
+Repeat Households,28,1289
+Repeat Within 12M Rate,28,1289
+Retention 365 Days,20,498
+Returning Households,28,1289
+Revenue,28,1289
+Revenue PY,26,1047
+Revenue Rolling 12M,26,1047
+Revenue YTD,26,1047
+Revenue YoY %,26,1047
+Revenue per Household,28,1289
+Seasonality Index,24,599
+Selected Cutoff,29,1338
+Ship Delay over 7 Days Order Share,24,599
+States Active,26,841
+Stop Rate,20,498
+Stopped Subscribers,20,498
+Stops at Tenure,20,498
+Subscribers,20,498
+Subscribers Outside Survival Scope,34,679
+Subscribers at Risk,20,498
+Survival,20,498
+Top 20% Household Revenue Share,24,599
+Units,28,1289
+Units per Order,26,1047
+Unknown Gender Share,28,1289
+Unknown-Customer Orders,24,290
+Valid ZIP Rate,26,841
+Voluntary Stop Share,20,498
+Weekend Order Share,24,599
+Weekend Revenue Share,24,599
+Weekend Shopper Score,24,599
+Weekend Unit Share,24,599
+Year 1 Index,14,322
+Year 1/2 Growth,14,322
+Years of Declining Sales,14,322
+ZIP Households (Relative Year),14,322
+ZIP Slope,14,322
+Zero-Value Order Share,24,599

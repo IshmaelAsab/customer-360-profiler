@@ -1,0 +1,21 @@
+EVALUATE ADDCOLUMNS (
+    FILTER ( VALUES ( 'Calendar'[YearMonth] ), LEFT ( 'Calendar'[YearMonth], 4 ) = "2005" ),
+    "m000", [Active Subscribers],
+    "m001", [Average Monthly Fee],
+    "m002", [Average Tenure Days],
+    "m003", [Early Stop Rate 90 Days],
+    "m004", [Hazard],
+    "m005", [Involuntary Stop Share],
+    "m006", [Migration Stop Share],
+    "m007", [Retention 365 Days],
+    "m008", [Stop Rate],
+    "m009", [Stopped Subscribers],
+    "m010", [Stops at Tenure],
+    "m011", [Subscribers],
+    "m012", [Subscribers at Risk],
+    "m013", [Survival],
+    "m014", [Voluntary Stop Share],
+    "m015", [Subscribers Outside Survival Scope],
+    "m016", [Invalid Tenure Subscribers],
+    "m017", [Headline Subscribers]
+)

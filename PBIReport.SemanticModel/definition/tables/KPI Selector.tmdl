@@ -1,0 +1,48 @@
+table 'KPI Selector'
+	lineageTag: e98b708a-044a-4b85-84d0-1ccf8cd34e28
+
+	column 'KPI Selector Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2f6c5cdb-41c2-4117-ac63-980cb0f5984d
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+	column 'KPI Selector Fields'
+		dataType: string
+		isHidden
+		lineageTag: 0139e8e3-73e9-44f7-bb13-0cab8e51248f
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'KPI Selector Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+	column 'KPI Selector'
+		dataType: string
+		lineageTag: 2d483e9e-08f5-455b-9e92-da66790d1df2
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'KPI Selector Order'
+
+		relatedColumnDetails
+			groupByColumn: 'KPI Selector Fields'
+
+	partition 'KPI Selector' = calculated
+		mode: import
+		source =
+				{
+				    ("Revenue", NAMEOF('_Measures'[Revenue]), 0),
+				    ("Orders", NAMEOF('_Measures'[Orders]), 1),
+				    ("Households", NAMEOF('_Measures'[Households]), 2),
+				    ("New Households", NAMEOF('_Measures'[New Households]), 3),
+				    ("Average Order Value", NAMEOF('_Measures'[Average Order Value]), 4),
+				    ("Revenue per Household", NAMEOF('_Measures'[Revenue per Household]), 5),
+				    ("Repeat Household Rate", NAMEOF('_Measures'[Repeat Household Rate]), 6)
+				}
+

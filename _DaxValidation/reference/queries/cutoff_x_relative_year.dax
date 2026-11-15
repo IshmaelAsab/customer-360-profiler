@@ -1,0 +1,10 @@
+EVALUATE ADDCOLUMNS (
+    CROSSJOIN ( VALUES ( 'Cutoff Date'[Cutoff Label] ), VALUES ( 'Relative Year'[Relative Year] ) ),
+    "m000", [Declining ZIPs],
+    "m001", [Year 1 Index],
+    "m002", [Year 1/2 Growth],
+    "m003", [Years of Declining Sales],
+    "m004", [ZIP Households (Relative Year)],
+    "m005", [ZIP Slope],
+    "m006", [Selected Cutoff]
+)

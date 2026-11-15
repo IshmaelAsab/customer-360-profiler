@@ -1,0 +1,973 @@
+grain,key,measure,value,value_type
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Line Revenue,270196.64,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Order Lines,9872,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Ship Delay Days,9.465559157212319,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Distinct Products per Order,1.081153289546922,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Lines per Order,0.05115476492748066,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Max Ship Delay Days,322,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Orders Containing Products,8983,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Product Group Revenue Share,0.01970958376860725,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Ship Delay over 7 Days Order Share,0.27540910608927976,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Negative Ship Delay Lines,1,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Order-Line Reconciliation Difference,13438699.66,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""CALENDAR""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""BOOK""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""BOOK""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""BOOK""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""BOOK""}",Line Revenue,2483487.15,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Order Lines,113210,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""BOOK""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""BOOK""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""BOOK""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Ship Delay Days,7.4127638901157145,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Distinct Products per Order,1.2816528811053094,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Lines per Order,0.5866319831280475,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Max Ship Delay Days,307,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""BOOK""}",Orders Containing Products,86564,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Product Group Revenue Share,0.18115879613153102,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Ship Delay over 7 Days Order Share,0.3017651679682085,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""BOOK""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""BOOK""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""BOOK""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""BOOK""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""BOOK""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Negative Ship Delay Lines,10,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Order-Line Reconciliation Difference,11225409.15,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""BOOK""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""BOOK""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""BOOK""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""BOOK""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""BOOK""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""GAME""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""GAME""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""GAME""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""GAME""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""GAME""}",Line Revenue,361627.41,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Order Lines,18469,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""GAME""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""GAME""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""GAME""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""GAME""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""GAME""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Ship Delay Days,7.96957063186962,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Distinct Products per Order,1.5035917139993318,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Lines per Order,0.09570273029230554,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Max Ship Delay Days,460,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""GAME""}",Orders Containing Products,11972,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Product Group Revenue Share,0.026379031694914783,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Ship Delay over 7 Days Order Share,0.21416638823922485,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""GAME""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""GAME""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""GAME""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""GAME""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""GAME""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""GAME""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""GAME""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Negative Ship Delay Lines,,blank
+product_group,"{""Products[GroupName]"": ""GAME""}",Order-Line Reconciliation Difference,13347268.89,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""GAME""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""GAME""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""GAME""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""GAME""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""GAME""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""GAME""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Line Revenue,9137891.64,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Order Lines,56498,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Ship Delay Days,9.308276399164573,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Distinct Products per Order,1.1795729694034778,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Lines per Order,0.29276153858111853,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Max Ship Delay Days,254,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Orders Containing Products,45430,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Product Group Revenue Share,0.6665665448209714,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Ship Delay over 7 Days Order Share,0.3306845696676205,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Negative Ship Delay Lines,6,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Order-Line Reconciliation Difference,4571004.66,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""ARTWORK""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Line Revenue,206489.46,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Order Lines,12348,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Ship Delay Days,12.154761904761905,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Distinct Products per Order,1.0994897959183674,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Lines per Order,0.06398491058797925,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Max Ship Delay Days,107,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Orders Containing Products,10976,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Product Group Revenue Share,0.015062442335346865,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Ship Delay over 7 Days Order Share,0.3947704081632653,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""APPAREL""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Negative Ship Delay Lines,4,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Order-Line Reconciliation Difference,13502406.84,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""APPAREL""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""APPAREL""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""OTHER""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OTHER""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OTHER""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OTHER""}",Line Revenue,227527.95,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Order Lines,5825,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OTHER""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""OTHER""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""OTHER""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Ship Delay Days,6.217167381974249,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Distinct Products per Order,1.0971611355457818,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Lines per Order,0.030184005845074437,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Max Ship Delay Days,93,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""OTHER""}",Orders Containing Products,5002,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Product Group Revenue Share,0.016597101985518704,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Ship Delay over 7 Days Order Share,0.28728508596561375,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""OTHER""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""OTHER""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""OTHER""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""OTHER""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""OTHER""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Negative Ship Delay Lines,1,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Order-Line Reconciliation Difference,13481368.35,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""OTHER""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""OTHER""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""OTHER""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""OTHER""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""OTHER""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Line Revenue,0,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Order Lines,28073,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Ship Delay Days,7.324226124746198,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Distinct Products per Order,1.2503481424913525,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Lines per Order,0.14546877186073384,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Max Ship Delay Days,169,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Orders Containing Products,22261,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Product Group Revenue Share,0.0,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Ship Delay over 7 Days Order Share,0.231211535869907,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Negative Ship Delay Lines,12,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Order-Line Reconciliation Difference,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""FREEBIE""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Line Revenue,1021676.05,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Order Lines,41713,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Ship Delay Days,6.100208568072303,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Distinct Products per Order,1.0847538128661143,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Lines per Order,0.21614857267220428,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Max Ship Delay Days,625,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Orders Containing Products,37898,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Product Group Revenue Share,0.07452649926310989,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Ship Delay over 7 Days Order Share,0.23821837563987547,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""OCCASION""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Negative Ship Delay Lines,10,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Order-Line Reconciliation Difference,12687220.25,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""OCCASION""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""OCCASION""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Customers,189559,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",First Order Date,2009-10-04T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Households,156258,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Last Data Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Last Order Date,2016-09-20T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Line Revenue,0,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Order Lines,9,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Orders,192983,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Revenue,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Selected Cutoff,2016-01-01T00:00:00,datetime
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Units,435384,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Headline Acquisition,"156,258 new households, first order $70.27 on average; 9.3% ordered again within 12 months.",text
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Headline Executive,"$13,708,896 from 156,258 households; 14.1% ordered more than once; revenue up 26.1% like-for-like.",text
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Headline Subscribers,"2,390,959 active subscribers; 71.3% of new starts survive their first year; 70% of stops are voluntary.",text
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Order Value,71.0368,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Unit Price,31.4869,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Orders PY,164477,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Orders YoY %,0.17331298601020204,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Revenue PY,10873568.38,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Revenue Rolling 12M,2835327.92,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Revenue YoY %,0.2607541352492051,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Revenue YTD,1754155.89,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Units per Order,2.2560743692449594,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Active Households 12M,27302,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Recency Days,957.7990827721894,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Customers per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Female Share,0.405541282661335,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Male Share,0.5089760971518102,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Multi-member Household Share,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",New Households,156258,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Orders per Household,1.2131154884869895,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Repeat Household Rate,0.14056880287729268,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Repeat Households,21965,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Repeat Within 12M Rate,0.09293738182627072,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Returning Households,0,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Revenue per Household,85.7341,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Unknown Gender Share,0.08548262018685475,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Channel Revenue Share,1.0,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Discounted Order Share,0.4176222776099449,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",First-Order AOV,70.2691,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",First-Order Revenue,10980114.37,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Free-Shipping Order Share,0.016193136182979847,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Households with First-Day Ties,1242,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Payment Mix %,1.0,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Ship Delay Days,18.77777777777778,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Distinct Products per Order,1.0,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Lines per Order,4.663623220698196e-05,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Max Ship Delay Days,22,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Multi-group Household Share,,blank
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Orders Containing Products,9,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Orders over $200,12394,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Product Group Revenue Share,0.0,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Ship Delay over 7 Days Order Share,0.8888888888888888,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Zero-Value Order Share,0.047299503065036816,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Holiday-Window Order Share,0.37293958535207766,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Seasonality Index,12.0,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Weekend Order Share,0.21593103260721763,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Weekend Revenue Share,0.22319123312647715,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Weekend Shopper Score,0.021502151092740725,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Weekend Unit Share,0.2136775033007405,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Active ZIPs,13628,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Neighbourhood Bachelors Share,0.5189,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Neighbourhood Income,83218.1725,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Census Match Rate,0.9791843893422393,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Households per 10k Population,6.659198865619038,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",States Active,91,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Valid ZIP Rate,0.9867915826782669,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Declining ZIPs,5754,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Year 1 Index,1.191370460229647,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Year 1/2 Growth,0.6857487497801121,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Years of Declining Sales,1,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",ZIP Households (Relative Year),,blank
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",ZIP Slope,3850.5,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Active Subscribers,2390959,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Monthly Fee,39.2922,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Average Tenure Days,791.1192936310772,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Early Stop Rate 90 Days,0.10564168951994919,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Hazard,,blank
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Involuntary Stop Share,0.29526879326548816,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Migration Stop Share,0.0057928874637851145,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Retention 365 Days,0.7125717564569695,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Stop Rate,0.5282276069522014,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Stopped Subscribers,2677076,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Stops at Tenure,,blank
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Subscribers,5068035,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Subscribers at Risk,,blank
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Survival,,blank
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Voluntary Stop Share,0.6989383192707267,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Households Before Cutoff,144348,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Invalid Tenure Subscribers,1,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Invalid ZIP Orders,2549,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Leakage Gap Households,2177,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Leakage Gap Share,0.015081608335411644,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Negative Ship Delay Lines,,blank
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Order-Line Reconciliation Difference,13708896.3,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Orders Before Cutoff,177486,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Subscribers Outside Survival Scope,2124152,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Unknown-Customer Orders,3424,int
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",AOV 95% CI Lower,70.2181,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",AOV 95% CI Upper,71.8555,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Median Household Revenue,26.99,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Median Order Value,25.95,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Order Value Std Dev,183.5104,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",P90 Household Revenue,195,decimal
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Top 20% Household Revenue Share,0.74764040566167,double
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Colour Decline,#EB9700,text
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Colour Growth,#007C92,text
+product_group,"{""Products[GroupName]"": ""UNKNOWN""}",Data As-Of Label,Orders to 20 Sep 2016  |  Signature cutoff 1 Jan 2016,text

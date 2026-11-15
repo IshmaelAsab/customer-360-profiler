@@ -1,0 +1,169 @@
+/// Fixed census lookup by ZCTA (32,989 rows), trimmed from 666 to the neighbourhood fields used by the solution (reference pattern 3). Percentages are stored as fractions (0.042 = 4.2%).
+table ZipCensus
+	lineageTag: 1fe4deb9-beb9-4269-a1b7-e1eb26ef796f
+
+	/// Five-digit ZIP code tabulation area (key).
+	column zcta5
+		dataType: string
+		isKey
+		lineageTag: 7d27a2e1-5860-43b7-a10b-fb5994574eca
+		dataCategory: PostalCode
+		sourceColumn: zcta5
+
+	/// ZIP area name and state.
+	column ZIPName
+		dataType: string
+		lineageTag: 8bea57df-c53e-4ea1-9cce-ee8274472480
+		sourceColumn: ZIPName
+
+	column County
+		dataType: string
+		lineageTag: 276e0a18-9009-49f0-9bfc-acef96c83d69
+		dataCategory: County
+		sourceColumn: County
+
+	/// State abbreviation.
+	column Stab
+		dataType: string
+		lineageTag: c33233dc-aebb-41ca-bde8-0d2c5fd465af
+		dataCategory: StateOrProvince
+		sourceColumn: Stab
+
+	/// ZCTA centroid latitude (kept as floating point for distance calculations).
+	column Latitude
+		dataType: double
+		lineageTag: c8474f12-f669-4bc9-ba9a-561079ec64cd
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: Latitude
+
+	/// ZCTA centroid longitude.
+	column Longitude
+		dataType: double
+		lineageTag: 76669d3d-e6a6-442e-a35e-298e907b8412
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: Longitude
+
+	column LandSQMI
+		dataType: decimal
+		isHidden
+		lineageTag: 535abf3c-7b4b-475d-ad16-acd286012ee1
+		sourceColumn: LandSQMI
+
+	column TotPop
+		dataType: int64
+		isHidden
+		lineageTag: 0fa118af-510f-4e33-9d79-b761cf8d97c0
+		sourceColumn: TotPop
+
+	column TotHHs
+		dataType: int64
+		isHidden
+		lineageTag: 4a7077c8-592b-461d-85e9-ccad18c896fb
+		sourceColumn: TotHHs
+
+	column MedianAge
+		dataType: decimal
+		isHidden
+		lineageTag: c332e7fc-2ca4-4ad5-85c5-8476d1105c9c
+		summarizeBy: none
+		sourceColumn: MedianAge
+
+	column MedianHHInc
+		dataType: decimal
+		isHidden
+		formatString: \$#,0
+		lineageTag: f81fe155-9135-44ed-b454-c88a50448ce0
+		summarizeBy: none
+		sourceColumn: MedianHHInc
+
+	column AvgHHInc
+		dataType: decimal
+		isHidden
+		formatString: \$#,0
+		lineageTag: 82b0e9fa-eae5-4737-b90e-86ebe5b3548a
+		summarizeBy: none
+		sourceColumn: AvgHHInc
+
+	column pctBachelorsormore
+		dataType: decimal
+		isHidden
+		lineageTag: 348f2307-8c25-45c1-802d-3ff92fcb604e
+		summarizeBy: none
+		sourceColumn: pctBachelorsormore
+
+	column pctPoor
+		dataType: decimal
+		isHidden
+		lineageTag: b6f3db3f-57bf-44c3-99fa-580a44f1ba68
+		summarizeBy: none
+		sourceColumn: pctPoor
+
+	column pctNumHHPubAssist
+		dataType: decimal
+		isHidden
+		lineageTag: 656512e2-b5f8-4c69-9834-9d414a18570b
+		summarizeBy: none
+		sourceColumn: pctNumHHPubAssist
+
+	column pctOwnerOcc
+		dataType: decimal
+		isHidden
+		lineageTag: fa9b48a1-5551-4a44-81c9-bdc9119693a4
+		summarizeBy: none
+		sourceColumn: pctOwnerOcc
+
+	column pctRenterOcc
+		dataType: decimal
+		isHidden
+		lineageTag: 590637ba-c493-4b06-99c6-0e6a0c451ef0
+		summarizeBy: none
+		sourceColumn: pctRenterOcc
+
+	column pctAge65_74
+		dataType: decimal
+		isHidden
+		lineageTag: 836f28ab-ba85-435c-bc22-eecd6af69856
+		summarizeBy: none
+		sourceColumn: pctAge65_74
+
+	column pctAge75_84
+		dataType: decimal
+		isHidden
+		lineageTag: 81f25a48-9415-48b5-a913-2273c83bb85b
+		summarizeBy: none
+		sourceColumn: pctAge75_84
+
+	column pctFamHHs
+		dataType: decimal
+		isHidden
+		lineageTag: bbfa681d-0db5-4203-95ca-f85f98bca1a0
+		summarizeBy: none
+		sourceColumn: pctFamHHs
+
+	column IncomeBandSort
+		dataType: int64
+		isHidden
+		lineageTag: 8151aa30-6050-4ebe-af50-aab846a86bcc
+		summarizeBy: none
+		sourceColumn: IncomeBandSort
+
+	/// Neighbourhood median household income band.
+	column IncomeBand
+		dataType: string
+		lineageTag: 1d24b5c6-3e89-4b63-8cd6-3240390f1e96
+		sourceColumn: IncomeBand
+		sortByColumn: IncomeBandSort
+
+	partition ZipCensus = m
+		mode: import
+		source =
+				let
+				    Source = ReadTsv("ZipCensus", {"zcta5", "ZIPName", "County", "Stab", "Latitude", "Longitude", "LandSQMI", "TotPop", "TotHHs", "MedianAge", "MedianHHInc", "AvgHHInc", "pctBachelorsormore", "pctPoor", "pctNumHHPubAssist", "pctOwnerOcc", "pctRenterOcc", "pctAge65_74", "pctAge75_84", "pctFamHHs"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"zcta5", type text}, {"ZIPName", type text}, {"County", type text}, {"Stab", type text}, {"Latitude", type number}, {"Longitude", type number}, {"LandSQMI", Currency.Type}, {"TotPop", Int64.Type}, {"TotHHs", Int64.Type}, {"MedianAge", Currency.Type}, {"MedianHHInc", Currency.Type}, {"AvgHHInc", Currency.Type}, {"pctBachelorsormore", Currency.Type}, {"pctPoor", Currency.Type}, {"pctNumHHPubAssist", Currency.Type}, {"pctOwnerOcc", Currency.Type}, {"pctRenterOcc", Currency.Type}, {"pctAge65_74", Currency.Type}, {"pctAge75_84", Currency.Type}, {"pctFamHHs", Currency.Type}}, "en-US"),
+				    BandSort = Table.AddColumn(Typed, "IncomeBandSort", each let i = [MedianHHInc] in if i = null or i <= 0 then 6 else if i < 40000 then 1 else if i < 60000 then 2 else if i < 80000 then 3 else if i < 100000 then 4 else 5, Int64.Type),
+				    Band = Table.AddColumn(BandSort, "IncomeBand", each {"Under $40K", "$40K-60K", "$60K-80K", "$80K-100K", "$100K+", "Unknown"}{[IncomeBandSort] - 1}, type text)
+				in
+				    Band
+

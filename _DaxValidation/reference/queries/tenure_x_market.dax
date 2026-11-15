@@ -1,0 +1,21 @@
+EVALUATE ADDCOLUMNS (
+    CROSSJOIN ( TREATAS ( { 0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 360, 390, 420, 450, 480, 510, 540, 570, 600, 630, 660, 690, 720, 750, 780, 810, 840, 870, 900, 930, 960, 990, 1020, 1050, 1080, 365 }, 'Tenure Days'[Tenure Day] ), VALUES ( Subscribers[Market] ) ),
+    "m000", [Active Subscribers],
+    "m001", [Average Monthly Fee],
+    "m002", [Average Tenure Days],
+    "m003", [Early Stop Rate 90 Days],
+    "m004", [Hazard],
+    "m005", [Involuntary Stop Share],
+    "m006", [Migration Stop Share],
+    "m007", [Retention 365 Days],
+    "m008", [Stop Rate],
+    "m009", [Stopped Subscribers],
+    "m010", [Stops at Tenure],
+    "m011", [Subscribers],
+    "m012", [Subscribers at Risk],
+    "m013", [Survival],
+    "m014", [Voluntary Stop Share],
+    "m015", [Subscribers Outside Survival Scope],
+    "m016", [Invalid Tenure Subscribers],
+    "m017", [Headline Subscribers]
+)

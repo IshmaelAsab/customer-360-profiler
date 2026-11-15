@@ -1,0 +1,200 @@
+/// Household driving table (reference pattern 2): one row per HouseholdId (156,258) plus Unknown (0). Composition from Customers; first-order attributes from the household's first order (earliest OrderDate, ties broken by lowest OrderId, reference pattern 4). Lifetime aggregates are deliberately not stored: behaviour is measured as of the selected cutoff date.
+table Households
+	lineageTag: 0975abf0-36d8-40c4-a706-ac057f0d2343
+
+	column HouseholdId
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: b7f05f90-5683-4461-a10f-874569fe0ebc
+		summarizeBy: none
+		sourceColumn: HouseholdId
+
+	/// Date of the household's first order.
+	column FirstOrderDate
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: dc0e7f1e-4e8b-48a7-a3e6-078f321c4025
+		summarizeBy: none
+		sourceColumn: FirstOrderDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FirstOrderId
+		dataType: int64
+		isHidden
+		lineageTag: 1af0c907-d1f4-4393-9868-7eef29f7bd04
+		summarizeBy: none
+		sourceColumn: FirstOrderId
+
+	/// Number of orders the household placed on its first order date (>1 means a same-day tie).
+	column FirstDayOrders
+		dataType: int64
+		lineageTag: b8943162-c29c-4a14-b18b-7cd154879638
+		summarizeBy: none
+		sourceColumn: FirstDayOrders
+
+	/// Ship-to state of the first order.
+	column FirstState
+		dataType: string
+		lineageTag: effd773a-9dee-4f2a-acea-dc3289d726a4
+		dataCategory: StateOrProvince
+		sourceColumn: FirstState
+
+	/// Value of the first order (used by first-order measures).
+	column FirstOrderValue
+		dataType: decimal
+		isHidden
+		formatString: \$#,0.00
+		lineageTag: f77f5924-f234-43ad-bba1-7deeb7c3d2b3
+		sourceColumn: FirstOrderValue
+
+	/// Campaign channel of the first order (acquisition channel).
+	column FirstChannel
+		dataType: string
+		lineageTag: e03a2a65-b99e-4468-b0a3-4333381abc8b
+		sourceColumn: FirstChannel
+
+	/// Number of customer records in the household.
+	column Members
+		dataType: int64
+		lineageTag: 44983576-7193-41d1-93e9-abd353897afa
+		summarizeBy: none
+		sourceColumn: Members
+
+	column Males
+		dataType: int64
+		isHidden
+		lineageTag: a3a84d00-3203-41f2-8194-c4ed8b4710b1
+		summarizeBy: none
+		sourceColumn: Males
+
+	column Females
+		dataType: int64
+		isHidden
+		lineageTag: 968475f5-8933-4e81-89fc-7f1c8b32f15a
+		summarizeBy: none
+		sourceColumn: Females
+
+	/// No only for the Unknown household (0).
+	column IsKnownHousehold
+		dataType: string
+		lineageTag: 0e3ee72e-a360-49b2-915b-7e0f867f2824
+		sourceColumn: IsKnownHousehold
+
+	column HouseholdSizeSort
+		dataType: int64
+		isHidden
+		lineageTag: 23f67ed9-a59d-450a-8bac-d1419cc9bcc0
+		summarizeBy: none
+		sourceColumn: HouseholdSizeSort
+
+	/// 1, 2, 3 or 4+ members.
+	column HouseholdSize
+		dataType: string
+		lineageTag: c7d7343d-acc4-4862-a259-f797b1877eec
+		sourceColumn: HouseholdSize
+		sortByColumn: HouseholdSizeSort
+
+	column FirstChannelGroupSort
+		dataType: int64
+		isHidden
+		lineageTag: f370248c-6a33-45e4-b793-e6e0f46785ee
+		summarizeBy: none
+		sourceColumn: FirstChannelGroupSort
+
+	/// First-order channel in the reference grouping: PARTNER, WEB, AD, MAIL, INSERT/EMAIL, OTHER.
+	column FirstChannelGroup
+		dataType: string
+		lineageTag: f92b0b2c-274d-4e8e-b3fe-8efbe4057987
+		sourceColumn: FirstChannelGroup
+		sortByColumn: FirstChannelGroupSort
+
+	column FirstSpendBandSort
+		dataType: int64
+		isHidden
+		lineageTag: 34de64be-9567-4a79-ba86-7baf9c3455f1
+		summarizeBy: none
+		sourceColumn: FirstSpendBandSort
+
+	/// Value band of the first order: $0, Under $25, $25-49, $50-99, $100-199, $200+.
+	column FirstSpendBand
+		dataType: string
+		lineageTag: 363c2665-27c4-4ca6-8d73-9e012aa8f2a4
+		sourceColumn: FirstSpendBand
+		sortByColumn: FirstSpendBandSort
+
+	/// Payment method of the first order.
+	column FirstPaymentMethod
+		dataType: string
+		lineageTag: 54abcb48-84e2-4b80-bca2-e0e5bd4cf981
+		sourceColumn: FirstPaymentMethod
+
+	/// Acquisition year (year of first order).
+	column FirstOrderYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cf50871-f8b2-4f96-98fb-0693dc6be863
+		summarizeBy: none
+		sourceColumn: FirstOrderYear
+
+	column StartSeasonSort
+		dataType: int64
+		isHidden
+		lineageTag: 571398ef-2df1-4131-bb3c-c792633cf36a
+		summarizeBy: none
+		sourceColumn: StartSeasonSort
+
+	/// Season of the first order: seasonality added back as a start feature (reference pattern 1).
+	column StartSeason
+		dataType: string
+		lineageTag: 10569526-7c55-4a65-86c9-6f7b222e8100
+		sourceColumn: StartSeason
+		sortByColumn: StartSeasonSort
+
+	/// Yes when the household placed more than one order on its first day.
+	column HasFirstDayTie
+		dataType: string
+		lineageTag: 84078f79-2f42-48d0-8bcd-cfed2b3d21ad
+		sourceColumn: HasFirstDayTie
+
+	/// Valid five-digit ZIP of the first order.
+	column FirstZipKey
+		dataType: string
+		isHidden
+		lineageTag: c3cc8429-bbf1-4b59-a8e1-575934145274
+		sourceColumn: FirstZipKey
+
+	partition Households = m
+		mode: import
+		source =
+				let
+				    Cust = Table.Buffer(Table.TransformColumnTypes(ReadTsv("Customers", {"CustomerId", "HouseholdId", "Gender"}), {{"CustomerId", Int64.Type}, {"HouseholdId", Int64.Type}, {"Gender", type text}}, "en-US")),
+				    Members = Table.Group(Cust, {"HouseholdId"}, {{"Members", each Table.RowCount(_), Int64.Type}, {"Males", each List.Count(List.Select([Gender], each _ = "M")), Int64.Type}, {"Females", each List.Count(List.Select([Gender], each _ = "F")), Int64.Type}}),
+				    Ord = Table.Buffer(Table.TransformColumnTypes(ReadTsv("Orders", {"OrderId", "CustomerId", "CampaignId", "OrderDate", "State", "ZipCode", "PaymentType", "TotalPrice"}), {{"OrderId", Int64.Type}, {"CustomerId", Int64.Type}, {"CampaignId", Int64.Type}, {"OrderDate", type date}, {"State", type text}, {"ZipCode", type text}, {"PaymentType", type text}, {"TotalPrice", Currency.Type}}, "en-US")),
+				    OrdHH = Table.Buffer(Table.ExpandTableColumn(Table.NestedJoin(Table.SelectColumns(Ord, {"OrderId", "CustomerId", "OrderDate"}), {"CustomerId"}, Cust, {"CustomerId"}, "C", JoinKind.Inner), "C", {"HouseholdId"})),
+				    FirstDate = Table.Group(OrdHH, {"HouseholdId"}, {{"FirstOrderDate", each List.Min([OrderDate]), type date}}),
+				    OnFirstDay = Table.SelectRows(Table.ExpandTableColumn(Table.NestedJoin(OrdHH, {"HouseholdId"}, FirstDate, {"HouseholdId"}, "F", JoinKind.Inner), "F", {"FirstOrderDate"}), each [OrderDate] = [FirstOrderDate]),
+				    FirstPick = Table.Group(OnFirstDay, {"HouseholdId", "FirstOrderDate"}, {{"FirstOrderId", each List.Min([OrderId]), Int64.Type}, {"FirstDayOrders", each Table.RowCount(_), Int64.Type}}),
+				    WithOrder = Table.ExpandTableColumn(Table.NestedJoin(FirstPick, {"FirstOrderId"}, Ord, {"OrderId"}, "O", JoinKind.LeftOuter), "O", {"CampaignId", "State", "ZipCode", "PaymentType", "TotalPrice"}, {"FirstCampaignId", "FirstState", "FirstZipCode", "FirstPaymentType", "FirstOrderValue"}),
+				    Camp = Table.TransformColumnTypes(ReadTsv("Campaigns", {"CampaignId", "Channel"}), {{"CampaignId", Int64.Type}, {"Channel", type text}}, "en-US"),
+				    WithChannel = Table.ExpandTableColumn(Table.NestedJoin(WithOrder, {"FirstCampaignId"}, Camp, {"CampaignId"}, "K", JoinKind.LeftOuter), "K", {"Channel"}, {"FirstChannel"}),
+				    WithMembers = Table.ExpandTableColumn(Table.NestedJoin(WithChannel, {"HouseholdId"}, Members, {"HouseholdId"}, "M", JoinKind.LeftOuter), "M", {"Members", "Males", "Females"}),
+				    Unknown = Table.InsertRows(WithMembers, 0, {[HouseholdId = 0, FirstOrderDate = null, FirstOrderId = null, FirstDayOrders = null, FirstCampaignId = null, FirstState = null, FirstZipCode = null, FirstPaymentType = null, FirstOrderValue = null, FirstChannel = null, Members = null, Males = null, Females = null]}),
+				    Known = Table.AddColumn(Unknown, "IsKnownHousehold", each if [HouseholdId] = 0 then "No" else "Yes", type text),
+				    SizeSort = Table.AddColumn(Known, "HouseholdSizeSort", each if [HouseholdId] = 0 then 5 else if [Members] >= 4 then 4 else [Members], Int64.Type),
+				    Size = Table.AddColumn(SizeSort, "HouseholdSize", each {"1 member", "2 members", "3 members", "4+ members", "Unknown"}{[HouseholdSizeSort] - 1}, type text),
+				    ChanSort = Table.AddColumn(Size, "FirstChannelGroupSort", each if [FirstChannel] = null then 7 else if [FirstChannel] = "PARTNER" then 1 else if [FirstChannel] = "WEB" then 2 else if [FirstChannel] = "AD" then 3 else if [FirstChannel] = "MAIL" then 4 else if List.Contains({"INSERT", "EMAIL"}, [FirstChannel]) then 5 else 6, Int64.Type),
+				    Chan = Table.AddColumn(ChanSort, "FirstChannelGroup", each {"PARTNER", "WEB", "AD", "MAIL", "INSERT/EMAIL", "OTHER", "Unknown"}{[FirstChannelGroupSort] - 1}, type text),
+				    BandSort = Table.AddColumn(Chan, "FirstSpendBandSort", each if [HouseholdId] = 0 then 7 else SpendBandSort([FirstOrderValue]), Int64.Type),
+				    Band = Table.AddColumn(BandSort, "FirstSpendBand", each (SpendBandLabels & {"Unknown"}){[FirstSpendBandSort] - 1}, type text),
+				    Pay = Table.AddColumn(Band, "FirstPaymentMethod", each if [FirstPaymentType] = "VI" then "Visa" else if [FirstPaymentType] = "MC" then "MasterCard" else if [FirstPaymentType] = "AE" then "American Express" else if [FirstPaymentType] = "DB" then "Debit card" else if [FirstPaymentType] = "OC" then "Other card" else "Unknown", type text),
+				    Year = Table.AddColumn(Pay, "FirstOrderYear", each if [FirstOrderDate] = null then null else Date.Year([FirstOrderDate]), Int64.Type),
+				    SeasonSort = Table.AddColumn(Year, "StartSeasonSort", each if [FirstOrderDate] = null then 5 else let m = Date.Month([FirstOrderDate]) in if List.Contains({12, 1, 2}, m) then 1 else if m <= 5 then 2 else if m <= 8 then 3 else 4, Int64.Type),
+				    Season = Table.AddColumn(SeasonSort, "StartSeason", each {"Winter", "Spring", "Summer", "Autumn", "Unknown"}{[StartSeasonSort] - 1}, type text),
+				    Tie = Table.AddColumn(Season, "HasFirstDayTie", each if [FirstDayOrders] <> null and [FirstDayOrders] > 1 then "Yes" else "No", type text),
+				    FirstZip = Table.AddColumn(Tie, "FirstZipKey", each if [FirstZipCode] <> null and Text.Length([FirstZipCode]) = 5 and Text.Select([FirstZipCode], {"0".."9"}) = [FirstZipCode] then [FirstZipCode] else null, type text),
+				    Final = Table.TransformColumnTypes(Table.RemoveColumns(FirstZip, {"FirstZipCode", "FirstPaymentType", "FirstCampaignId"}), {{"HouseholdId", Int64.Type}, {"FirstOrderDate", type date}, {"FirstOrderId", Int64.Type}, {"FirstDayOrders", Int64.Type}, {"FirstState", type text}, {"FirstOrderValue", Currency.Type}, {"FirstChannel", type text}, {"Members", Int64.Type}, {"Males", Int64.Type}, {"Females", Int64.Type}})
+				in
+				    Final
+
