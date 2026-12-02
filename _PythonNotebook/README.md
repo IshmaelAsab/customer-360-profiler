@@ -50,4 +50,4 @@ Every notebook: Introduction & Hypotheses (decision rules written first) -> Revi
 Conclusion (Supported / Partly supported / Rejected) -> Recommendations -> Data caveats. Fixed seed 42; effect sizes with
 every test; assumption gates with robust alternatives; Holm correction for follow-ups; out-of-time validation for
 models; Okabe-Ito palette with red only for alerts; automatic figure checks. Notebooks 04-13 were written by parallel
-agents to `AGENT_BRIEF.md` and independently reviewed before acceptance.
+agents to a shared brief and independently reviewed before acceptance.
