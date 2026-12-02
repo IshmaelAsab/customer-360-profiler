@@ -244,3 +244,14 @@ _doc/build/screens_drill/
 _doc/build/tmp_img/
 # Scratch output
 _staging/validate.json
+
+# AI assistant prompts and instructions (kept local, not published)
+_Prompt.md
+*[Pp]rompt*.md
+prompts/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
